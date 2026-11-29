@@ -101,3 +101,5 @@
 (2026-11-25 run: no new Search Console data supplied. Existing cross-links unchanged, no link added.)
 
 (2026-11-28 run: no new Search Console data supplied. Existing cross-links unchanged, no link added.)
+
+(2026-11-29 run: no new Search Console data supplied. Existing cross-links unchanged, no link added.)
