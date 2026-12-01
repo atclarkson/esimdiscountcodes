@@ -111,3 +111,5 @@
 (2026-11-30 second run: no new Search Console data supplied. Existing cross-links unchanged, no link added.)
 
 (2026-12-01 run: no new Search Console data supplied. Existing cross-links between better-ranking and buried pages unchanged, no link added.)
+
+(2026-12-01 second run: no new Search Console data supplied. Existing cross-links between better-ranking and buried pages unchanged, no link added.)
