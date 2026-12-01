@@ -109,3 +109,5 @@
 (2026-11-30 run: no new Search Console data supplied. Checked the better-ranking pages (/bnesim/, /orange/) against the buried ones (/airalo/, /yesim/, /nomad/, /ubigi/): all already link to each other in the decision-grid alternatives, so no link added.)
 
 (2026-11-30 second run: no new Search Console data supplied. Existing cross-links unchanged, no link added.)
+
+(2026-12-01 run: no new Search Console data supplied. Existing cross-links between better-ranking and buried pages unchanged, no link added.)
