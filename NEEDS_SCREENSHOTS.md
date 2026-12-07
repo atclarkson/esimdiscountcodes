@@ -112,3 +112,4 @@
 - [ ] 2026-12-06 run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Nomad homepage no longer shows FRIDAY30 or TRAVELESIMEXPERT (left untouched, FRIDAY30 never added). Drive Brand Assets unchanged since 2026-10-28.
 - [ ] 2026-12-06 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (already bumped today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`.
 - [ ] 2026-12-07 run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Nomad homepage shows no promo codes (left untouched). Drive Brand Assets: no new files.
+- [ ] 2026-12-07 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (already bumped today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Nomad homepage shows no promo codes (untouched). Drive Brand Assets unchanged since 2026-10-28.
