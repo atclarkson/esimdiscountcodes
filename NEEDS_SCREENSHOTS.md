@@ -117,3 +117,4 @@
 - [ ] 2026-12-08 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (ESIM10 visible in esimcard.com nav banner alt text, no terms), lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`.
 - [ ] 2026-12-09 run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Nomad homepage shows no promo codes (untouched). Drive Brand Assets unchanged since 2026-10-28.
 - [ ] 2026-12-09 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (already bumped today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`.
+- [ ] 2026-12-10 run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Drive Brand Assets: no new files.
