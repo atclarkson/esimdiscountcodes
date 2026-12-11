@@ -120,3 +120,4 @@
 - [ ] 2026-12-10 run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Drive Brand Assets: no new files.
 - [ ] 2026-12-10 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (already bumped today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`.
 - [ ] 2026-12-11 run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Drive Brand Assets: no new files.
+- [ ] 2026-12-11 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (already bumped today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`.
