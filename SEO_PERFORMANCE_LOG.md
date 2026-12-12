@@ -153,3 +153,5 @@
 (2026-12-11 second run: no new Search Console data supplied. Existing cross-links between better-ranking and buried pages unchanged, no link added.)
 
 (2026-12-12 run: no new Search Console data supplied. Ranking pages (/bnesim/, /orange/) and buried pages (/airalo/, /yesim/, /nomad/, /ubigi/) remain cross-linked both ways in EN/DE/ES, so no link was added.)
+
+(2026-12-12 second run: no new Search Console data supplied. Existing cross-links between better-ranking and buried pages unchanged, no link added.)
