@@ -121,3 +121,4 @@
 - [ ] 2026-12-10 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (already bumped today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`.
 - [ ] 2026-12-11 run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`. Drive Brand Assets: no new files.
 - [ ] 2026-12-11 second run: AIRHUBAPP05 and ESIM10 reconfirmed on provider sites (already bumped today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`.
+- [ ] 2026-12-12 run: ESIM10 reconfirmed on esimcard.com (mega-menu banner alt text "10% off eSIM with code ESIM10"), lastTested bumped. Still needs `src/assets/esimcardus/ESIM10.png`. AIRHUBAPP05 not visible on airhub.app homepage this run, left untouched. Drive Brand Assets: no new files.
