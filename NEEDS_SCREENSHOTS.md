@@ -126,3 +126,4 @@
 - [ ] 2026-12-13 nomad GIFT22: advertised on Nomad's own homepage as 22% off the next eSIM; added to codes.json (unverified, not primary) but never run through checkout. Test it and save proof to `src/assets/nomad/GIFT22.png`; note which plans it covers.
 - [ ] 2026-12-13 second run: AIRHUBAPP05, ESIM10, GIFT22 reconfirmed on provider sites. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`; GIFT22 still needs `src/assets/nomad/GIFT22.png`. Drive Brand Assets: no new files since 2026-10-28.
 - [ ] 2026-12-14 run: AIRHUBAPP05, ESIM10, GIFT22 reconfirmed on provider sites, lastTested bumped. ESIM10 still needs `src/assets/esimcardus/ESIM10.png`; GIFT22 still needs `src/assets/nomad/GIFT22.png`.
+- [ ] 2026-12-14 second run: AIRHUBAPP05, ESIM10, GIFT22 reconfirmed on provider sites (already dated today). ESIM10 still needs `src/assets/esimcardus/ESIM10.png`; GIFT22 still needs `src/assets/nomad/GIFT22.png`. Drive Brand Assets: no new files since 2026-10-28.
