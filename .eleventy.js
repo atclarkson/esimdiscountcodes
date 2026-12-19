@@ -147,6 +147,16 @@ module.exports = function (eleventyConfig) {
   // Whether a provider's code list includes our own affiliate code
   // (valid, not invalidated). Used to prioritize our own providers in
   // places like nav ordering, instead of raw list position.
+  // Turn the ALL-CAPS discount strings in codes.json into readable sentence case.
+  eleventyConfig.addFilter("niceCase", function (str) {
+    if (typeof str !== "string") return str;
+    let t = str.toLowerCase();
+    t = t.charAt(0).toUpperCase() + t.slice(1);
+    return t
+      .replace(/esims?\b/g, (m) => "eSIM" + (m.endsWith("s") ? "s" : ""))
+      .replace(/\b(jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec)\b/g, (m) => m.charAt(0).toUpperCase() + m.slice(1));
+  });
+
   eleventyConfig.addFilter("hasOwnCode", function (codes) {
     if (!Array.isArray(codes)) return false;
     return codes.some((c) => c.code === "ADAMANDLINDS" && !c.isInvalid);

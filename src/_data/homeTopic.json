@@ -1,0 +1,43 @@
+{
+  "updated": "2026-12-19",
+  "metaTitle": "eSIM Discount Codes (Dec 2026): Verified Promo Codes for Holafly, Airalo, Ubigi and More",
+  "metaDescription": "Working eSIM promo codes for Holafly, Airalo, Saily, Ubigi, Nomad and more, plus holiday-trip picks and deals that expire soon. Re-checked against each provider's own site.",
+  "kicker": "This month: holiday and New Year trips",
+  "heading": "Booking an eSIM for a winter or New Year trip?",
+  "intro": "December is when most people buy an eSIM in a hurry, usually the night before a flight. A few minutes of picking the right plan type saves more than any code does, and several providers have short seasonal offers running right now (see the deals-ending-soon list above).",
+  "picks": [
+    {
+      "key": "airalo",
+      "label": "One country, a few days",
+      "reason": "Fixed per-GB plans for single countries are the simplest fit for a short holiday. Airalo's new-customer offers are the ones that change most this month, so check the dates on its page."
+    },
+    {
+      "key": "holafly",
+      "label": "Heavy data use, no counting gigabytes",
+      "reason": "Holafly sells unlimited-data plans, which suits a family hotspotting from one phone. Check its fair-use terms on its page before you rely on it for streaming."
+    },
+    {
+      "key": "ubigi",
+      "label": "Europe trips and repeat visits",
+      "reason": "Ubigi's plans are carrier-backed and you can top up in its app. It has a holiday code running until early January."
+    },
+    {
+      "key": "simlocal",
+      "label": "You need a phone number too",
+      "reason": "SimLocal includes SMS on its plans, which matters if a bank or booking app texts you a code abroad."
+    }
+  ],
+  "tips": [
+    "Install the eSIM before you leave, on Wi-Fi, but only switch the data line on once you land. Most plans start their validity clock at first connection or at purchase, so read that line on the plan page first.",
+    "Check your phone is eSIM-capable and carrier-unlocked. Our compatible devices page lists what we know.",
+    "Keep your home SIM active for texts and turn off data roaming on it, so you don't get billed twice."
+  ],
+  "compare": [
+    "holafly-vs-airalo",
+    "airalo-vs-ubigi",
+    "airalo-vs-saily",
+    "holafly-vs-saily",
+    "nomad-vs-ubigi",
+    "alosim-vs-ubigi"
+  ]
+}

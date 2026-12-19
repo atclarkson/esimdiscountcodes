@@ -1,35 +1,34 @@
 ---
 layout: base.njk
-title: "eSIM Discount Codes - Best Promo Codes for International Travel"
-description: "Find verified discount and promo codes for top eSIM providers. Save on Holafly, Airalo, Saily and more. Updated daily with working promo codes for international travel."
+eleventyComputed:
+  title: "{{ homeTopic.metaTitle }}"
+  description: "{{ homeTopic.metaDescription }}"
 translationKey: "page:home"
 locale: "en"
 ---
 
+{% set buildMonthYear = buildTime | fmtDate("LLLL yyyy") %}
+{% set totalCodes = 0 %}
+{% set totalProviders = 0 %}
+{% for key, provider in codes %}
+  {% if provider.codes and provider.codes.length > 0 %}
+    {% set totalProviders = totalProviders + 1 %}
+    {% for code in provider.codes %}{% if not code.isInvalid %}{% set totalCodes = totalCodes + 1 %}{% endif %}{% endfor %}
+  {% endif %}
+{% endfor %}
+
 <div class="home-page">
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1>Find an eSIM deal that actually works</h1>
-        <p class="hero-subtitle">Verified promo codes for the world's leading eSIM brands, checked and re-checked so you don't have to.</p>
-        {% set totalCodes = 0 %}
-        {% set totalProviders = 0 %}
-        {% set maxDiscount = 0 %}
 
-        {% for key, provider in codes %}
-            {% if provider.codes and provider.codes.length > 0 %}
-                {% set totalProviders = totalProviders + 1 %}
-                {% set totalCodes = totalCodes + provider.codes.length %}
+    <!-- Hero -->
+    <section class="hero hero--home">
+        <p class="hero-eyebrow">Updated {{ homeTopic.updated | fmtDate("MMMM d, yyyy") }}</p>
+        <h1>eSIM discount codes for {{ buildMonthYear }}</h1>
+        <p class="hero-subtitle">Working promo codes for Holafly, Airalo, Saily, Ubigi, Nomad and {{ totalProviders - 5 }} more providers. Each one is checked against the provider's own site or announcement, with the date shown on its page.</p>
 
-                {% for code in provider.codes %}
-                    {% if not code.isInvalid %}
-                        {% set discountNum = code.discount | replace('%', '') | replace('OFF', '') | replace('SPECIAL', '10') | replace('EXTRA', '10') | int %}
-                        {% if discountNum > maxDiscount %}
-                            {% set maxDiscount = discountNum %}
-                        {% endif %}
-                    {% endif %}
-                {% endfor %}
-            {% endif %}
-        {% endfor %}
+        <div class="hero-actions">
+            <a class="btn-hero btn-hero--primary" href="#providers">Browse all codes</a>
+            <a class="btn-hero" href="/compare/">Compare providers</a>
+        </div>
 
         <div class="hero-search">
             <i class="fas fa-search" aria-hidden="true"></i>
@@ -38,24 +37,62 @@ locale: "en"
         </div>
 
         <div class="hero-stats">
-            <span><i class="fas fa-circle-check"></i> {{ totalCodes }}+ verified codes</span>
-            <span><i class="fas fa-globe"></i> {{ totalProviders }} providers</span>
-            <span><i class="fas fa-tag"></i> Updated regularly</span>
-        </div>
-
-        <div class="hero-popular">
-            <span>Popular:</span>
-            <a href="/holafly/">Holafly</a>
-            <a href="/airalo/">Airalo</a>
-            <a href="/saily/">Saily</a>
-            <a href="/nomad/">Nomad</a>
-            <a href="/ubigi/">Ubigi</a>
+            <span><i class="fas fa-circle-check"></i> {{ totalCodes }} working codes</span>
+            <span><i class="fas fa-globe"></i> {{ totalProviders }} providers with codes</span>
+            <span><i class="fas fa-rotate"></i> Re-checked every few days</span>
         </div>
     </section>
 
-    <!-- Our Code: always featured first, honestly framed (not a "best discount"
-         superlative claim, which is what the old auto-computed section made -
-         it could and did surface a competitor's code). -->
+    <!-- Deals ending soon: computed at build time, never shows an expired code -->
+    {% if homeDeals.length > 0 %}
+    <section class="home-deals" aria-labelledby="deals-h">
+        <h2 id="deals-h"><i class="fas fa-clock"></i> Deals ending soon</h2>
+        <p class="home-section-lede">Short-window offers providers have announced. If you're buying this month, these are worth a look first.</p>
+        <ul class="deal-list">
+            {% for d in homeDeals %}
+            <li class="deal-item">
+                <div class="deal-main">
+                    <a class="deal-provider" href="/{{ d.key }}/">{{ d.name }}</a>
+                    <span class="deal-discount">{{ d.discount | niceCase }}</span>
+                </div>
+                <div class="deal-meta">
+                    <code class="deal-code">{{ d.code }}</code>
+                    <span class="deal-expiry">{% if d.daysLeft == 0 %}Ends today{% elif d.daysLeft == 1 %}Ends tomorrow{% else %}Ends {{ d.expiryDate | fmtDate("MMM d") }} ({{ d.daysLeft }} days){% endif %}</span>
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    <!-- Topical block: rewritten every maintenance run (see HOME_REFRESH.md) -->
+    <section class="home-topic" aria-labelledby="topic-h">
+        <p class="topic-kicker">{{ homeTopic.kicker }}</p>
+        <h2 id="topic-h">{{ homeTopic.heading }}</h2>
+        <p class="home-section-lede">{{ homeTopic.intro }}</p>
+        <div class="topic-picks">
+            {% for pick in homeTopic.picks %}
+            {% set pp = codes[pick.key] %}
+            {% set pTop = pp.codes | bestValidCode %}
+            <article class="topic-pick">
+                <p class="topic-pick-label">{{ pick.label }}</p>
+                <h3><a href="/{{ pick.key }}/">{{ pp.name }}</a></h3>
+                <p>{{ pick.reason }}</p>
+                {% if pTop %}
+                <p class="topic-pick-code">Code <strong>{{ pTop.code }}</strong>: {{ pTop.discount | niceCase }}</p>
+                {% endif %}
+                <a class="topic-pick-link" href="/{{ pick.key }}/">See {{ pp.name }} codes <i class="fas fa-arrow-right"></i></a>
+            </article>
+            {% endfor %}
+        </div>
+        <ul class="topic-tips">
+            {% for tip in homeTopic.tips %}<li>{{ tip }}</li>{% endfor %}
+        </ul>
+        <p class="topic-links">Still undecided? Read a head-to-head:
+            {% for slug in homeTopic.compare %}{% for c in comparisons %}{% if c.slug == slug %}<a href="/compare/{{ slug }}/">{{ c.title | replace(" (2026 Comparison)", "") | truncate(60) }}</a>{% if not loop.last %} &middot; {% endif %}{% endif %}{% endfor %}{% endfor %}
+        </p>
+    </section>
+
     {% set ourProviders = [] %}
     {% for key, provider in codes %}
         {% set ourCode = provider.codes | findCode("ADAMANDLINDS") %}
@@ -65,7 +102,7 @@ locale: "en"
     {% endfor %}
     {% if ourProviders.length > 0 %}
     <section class="content-callout own-code-section">
-        <h2><i class="fas fa-star"></i> Our Discount Code</h2>
+        <h2><i class="fas fa-star"></i> Our own code: ADAMANDLINDS</h2>
         <p>
             <strong>ADAMANDLINDS</strong> is our own code. We built this site, so we show it first wherever it applies. It's currently active on:
         </p>
@@ -80,7 +117,7 @@ locale: "en"
 
     <!-- Providers Grid -->
     <section class="providers-section" id="providers">
-        <h2>Top eSIM Providers with Discount Codes</h2>
+        <h2>All eSIM providers and their codes</h2>
         <div class="providers-grid">
             {% for key, provider in codes %}
             <a href="/{{ key }}/" class="provider-card-link" data-search="{{ (provider.name + ' ' + provider.description) | lower }}">
@@ -112,7 +149,7 @@ locale: "en"
     </section>
 
     <div class="comparison-table-container">
-      <h2>Compare eSIM Providers</h2>
+      <h2>Side-by-side: codes, ratings and plan types</h2>
       <table class="comparison-table">
         <thead>
           <tr>
@@ -162,9 +199,9 @@ locale: "en"
                   {% set score = provider.totalScore | int %}
                   {% for i in range(1, 6) %}
                     {% if i <= score %}
-                      <i class="fa fa-star" style="color: #ffc107;"></i>
+                      <i class="fa fa-star star-on"></i>
                     {% else %}
-                      <i class="fa fa-star" style="color: #e4e5e9;"></i>
+                      <i class="fa fa-star star-off"></i>
                     {% endif %}
                   {% endfor %}
                   <span class="score-label">{{ score }}/5</span>
@@ -200,37 +237,39 @@ locale: "en"
       </table>
     </div>
 
-    <!-- What is an eSIM: educational/supporting content for readers who
-         land here without already knowing - deliberately below the actual
-         codes, not ahead of them. -->
-    <section class="what-is-esim">
-        <h2>What is an eSIM?</h2>
-        <p>An eSIM (embedded SIM) is a digital SIM card that lets you connect to mobile networks without a physical SIM card. Perfect for international travel, eSIMs eliminate expensive roaming charges and give you instant connectivity in 170+ countries.</p>
 
-        <div class="esim-benefits">
-            <div class="benefit">
-              <div class="benefit-icon">
-                <i class="fas fa-sim-card" aria-hidden="true"></i>
-              </div>
-              <h3>No Physical SIM</h3>
-              <p>Digital activation via QR code</p>
-            </div>
-            <div class="benefit">
-              <div class="benefit-icon">
-                <i class="fas fa-globe" aria-hidden="true"></i>
-              </div>
-              <h3>Global Coverage</h3>
-              <p>Works in 170+ countries worldwide</p>
-            </div>
-            <div class="benefit">
-              <div class="benefit-icon">
-                <i class="fas fa-dollar-sign" aria-hidden="true"></i>
-              </div>
-              <h3>Cost Effective</h3>
-              <p>Much cheaper than roaming charges</p>
-            </div>
-            </div>
+    <!-- Guides -->
+    <section class="home-guides">
+        <h2>New to eSIMs? Start here</h2>
+        <div class="guide-links">
+            {% for r in resources %}<a class="guide-link" href="{{ r.url }}">{{ r.title }} <i class="fas fa-arrow-right"></i></a>{% endfor %}
         </div>
     </section>
+
+    <!-- FAQ -->
+    <section class="home-faq" id="faq">
+        <h2>Frequently asked questions</h2>
+        <div class="content-faq">
+        <div class="content-faq-item"><h3>Do these eSIM discount codes actually work?</h3><p>We list a code as active when it matches what the provider advertises on its own site or announces to its affiliates, and each provider page shows the date we last confirmed it. We don't claim to have checkout-tested every code ourselves. Codes change without notice, so if one is rejected, try another from that provider's page.</p></div>
+        <div class="content-faq-item"><h3>What is ADAMANDLINDS?</h3><p>It's our own affiliate code. If you use it we may earn a commission at no extra cost to you. We show it first where it applies, but it isn't always the biggest public discount, which is why every provider page lists the other codes we've found too.</p></div>
+        <div class="content-faq-item"><h3>Can I combine two eSIM promo codes?</h3><p>Usually not. Most providers allow one code per order, and some say so explicitly (Ubigi's holiday code, for example, can't be combined with other offers). Check the terms on the provider's page.</p></div>
+        <div class="content-faq-item"><h3>Which eSIM provider is cheapest?</h3><p>It depends on the country, data amount and trip length, so there's no single cheapest provider. Use the comparison table above for a first filter, then open a head-to-head comparison for the two you're weighing.</p></div>
+        <div class="content-faq-item"><h3>How do I know if my phone supports eSIM?</h3><p>Most phones from roughly 2018 onward do, but the phone also has to be carrier-unlocked. See our <a href="/compatible-devices/">compatible devices page</a> to check.</p></div>
+        </div>
+    </section>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {"@type":"Question","name":"Do these eSIM discount codes actually work?","acceptedAnswer":{"@type":"Answer","text":"We list a code as active when it matches what the provider advertises on its own site or announces to its affiliates, and each provider page shows the date we last confirmed it. We don't claim to have checkout-tested every code ourselves. Codes change without notice, so if one is rejected, try another from that provider's page."}},
+        {"@type":"Question","name":"What is ADAMANDLINDS?","acceptedAnswer":{"@type":"Answer","text":"It's our own affiliate code. If you use it we may earn a commission at no extra cost to you. We show it first where it applies, but it isn't always the biggest public discount, which is why every provider page lists the other codes we've found too."}},
+        {"@type":"Question","name":"Can I combine two eSIM promo codes?","acceptedAnswer":{"@type":"Answer","text":"Usually not. Most providers allow one code per order, and some say so explicitly. Check the terms on the provider's page."}},
+        {"@type":"Question","name":"Which eSIM provider is cheapest?","acceptedAnswer":{"@type":"Answer","text":"It depends on the country, data amount and trip length, so there's no single cheapest provider. Use the comparison table for a first filter, then open a head-to-head comparison for the two you're weighing."}},
+        {"@type":"Question","name":"How do I know if my phone supports eSIM?","acceptedAnswer":{"@type":"Answer","text":"Most phones from roughly 2018 onward do, but the phone also has to be carrier-unlocked. See our compatible devices page to check."}}
+      ]
+    }
+    </script>
 
 </div>
