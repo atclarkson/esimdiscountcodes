@@ -189,7 +189,7 @@
       },
       "AIRALOESIM10": {
         "discount": "10% DE DESCUENTO EN COMPRAS DE 10 $ O MAS",
-        "description": "10% de descuento para clientes existentes en compras de 10 $ o más"
+        "description": "10% de descuento para clientes existentes en compras de 10 $ o más. El equipo de afiliados de Airalo indicó en diciembre de 2026 que este código dejará de funcionar a finales de 2026."
       },
       "JOHANN4201": {
         "discount": "15% DE DESCUENTO O 3 € DE DESCUENTO",
@@ -206,6 +206,10 @@
       "HAPPY3": {
         "discount": "3 $ DE DESCUENTO EN CUALQUIER COMPRA",
         "description": "3 $ de descuento en planes eSIM de Airalo. Ya no es válido."
+      },
+      "NEWTOAIRALO50": {
+        "discount": "50% DE DESCUENTO EN LA PRIMERA COMPRA (SOLO 21-28 DIC)",
+        "description": "50% de descuento en la primera compra de un cliente nuevo en Airalo, con un máximo de 10 USD, válido solo del 21 al 28 de diciembre de 2026. Anunciado por el equipo de afiliados de Airalo el 17 de diciembre de 2026 como un aumento temporal de la oferta habitual del 15% para nuevos clientes."
       }
     }
   },
@@ -231,6 +235,10 @@
       "E3MQXBBY": {
         "discount": "CODIGO CADUCADO",
         "description": "Ya no se acepta en el checkout de Ubigi, confirmado como caducado mediante prueba directa."
+      },
+      "SNOWY": {
+        "discount": "15% DE DESCUENTO EN TODOS LOS PLANES DE DATOS (OFERTA NAVIDEÑA)",
+        "description": "15% de descuento en todos los planes de datos excepto los mensuales, válido hasta el 4 de enero de 2027. Se puede canjear una sola vez y no se puede combinar con otra oferta. Anunciado por el equipo de afiliados de Ubigi el 11 de diciembre de 2026."
       }
     }
   },

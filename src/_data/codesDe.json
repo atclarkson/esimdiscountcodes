@@ -1,30 +1,30 @@
 {
   "airalo": {
-    "description": "Der weltweit erste eSIM-Store für Reisende",
+    "description": "Der weltweit erste eSIM-Shop für Reisende",
     "codes": {
       "NEWTOAIRALO15": {
-        "discount": "15% RABATT AUF DEN ERSTEN eSIM-KAUF",
-        "description": "15% Rabatt für neue Airalo-Nutzer"
+        "discount": "15% RABATT AUF DIE ERSTE eSIM",
+        "description": "15% Rabatt auf eSIMs für neue Airalo-Kunden auf airalo.com. Bestätigt als offizieller Neukundencode des Airalo-Partnerprogramms im Partner-Update vom November 2026, gültig vom 1. Juli bis 31. Dezember 2026."
       },
       "AIRALOESIM10": {
-        "discount": "10% RABATT AUF eSIMs AB $10",
-        "description": "10% Rabatt für Bestandskunden auf Einkäufe ab $10"
+        "discount": "10% RABATT AB 10 $ BESTELLWERT",
+        "description": "10% Rabatt für Bestandskunden auf Einkäufe ab $10. Das Airalo-Partnerteam hat im Dezember 2026 mitgeteilt, dass dieser Code Ende 2026 abläuft."
       },
       "JOHANN4201": {
-        "discount": "15% RABATT ODER 3 € RABATT AUF eSIM-TARIFE",
+        "discount": "15% RABATT ODER 3 € RABATT",
         "description": "15% oder 3 € Rabatt auf eSIM-Tarife"
       },
       "BRIAN0890": {
-        "discount": "3 $ RABATT AUF DEN ERSTEN EINKAUF",
+        "discount": "3 $ RABATT AUF DEINEN ERSTEN KAUF",
         "description": "3 $ Rabatt auf deinen ersten Airalo-eSIM-Kauf"
       },
-      "ADAMLINDS3": {
-        "discount": "3 $ RABATT AUF DEN ERSTEN EINKAUF",
-        "description": "Unser eigener persönlicher Airmoney-Empfehlungscode für Airalo, derselbe, den wir auch auf unserer Reiseseite (adamandlinds.com) nutzen"
-      },
       "HAPPY3": {
-        "discount": "3 $ RABATT AUF JEDEN EINKAUF",
-        "description": "Spare jederzeit 3 $ auf Airalo-eSIM-Tarife"
+        "discount": "3 $ RABATT AUF JEDEN KAUF",
+        "description": "3 $ Rabatt auf Airalo-eSIM-Tarife. Nicht mehr gültig."
+      },
+      "NEWTOAIRALO50": {
+        "discount": "50% RABATT AUF DEN ERSTEN KAUF (NUR 21.-28. DEZ)",
+        "description": "50% Rabatt auf den ersten Airalo-Kauf eines Neukunden, begrenzt auf 10 USD, nur gültig vom 21. bis 28. Dezember 2026. Vom Airalo-Partnerteam am 17. Dezember 2026 als befristete Aufstockung des üblichen 15%-Neukundenangebots angekündigt."
       }
     }
   },
@@ -207,6 +207,10 @@
       "E3MQXBBY": {
         "discount": "CODE ABGELAUFEN",
         "description": "Wird an der Ubigi-Kasse nicht mehr akzeptiert, durch direktes Testen als abgelaufen bestätigt."
+      },
+      "SNOWY": {
+        "discount": "15% RABATT AUF ALLE DATENTARIFE (FERIENANGEBOT)",
+        "description": "15% Rabatt auf alle Datentarife außer Monatstarifen, gültig bis 4. Januar 2027. Nur einmal einlösbar und nicht mit anderen Angeboten kombinierbar. Vom Ubigi-Partnerteam am 11. Dezember 2026 angekündigt."
       }
     }
   },
@@ -246,31 +250,6 @@
       "HELLOSAILY": {
         "discount": "15% RABATT AUF ALLE TARIFE",
         "description": "Bester Saily-Rabattcode, 15% Rabatt"
-      }
-    }
-  },
-  "airalo": {
-    "description": "Der weltweit erste eSIM-Shop für Reisende",
-    "codes": {
-      "NEWTOAIRALO15": {
-        "discount": "15% RABATT AUF DIE ERSTE eSIM",
-        "description": "15% Rabatt auf eSIMs für neue Airalo-Kunden auf airalo.com. Bestätigt als offizieller Neukundencode des Airalo-Partnerprogramms im Partner-Update vom November 2026, gültig vom 1. Juli bis 31. Dezember 2026."
-      },
-      "AIRALOESIM10": {
-        "discount": "10% RABATT AB 10 $ BESTELLWERT",
-        "description": "10% Rabatt für Bestandskunden bei Bestellungen ab 10 $"
-      },
-      "JOHANN4201": {
-        "discount": "15% RABATT ODER 3 € RABATT",
-        "description": "15% oder 3 € Rabatt auf eSIM-Tarife"
-      },
-      "BRIAN0890": {
-        "discount": "3 $ RABATT AUF DEINEN ERSTEN KAUF",
-        "description": "3 $ Rabatt auf deinen ersten Airalo-eSIM-Kauf"
-      },
-      "HAPPY3": {
-        "discount": "3 $ RABATT AUF JEDEN KAUF",
-        "description": "3 $ Rabatt auf Airalo-eSIM-Tarife. Nicht mehr gültig."
       }
     }
   },

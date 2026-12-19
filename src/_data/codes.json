@@ -128,12 +128,22 @@
         "type": "public"
       },
       {
+        "code": "NEWTOAIRALO50",
+        "discount": "50% OFF FIRST PURCHASE (DEC 21-28 ONLY)",
+        "description": "50% off a new customer's first Airalo purchase, capped at $10 USD, valid 21 to 28 December 2026 only. Announced by Airalo's affiliate team on 17 December 2026 as a temporary boost to the usual 15% new-customer offer.",
+        "verified": true,
+        "lastTested": "2026-12-19",
+        "expiryDate": "2026-12-28",
+        "isPrimary": false,
+        "type": "public"
+      },
+      {
         "code": "AIRALOESIM10",
         "discount": "10% OFF ESIMS VALUED $10+",
-        "description": "10% discount for existing customers on $10+ purchases",
+        "description": "10% discount for existing customers on $10+ purchases. Airalo's affiliate team said in December 2026 that this code stops working at the end of 2026.",
         "verified": true,
         "lastTested": "2026-09-27",
-        "expiryDate": null,
+        "expiryDate": "2026-12-31",
         "isPrimary": false,
         "type": "public"
       },
@@ -319,6 +329,16 @@
         "expiryDate": null,
         "isPrimary": true,
         "type": "affiliate"
+      },
+      {
+        "code": "SNOWY",
+        "discount": "15% OFF ALL DATA PLANS (HOLIDAY OFFER)",
+        "description": "15% off all data plans except monthly plans, live until 4 January 2027. Redeemable once and cannot be combined with another offer. Announced by Ubigi's affiliate team on 11 December 2026.",
+        "verified": true,
+        "lastTested": "2026-12-19",
+        "expiryDate": "2027-01-04",
+        "isPrimary": false,
+        "type": "public"
       },
       {
         "code": "ENCHANTEE",
