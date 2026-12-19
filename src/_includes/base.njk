@@ -14,7 +14,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/style.css?v={{ buildTime | fmtDate("yyyyMMddHHmm") }}">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Fontshare: Satoshi -->
@@ -136,6 +136,6 @@
   </footer>
 
     <!-- External JavaScript -->
-<script src="/assets/main.js" defer></script>
+<script src="/assets/main.js?v={{ buildTime | fmtDate("yyyyMMddHHmm") }}" defer></script>
 </body>
 </html>
