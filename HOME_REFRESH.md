@@ -11,6 +11,7 @@ Refresh by hand each run, in `src/_data/homeTopic.json`:
 2. Rewrite `kicker`, `heading`, `intro`, `picks` (3-4 providers, each with a `label` and `reason`), `tips`, and `compare` (slugs that exist in `comparisons.json`).
 3. Update `metaTitle`, `metaDescription` and `updated` (today, ISO date).
 4. Only claim things verifiable from `codes.json`, a provider's own site, or an existing article on this site. No em dashes. Providers in `picks` must have a page at `/<key>/`.
-5. Build and check the homepage H1, title, and that every `compare` link resolves.
+5. Optional but preferred: set `image` (src under `/assets/`, real width/height, honest alt). Use adults-only or scenery from AL_Vault, or a licensed Storyblocks image resized to about 1200px wide. Never children's faces. Credit is not required for Storyblocks.
+6. Build and check the homepage H1, title, and that every `compare` link resolves.
 
 German, Spanish and French homepages are not yet driven by this file.

@@ -62,6 +62,9 @@ locale: "en"
 
     <!-- Topical block: rewritten every maintenance run (see HOME_REFRESH.md) -->
     <section class="home-topic" aria-labelledby="topic-h">
+        {% if homeTopic.image %}<figure class="topic-photo">
+            <img src="{{ homeTopic.image.src }}" width="{{ homeTopic.image.width }}" height="{{ homeTopic.image.height }}" alt="{{ homeTopic.image.alt }}">
+        </figure>{% endif %}
         <p class="topic-kicker">{{ homeTopic.kicker }}</p>
         <h2 id="topic-h">{{ homeTopic.heading }}</h2>
         <p class="home-section-lede">{{ homeTopic.intro }}</p>

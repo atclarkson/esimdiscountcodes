@@ -2738,7 +2738,9 @@ main {
 .deal-copy:hover { background: var(--bg-warm); border-style: solid; }
 .home-topic { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
 .home-topic > .topic-kicker, .home-topic > h2, .home-topic > .home-section-lede, .home-topic > .topic-tips, .home-topic > .topic-links { grid-column: 1; }
-.home-topic > .topic-picks { grid-column: 2; grid-row: 1 / span 5; margin: 0; }
+.home-topic > .topic-picks { grid-column: 2; grid-row: 2 / span 5; margin: 0; }
+.home-topic > .topic-photo { grid-column: 1 / -1; margin: 0 0 1.5rem; }
+.topic-photo img { display: block; width: 100%; height: auto; max-height: 340px; object-fit: cover; border-radius: 4px; }
 .topic-kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--brand-accent); margin: 0 0 0.4rem; }
 .topic-pick { padding: 1rem 0; border-bottom: 1px solid var(--border); }
 .topic-pick:first-child { padding-top: 0; }
