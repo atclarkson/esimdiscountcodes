@@ -79,7 +79,7 @@ function initArticleToc() {
 // on the page.
 function initProviderFilter() {
   const input = document.getElementById("providerSearch");
-  const cards = Array.from(document.querySelectorAll(".provider-card-link"));
+  const cards = Array.from(document.querySelectorAll(".provider-card-link, .provider-row"));
   const emptyState = document.querySelector(".providers-empty");
   if (!input || !cards.length) return;
 

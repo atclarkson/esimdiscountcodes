@@ -2766,3 +2766,29 @@ main {
   .deal-table td::before { content: attr(data-label); flex: 0 0 5.5rem; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
 }
 .deal-table td.deal-expiry::before { color: var(--muted); font-weight: 400; }
+
+.home-owncode, .home-providers { margin: 0 0 3rem; padding: 0 1rem; }
+.home-owncode h2, .home-providers h2 { font-size: 1.6rem; color: var(--text); margin: 0 0 0.5rem; }
+.home-owncode .home-section-lede a { color: var(--brand-primary); font-weight: 600; }
+.provider-table { width: 100%; border-collapse: collapse; background: var(--surface); }
+.provider-table th { text-align: left; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding: 0.6rem 0.75rem; border-bottom: 2px solid var(--text); }
+.provider-table td { padding: 0.8rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.provider-table tr[hidden] { display: none; }
+.pt-name { white-space: nowrap; }
+.pt-name a { font-weight: 700; color: var(--brand-primary); text-decoration: none; margin-left: 0.6rem; }
+.pt-name a:hover, .pt-more a:hover { text-decoration: underline; }
+.pt-logo { height: 28px; width: 72px; object-fit: contain; object-position: left center; vertical-align: middle; }
+.pt-discount { display: block; margin-top: 0.3rem; font-size: 0.9rem; color: var(--muted); }
+.pt-none { color: var(--muted); }
+.pt-types { color: var(--muted); font-size: 0.92rem; }
+.pt-more a { color: var(--brand-accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.providers-soon { color: var(--muted); font-size: 0.95rem; margin: 1rem 0 0; }
+.providers-soon a { color: var(--brand-primary); }
+@media (max-width: 800px) {
+  .provider-table thead { display: none; }
+  .provider-table tr { display: block; border-bottom: 1px solid var(--border); padding: 0.7rem 0; }
+  .provider-table td { display: block; border: 0; padding: 0.2rem 0.5rem; }
+  .provider-table td[data-label]:not(.pt-name)::before { content: attr(data-label) ": "; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
+  .pt-name { white-space: normal; }
+}
+.provider-row[hidden] { display: none; }

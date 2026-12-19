@@ -95,142 +95,50 @@ locale: "en"
         {% endif %}
     {% endfor %}
     {% if ourProviders.length > 0 %}
-    <section class="content-callout own-code-section">
-        <h2><i class="fas fa-star"></i> Our own code: ADAMANDLINDS</h2>
-        <p>
-            <strong>ADAMANDLINDS</strong> is our own code. We built this site, so we show it first wherever it applies. It's currently active on:
+    <section class="home-owncode" aria-labelledby="own-h">
+        <h2 id="own-h">Our own code: ADAMANDLINDS</h2>
+        <p class="home-section-lede">We run this site, so we show our code first wherever it applies. It isn't always the biggest public discount, so every provider page lists the others we've confirmed too. Currently active at:
+            {% for p in ourProviders %}<a href="/{{ p.key }}/">{{ p.name }}</a> ({{ p.discount | niceCase }}){% if not loop.last %}, {% endif %}{% endfor %}.
         </p>
-        <ul class="own-code-list">
-            {% for p in ourProviders %}
-            <li><a href="/{{ p.key }}/">{{ p.name }}</a>: {{ p.discount }}</li>
-            {% endfor %}
-        </ul>
-        <p class="callout-meta">It isn't automatically the best public discount for every provider. Each provider page lists every code we've verified so you can compare.</p>
     </section>
     {% endif %}
 
-    <!-- Providers Grid -->
-    <section class="providers-section" id="providers">
-        <h2>All eSIM providers and their codes</h2>
-        <div class="providers-grid">
+    <!-- All providers: one table (replaces the old logo grid + comparison table) -->
+    <section class="home-providers" id="providers" aria-labelledby="prov-h">
+        <h2 id="prov-h">All eSIM providers and their codes</h2>
+        <p class="home-section-lede">Pick a provider to see every code we've confirmed, with dates. Ratings are our own scores out of 5.</p>
+        <table class="provider-table">
+            <thead><tr><th>Provider</th><th>Best code right now</th><th>Our rating</th><th>Plan types</th><th></th></tr></thead>
+            <tbody>
             {% for key, provider in codes %}
-            <a href="/{{ key }}/" class="provider-card-link" data-search="{{ (provider.name + ' ' + provider.description) | lower }}">
-                <div class="provider-card">
-                    <div class="provider-logo">
-                        {% if provider.logo %}
-                            <img src="{{ provider.logo }}" alt="{{ provider.name }} logo" class="logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="logo-fallback" style="display: none;">{{ provider.name }}</div>
-                        {% else %}
-                            <div class="logo-fallback">{{ provider.name }}</div>
-                        {% endif %}
-                    </div>
-                    <h3>{{ provider.name }}</h3>
-                    {% set cardTopCode = provider.codes | bestValidCode %}
-                    {% if cardTopCode %}
-                    <p class="discount">Save with code <strong>{{ cardTopCode.code }}</strong></p>
-                    {% elif provider.codes.length > 0 %}
-                    <p class="discount">No active code right now</p>
+            {% if provider.codes.length > 0 or (key | hasContentFile) %}
+            {% set topCode = provider.codes | bestValidCode %}
+            <tr class="provider-row" data-search="{{ (provider.name + ' ' + provider.description) | lower }}">
+                <td data-label="Provider" class="pt-name">
+                    {% if provider.logo %}<img src="{{ provider.logo }}" alt="" class="pt-logo" loading="lazy" height="28">{% endif %}
+                    <a href="/{{ key }}/">{{ provider.name }}</a>
+                </td>
+                <td data-label="Best code">
+                    {% if topCode %}
+                    <button type="button" class="copy-code-btn deal-copy" data-code="{{ topCode.code }}" aria-label="Copy code {{ topCode.code }}">{{ topCode.code }}</button>
+                    <span class="pt-discount">{{ topCode.discount | niceCase }}{% if topCode.code == "ADAMANDLINDS" %} (our code){% endif %}</span>
                     {% else %}
-                    <p class="discount">Coming soon</p>
+                    <span class="pt-none">No active code right now</span>
                     {% endif %}
-                    <p>{{ provider.description }}</p>
-                    <span class="provider-card-cta">View {{ provider.name }} deals &rarr;</span>
-                </div>
-            </a>
+                </td>
+                <td data-label="Rating">{% if provider.rating %}{{ provider.rating }}{% else %}n/a{% endif %}</td>
+                <td data-label="Plan types" class="pt-types">{% set types = [] %}{% if provider.globalRegionalPackage %}{% set types = types.concat(["Global/regional"]) %}{% endif %}{% if provider.unlimitedData %}{% set types = types.concat(["Unlimited"]) %}{% endif %}{% if provider.smsIncluded %}{% set types = types.concat(["SMS"]) %}{% endif %}{{ types | join(", ") if types.length else "Per-country data" }}</td>
+                <td class="pt-more"><a href="/{{ key }}/">Codes and review &rarr;</a></td>
+            </tr>
+            {% endif %}
             {% endfor %}
-        </div>
+            </tbody>
+        </table>
         <p class="providers-empty">No providers match that search.</p>
+        <p class="providers-soon">Coming soon, no codes yet:
+            {% for key, provider in codes %}{% if provider.codes.length == 0 and not (key | hasContentFile) %}<a href="/{{ key }}/">{{ provider.name }}</a>{% if not loop.last %}, {% endif %}{% endif %}{% endfor %}.
+        </p>
     </section>
-
-    <div class="comparison-table-container">
-      <h2>Side-by-side: codes, ratings and plan types</h2>
-      <table class="comparison-table">
-        <thead>
-          <tr>
-            <th></th>
-            <th></th>
-            <th>Best Discount</th>
-            <th>Rating</th>
-            <th>Global Packages <i class="fa fa-globe"></i></th>
-            <th>SMS Plans <i class="fa fa-mobile-alt"></i></th>
-            <th>Unlimited Data Plans <i class="fa fa-bolt"></i></th>
-          </tr>
-        </thead>
-        <tbody>
-          {% for key, provider in codes %}
-          {% set topCode = provider.codes | bestValidCode %}
-          <tr>
-            <td>
-                <a href="/{{ key }}/" class="provider-link-btn">
-                {{ provider.name }}
-                </a>
-            </td>
-            <td>
-              <div class="provider-logo">
-                {% if provider.logo %}
-                  <img src="{{ provider.logo }}" alt="{{ provider.name }} logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-                  <span class="logo-fallback" style="display:none;">{{ provider.name }}</span>
-                {% else %}
-                  <span class="logo-fallback">{{ provider.name }}</span>
-                {% endif %}
-              </div>
-            </td>
-            <td class="best-discount-cell">
-                {% if topCode and topCode.code and topCode.discount %}
-                <strong>{{ topCode.discount }}</strong> <span class="discount-code">({{ topCode.code }})</span>
-                {% if topCode.code == "ADAMANDLINDS" %}
-                <span class="our-code-badge our-code-badge--table"><i class="fas fa-star"></i> Ours</span>
-                {% endif %}
-                {% elif provider.codes.length > 0 %}
-                <span class="table-empty">No active code</span>
-                {% else %}
-                <span class="table-empty">Coming soon</span>
-                {% endif %}
-            </td>
-            <td>
-              {% if provider.totalScore %}
-                <span class="star-rating">
-                  {% set score = provider.totalScore | int %}
-                  {% for i in range(1, 6) %}
-                    {% if i <= score %}
-                      <i class="fa fa-star star-on"></i>
-                    {% else %}
-                      <i class="fa fa-star star-off"></i>
-                    {% endif %}
-                  {% endfor %}
-                  <span class="score-label">{{ score }}/5</span>
-                </span>
-              {% else %}
-                <span class="table-empty">N/A</span>
-              {% endif %}
-            </td>
-            <td>
-              {% if provider.globalRegionalPackage %}
-                <i class="fa fa-check"></i>
-              {% else %}
-                <i class="fa fa-times"></i>
-              {% endif %}
-            </td>
-            <td>
-              {% if provider.smsIncluded %}
-                <i class="fa fa-check"></i>
-              {% else %}
-                <i class="fa fa-times"></i>
-              {% endif %}
-            </td>
-            <td>
-              {% if provider.unlimitedData %}
-                <i class="fa fa-check"></i>
-              {% else %}
-                <i class="fa fa-times"></i>
-              {% endif %}
-            </td>
-          </tr>
-          {% endfor %}
-        </tbody>
-      </table>
-    </div>
-
 
     <!-- Guides -->
     <section class="home-guides">
