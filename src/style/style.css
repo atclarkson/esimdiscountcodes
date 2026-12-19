@@ -1038,11 +1038,10 @@ main {
 }
 
 .article-content blockquote {
-  border-left: 4px solid #4D8374;
   background: #EAF0EE;
   padding: 1rem 1.5rem;
   margin: 1.5rem 0;
-  border-radius: 0 8px 8px 0;
+  border-radius: 8px;
 }
 
 .article-content blockquote p {
@@ -1293,11 +1292,10 @@ main {
 }
 
 .content-section blockquote {
-  border-left: 4px solid #4D8374;
   background: #EAF0EE;
   padding: 1rem 1.5rem;
   margin: 1.5rem 0;
-  border-radius: 0 8px 8px 0;
+  border-radius: 8px;
 }
 
 .content-section blockquote p {
@@ -2715,46 +2713,56 @@ main {
   transform: translateX(3px);
 }
 
-/* ---- Homepage overhaul (Dec 2026) ---- */
-.hero--home { padding: 3.5rem 1.5rem 3rem; margin-bottom: 2.5rem; background: linear-gradient(180deg, var(--bg-warm) 0%, var(--bg-page) 100%); border-radius: 0 0 28px 28px; }
-.hero--home h1 { font-size: 2.75rem; line-height: 1.15; }
-.hero-eyebrow { display: inline-block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--brand-accent); background: var(--surface); border: 1px solid var(--border); border-radius: 9999px; padding: 0.3rem 0.9rem; margin: 0 0 1.25rem; }
-.hero-actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.75rem; }
-.btn-hero { display: inline-block; padding: 0.85rem 1.6rem; border-radius: 9999px; font-weight: 600; text-decoration: none; color: var(--brand-primary); background: var(--surface); border: 1px solid var(--border); }
-.btn-hero:hover { border-color: var(--brand-accent); color: var(--brand-accent); }
-.btn-hero--primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
-.btn-hero--primary:hover { background: var(--brand-primary-deep); color: #fff; border-color: var(--brand-primary-deep); }
-.home-section-lede { color: var(--muted); max-width: 720px; font-size: 1.05rem; margin: 0 0 1.5rem; }
+/* ---- Homepage (Dec 2026) ---- */
+.hero--home { text-align: left; padding: 3rem 1rem 2rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border); }
+.hero--home h1 { font-size: 2.75rem; line-height: 1.1; margin: 0 0 1rem; max-width: 18ch; }
+.hero--home .hero-subtitle { margin: 0 0 1.5rem; max-width: 62ch; font-size: 1.1rem; }
+.hero--home .hero-search { margin: 0 0 1rem; max-width: 460px; }
+.hero--home .hero-search input { border-radius: 8px; box-shadow: none; }
+.hero--home .hero-stats { display: block; color: var(--muted); font-size: 0.95rem; margin: 0; }
+.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.btn-hero { display: inline-block; padding: 0.7rem 1.25rem; border-radius: 6px; font-weight: 600; text-decoration: none; color: var(--brand-primary); border: 1px solid var(--brand-primary); }
+.btn-hero:hover { background: var(--bg-warm); }
+.btn-hero--primary { background: var(--brand-primary); color: #fff; }
+.btn-hero--primary:hover { background: var(--brand-primary-deep); }
+.home-section-lede { color: var(--muted); max-width: 68ch; font-size: 1.05rem; margin: 0 0 1.25rem; }
 .home-deals, .home-topic, .home-guides, .home-faq { margin: 0 0 3rem; padding: 0 1rem; }
-.home-deals h2, .home-topic h2, .home-guides h2, .home-faq h2 { font-size: 1.75rem; color: var(--text); margin-bottom: 0.5rem; }
-.home-deals h2 i { color: var(--brand-accent); margin-right: 0.4rem; font-size: 1.3rem; }
-.deal-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
-.deal-item { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--brand-accent); border-radius: 14px; padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: 0.6rem; }
-.deal-provider { font-weight: 700; color: var(--brand-primary); text-decoration: none; display: block; font-size: 1.1rem; }
-.deal-discount { color: var(--text); font-size: 0.95rem; }
-.deal-meta { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
-.deal-code { background: var(--tan-bg); color: var(--tan-text); border: 1px dashed var(--tan); border-radius: 8px; padding: 0.2rem 0.6rem; font-weight: 700; }
-.deal-expiry { color: var(--error); font-size: 0.88rem; font-weight: 600; }
-.home-topic { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 2rem 1.75rem; margin-left: 1rem; margin-right: 1rem; }
+.home-deals h2, .home-topic h2, .home-guides h2, .home-faq h2 { font-size: 1.6rem; color: var(--text); margin: 0 0 0.5rem; }
+.deal-table { width: 100%; border-collapse: collapse; background: var(--surface); }
+.deal-table th { text-align: left; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding: 0.6rem 0.75rem; border-bottom: 2px solid var(--text); }
+.deal-table td { padding: 0.85rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.deal-table td a { font-weight: 700; color: var(--brand-primary); text-decoration: none; }
+.deal-table td a:hover { text-decoration: underline; }
+.deal-expiry { color: var(--error); font-weight: 600; white-space: nowrap; }
+.deal-copy { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.9rem; padding: 0.35rem 0.7rem; border-radius: 4px; border: 1px dashed var(--brand-primary); background: var(--tan-bg); color: var(--tan-text); cursor: pointer; display: inline-block; }
+.deal-copy:hover { background: var(--bg-warm); border-style: solid; }
+.home-topic { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+.home-topic > .topic-kicker, .home-topic > h2, .home-topic > .home-section-lede, .home-topic > .topic-tips, .home-topic > .topic-links { grid-column: 1; }
+.home-topic > .topic-picks { grid-column: 2; grid-row: 1 / span 5; margin: 0; }
 .topic-kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--brand-accent); margin: 0 0 0.4rem; }
-.topic-picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
-.topic-pick { background: var(--bg-page); border-radius: 16px; padding: 1.25rem; display: flex; flex-direction: column; gap: 0.4rem; }
-.topic-pick h3 { margin: 0; font-size: 1.2rem; }
-.topic-pick h3 a { color: var(--brand-primary); text-decoration: none; }
-.topic-pick p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-.topic-pick .topic-pick-label { color: var(--brand-accent); font-weight: 700; font-size: 0.85rem; }
-.topic-pick .topic-pick-code { color: var(--text); }
-.topic-pick-link { margin-top: auto; padding-top: 0.5rem; color: var(--brand-accent); font-weight: 600; text-decoration: none; font-size: 0.95rem; }
+.topic-pick { padding: 1rem 0; border-bottom: 1px solid var(--border); }
+.topic-pick:first-child { padding-top: 0; }
+.topic-pick dt { font-weight: 700; color: var(--text); margin: 0 0 0.25rem; }
+.topic-pick dd { margin: 0; color: var(--muted); }
+.topic-pick-name { font-weight: 700; color: var(--brand-primary); text-decoration: none; margin-right: 0.35rem; }
+.topic-pick-name:hover { text-decoration: underline; }
+.topic-pick-code { display: block; margin-top: 0.3rem; color: var(--text); font-size: 0.92rem; }
 .topic-tips { margin: 0 0 1rem 1.1rem; padding: 0; color: var(--text); }
 .topic-tips li { margin-bottom: 0.4rem; }
 .topic-links { color: var(--muted); font-size: 0.95rem; margin: 0; }
 .topic-links a { color: var(--brand-accent); font-weight: 600; text-decoration: none; }
-.guide-links { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-.guide-link { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.8rem 1.1rem; color: var(--brand-primary); font-weight: 600; text-decoration: none; }
-.guide-link:hover { border-color: var(--brand-accent); }
+.topic-links a:hover { text-decoration: underline; }
+.guide-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.guide-link { color: var(--brand-primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .star-on { color: #ffc107; }
 .star-off { color: #e4e5e9; }
-@media (max-width: 640px) {
+@media (max-width: 800px) {
   .hero--home h1 { font-size: 2rem; }
-  .home-topic { padding: 1.5rem 1.1rem; }
+  .home-topic { display: block; }
+  .home-topic > .topic-picks { margin: 1.5rem 0; }
+  .deal-table thead { display: none; }
+  .deal-table tr { display: block; border-bottom: 1px solid var(--border); padding: 0.6rem 0; }
+  .deal-table td { display: flex; gap: 0.75rem; border: 0; padding: 0.2rem 0.5rem; }
+  .deal-table td::before { content: attr(data-label); flex: 0 0 5.5rem; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
 }
+.deal-table td.deal-expiry::before { color: var(--muted); font-weight: 400; }

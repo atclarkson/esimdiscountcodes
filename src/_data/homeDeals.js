@@ -20,6 +20,7 @@ module.exports = function () {
         discount: c.discount,
         expiryDate: c.expiryDate,
         daysLeft: Math.round(ms / 86400000),
+        terms: c.terms || "",
         isOwn: c.type === "affiliate",
       });
     }

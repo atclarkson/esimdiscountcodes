@@ -125,7 +125,8 @@
         "lastTested": "2026-10-30",
         "expiryDate": "2026-12-31",
         "isPrimary": true,
-        "type": "public"
+        "type": "public",
+        "terms": "New customers, first purchase."
       },
       {
         "code": "NEWTOAIRALO50",
@@ -135,7 +136,8 @@
         "lastTested": "2026-12-19",
         "expiryDate": "2026-12-28",
         "isPrimary": false,
-        "type": "public"
+        "type": "public",
+        "terms": "New customers only, first purchase, max $10 off."
       },
       {
         "code": "AIRALOESIM10",
@@ -145,7 +147,8 @@
         "lastTested": "2026-09-27",
         "expiryDate": "2026-12-31",
         "isPrimary": false,
-        "type": "public"
+        "type": "public",
+        "terms": "Existing customers, orders of $10 or more."
       },
       {
         "code": "JOHANN4201",
@@ -338,7 +341,8 @@
         "lastTested": "2026-12-19",
         "expiryDate": "2027-01-04",
         "isPrimary": false,
-        "type": "public"
+        "type": "public",
+        "terms": "All data plans except monthly plans. One use, cannot be combined."
       },
       {
         "code": "ENCHANTEE",
