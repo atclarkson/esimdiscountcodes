@@ -639,7 +639,7 @@
         "discount": "22% OFF",
         "description": "Found directly advertised on Nomad's own homepage on 2026-12-13 as \"Get 22% OFF your next Nomad eSIM with code GIFT22\". Not tested by us at checkout, so we don't know which plans it covers or whether it is a limited-time promotion. Treat it as unconfirmed until it has been tried.",
         "verified": false,
-        "lastTested": "2026-12-18",
+        "lastTested": "2026-12-19",
         "expiryDate": null,
         "isPrimary": false,
         "type": "public",
@@ -1508,7 +1508,7 @@
         "discount": "10% OFF ESIM",
         "description": "Public discount code advertised on eSIM Card's site",
         "verified": true,
-        "lastTested": "2026-12-18",
+        "lastTested": "2026-12-19",
         "expiryDate": null,
         "isPrimary": true,
         "type": "public"
