@@ -195,3 +195,5 @@
 (2026-12-22 run: no Search Console data. Added a genuine SimLocal alternative link (CHRISTMAS2026, 20% off Orange plans) to the Orange page in en/de/es. /de/orange/ is one of the better-ranking pages, simlocal had no inbound link from it.)
 
 (2026-12-22 second run: no Search Console data. No link added.)
+
+(2026-12-22 third run: no Search Console data. No link added; this run removed the dead SimOptions affiliate link instead.)
