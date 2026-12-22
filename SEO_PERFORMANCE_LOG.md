@@ -191,3 +191,5 @@
 (2026-12-21 run: no new Search Console data supplied. bnesim and orange already link to airalo, yesim, nomad and ubigi, so no link added.)
 
 (2026-12-21 second run: no new Search Console data supplied. bnesim and orange already link to airalo, yesim, nomad and ubigi, so no link added.)
+
+(2026-12-22 run: no Search Console data. Added a genuine SimLocal alternative link (CHRISTMAS2026, 20% off Orange plans) to the Orange page in en/de/es. /de/orange/ is one of the better-ranking pages, simlocal had no inbound link from it.)

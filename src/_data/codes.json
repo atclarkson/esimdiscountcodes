@@ -458,6 +458,18 @@
         "isInvalid": false
       },
       {
+        "code": "CHRISTMAS2026",
+        "discount": "20% OFF ORANGE ESIM PLANS (UNTIL 31 DEC)",
+        "description": "20% off all Orange eSIM plans on SimLocal until 31 December 2026. Announced in SimLocal's own Christmas email to us on 21 December 2026. It only covers the Orange (France-based) plans, not the whole catalogue, so ADAMANDLINDS stays the better all-round code.",
+        "verified": true,
+        "lastTested": "2026-12-22",
+        "expiryDate": "2026-12-31",
+        "isPrimary": false,
+        "type": "public",
+        "isInvalid": false,
+        "terms": "Orange eSIM plans only. Ends 31 December 2026."
+      },
+      {
         "code": "EMMANUEL",
         "discount": "SPECIAL 5% OFF ESIM",
         "description": "Special 5% off eSIM plans",
