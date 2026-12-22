@@ -1435,6 +1435,20 @@ main {
   margin: 0.75rem 0 0 0;
 }
 
+.content-hint {
+  color: #63553F;
+  margin: 0.75rem 0 0 0;
+}
+
+.content-lead {
+  font-weight: 600;
+  color: #012F45;
+}
+
+.content-lead--spaced {
+  margin-top: 1rem;
+}
+
 .decision-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
