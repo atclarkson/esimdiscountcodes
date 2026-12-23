@@ -201,3 +201,5 @@
 (2026-12-23 run: no Search Console data. Added Nomad and Yesim as real alternatives on the ByteSIM page (en/de/es) for readers whose destination has no ByteSIM local number. ByteSIM is a small provider page with no prior links to either.)
 
 (2026-12-23 second run: no Search Console data. Added a real multi-country alternative link from the SimLocal page to Airalo and Yesim (en/de/es). SimLocal had no inbound link to either buried page.)
+
+(2026-12-24 run: no Search Console data. Added Yesim as a real regional-plan alternative on the eSIM Card page (en/de/es); eSIM Card had no link to any buried page. Fixed the Spanish page's Airhub link to point at /es/airhub/.)
