@@ -199,3 +199,5 @@
 (2026-12-22 third run: no Search Console data. No link added; this run removed the dead SimOptions affiliate link instead.)
 
 (2026-12-23 run: no Search Console data. Added Nomad and Yesim as real alternatives on the ByteSIM page (en/de/es) for readers whose destination has no ByteSIM local number. ByteSIM is a small provider page with no prior links to either.)
+
+(2026-12-23 second run: no Search Console data. Added a real multi-country alternative link from the SimLocal page to Airalo and Yesim (en/de/es). SimLocal had no inbound link to either buried page.)
