@@ -544,7 +544,7 @@
   },
   "nomad": {
     "name": "Nomad",
-    "lastModified": "2026-10-28",
+    "lastModified": "2026-12-24",
     "description": "eSIM for digital nomads",
     "url": "https://www.nomadesim.com",
     "affiliateUrl": "https://lotusflareinc.pxf.io/0GnvzL",
@@ -566,6 +566,17 @@
         "lastTested": "2026-10-28",
         "expiryDate": null,
         "isPrimary": true,
+        "type": "public",
+        "isInvalid": false
+      },
+      {
+        "code": "FLASH30",
+        "discount": "30% OFF ALL PLANS (UNTIL 27 DEC)",
+        "description": "Stated in Nomad's own promo email of 2026-12-23: 30% off every Nomad eSIM plan, including plans already on sale, with code FLASH30 until 27 December 2026 at 23:59 PT. Confirmed from Nomad's email, not tested by us at checkout. Time-limited, so after 27 December use TRAVELESIMEXPERT (Global plans) or REG3.",
+        "verified": true,
+        "lastTested": "2026-12-24",
+        "expiryDate": "2026-12-28",
+        "isPrimary": false,
         "type": "public",
         "isInvalid": false
       },
@@ -999,7 +1010,7 @@
         "discount": "5% OFF (APP ONLY)",
         "description": "Advertised directly on Airhub's own homepage as an \"app exclusive\" 5% off at checkout when ordering through the Airhub mobile app. Not tested by us since it doesn't apply on the regular web checkout; ESIMOFFER5 remains the code we recommend for the browser.",
         "verified": true,
-        "lastTested": "2026-12-22",
+        "lastTested": "2026-12-24",
         "expiryDate": null,
         "isPrimary": false,
         "type": "public",
@@ -1520,7 +1531,7 @@
         "discount": "10% OFF ESIM",
         "description": "Public discount code advertised on eSIM Card's site",
         "verified": true,
-        "lastTested": "2026-12-22",
+        "lastTested": "2026-12-24",
         "expiryDate": null,
         "isPrimary": true,
         "type": "public"

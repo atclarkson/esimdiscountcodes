@@ -203,3 +203,5 @@
 (2026-12-23 second run: no Search Console data. Added a real multi-country alternative link from the SimLocal page to Airalo and Yesim (en/de/es). SimLocal had no inbound link to either buried page.)
 
 (2026-12-24 run: no Search Console data. Added Yesim as a real regional-plan alternative on the eSIM Card page (en/de/es); eSIM Card had no link to any buried page. Fixed the Spanish page's Airhub link to point at /es/airhub/.)
+
+(2026-12-24 second run: no Search Console data. No link added; this run added Nomad FLASH30 (30% off, until 27 Dec) from Nomad's own email, confirmed on nomadesim.com.)
