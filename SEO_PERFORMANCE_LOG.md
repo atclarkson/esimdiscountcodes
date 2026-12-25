@@ -207,3 +207,5 @@
 (2026-12-24 second run: no Search Console data. No link added; this run added Nomad FLASH30 (30% off, until 27 Dec) from Nomad's own email, confirmed on nomadesim.com.)
 
 (2026-12-25 run: no Search Console data. Added Airalo as a real global/regional alternative on the GlobaleSIM page (en/de/es). Fixed de/es GlobaleSIM alternatives pointing at English Ubigi/Airhub pages; they now link to localized pages.)
+
+(2026-12-25 second run: no Search Console data. Added Nomad (Global-EX long-trip bundles) as a real alternative on the Instabridge page (en/de/es); Instabridge had no link to Nomad. Localized the de/es Instabridge links to Airhub and RedteaGO.)
