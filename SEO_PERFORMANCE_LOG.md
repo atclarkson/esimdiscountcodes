@@ -209,3 +209,5 @@
 (2026-12-25 run: no Search Console data. Added Airalo as a real global/regional alternative on the GlobaleSIM page (en/de/es). Fixed de/es GlobaleSIM alternatives pointing at English Ubigi/Airhub pages; they now link to localized pages.)
 
 (2026-12-25 second run: no Search Console data. Added Nomad (Global-EX long-trip bundles) as a real alternative on the Instabridge page (en/de/es); Instabridge had no link to Nomad. Localized the de/es Instabridge links to Airhub and RedteaGO.)
+
+(2026-12-26 run: no Search Console data. Added Yesim as a real rolling-balance alternative on the Saily page (en/de/es); Saily had no link to Yesim.)
