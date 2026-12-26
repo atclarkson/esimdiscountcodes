@@ -213,3 +213,5 @@
 (2026-12-26 run: no Search Console data. Added Yesim as a real rolling-balance alternative on the Saily page (en/de/es); Saily had no link to Yesim.)
 
 (2026-12-26 second run: no Search Console data. Added Ubigi as a real carrier-backed alternative on the AloSIM page and Nomad (Global-EX long-trip bundles) on the RedteaGO page (en/de/es). Both small-provider pages had no link to those buried pages. Reconfirmed FLASH30 on nomadesim.com and ESIM10 on esimcard.com.)
+
+(2026-12-27 run: no Search Console data. Added Yesim as a real rolling-balance alternative on the Airhub page (en/de/es); Airhub linked only to Airalo. Localized de/es Airhub links to Airalo, SimLocal, Holafly, Saily.)
