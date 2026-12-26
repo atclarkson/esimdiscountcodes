@@ -574,7 +574,7 @@
         "discount": "30% OFF ALL PLANS (UNTIL 27 DEC)",
         "description": "Stated in Nomad's own promo email of 2026-12-23: 30% off every Nomad eSIM plan, including plans already on sale, with code FLASH30 until 27 December 2026 at 23:59 PT. Confirmed from Nomad's email, not tested by us at checkout. Time-limited, so after 27 December use TRAVELESIMEXPERT (Global plans) or REG3.",
         "verified": true,
-        "lastTested": "2026-12-24",
+        "lastTested": "2026-12-26",
         "expiryDate": "2026-12-28",
         "isPrimary": false,
         "type": "public",
@@ -1531,7 +1531,7 @@
         "discount": "10% OFF ESIM",
         "description": "Public discount code advertised on eSIM Card's site",
         "verified": true,
-        "lastTested": "2026-12-25",
+        "lastTested": "2026-12-26",
         "expiryDate": null,
         "isPrimary": true,
         "type": "public"
