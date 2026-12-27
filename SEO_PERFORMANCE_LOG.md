@@ -217,3 +217,5 @@
 (2026-12-27 run: no Search Console data. Added Yesim as a real rolling-balance alternative on the Airhub page (en/de/es); Airhub linked only to Airalo. Localized de/es Airhub links to Airalo, SimLocal, Holafly, Saily.)
 
 (2026-12-27 second run: no Search Console data. No cross-link added; this run added the French SimLocal page (/fr/simlocal/, with CHRISTMAS2026 and the Heathrow photo) and a new English guide, /esim-with-phone-number/, linked from the what-is-eSIM article and linking to eight provider pages including buried ones.)
+
+(2026-12-27 third run: no Search Console data. No cross-link added; this run added the French Holafly page (/fr/holafly/) with hreflang trio to the other languages. French now covers bnesim, orange, simlocal, holafly.)

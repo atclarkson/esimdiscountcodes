@@ -40,5 +40,26 @@
         "description": "5 % de réduction sur votre commande SimLocal"
       }
     }
+  },
+  "holafly": {
+    "description": "Forfaits eSIM internationaux pour voyageurs",
+    "codes": {
+      "ADAMANDLINDS": {
+        "discount": "5 % DE RÉDUCTION SUR UNE ESIM UNIQUE / 10 % SUR LES FORFAITS MENSUELS",
+        "description": "5 % de réduction sur une eSIM unique, ou 10 % sur un forfait eSIM mensuel"
+      },
+      "STEPHANDPETE": {
+        "discount": "RÉDUCTION SPÉCIALE SUR TOUT FORFAIT ESIM",
+        "description": "Obtenez une réduction spéciale sur n'importe quel forfait eSIM"
+      },
+      "MIKEANDASHLEY": {
+        "discount": "5 % DE RÉDUCTION SUR VOTRE ESIM",
+        "description": "5 % de réduction sur votre eSIM. Bon voyage !"
+      },
+      "MYESIMNOW5": {
+        "discount": "5 % DE RÉDUCTION SUR VOTRE PROCHAINE COMMANDE",
+        "description": "Obtenez 5 % de réduction sur votre prochaine commande"
+      }
+    }
   }
 }
