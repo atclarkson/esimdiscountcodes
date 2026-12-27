@@ -143,6 +143,8 @@ Since you're here for discount codes anyway:
 
 eSIM technology eliminates the hassle of physical SIM cards when traveling. Instead of hunting for local phone shops or paying ridiculous roaming fees, you buy data online and activate instantly.
 
+Wondering whether you need calls or a local number too? See [which eSIMs include a phone number](/esim-with-phone-number/).
+
 **Ready to try it?** Check out our [discount codes for eSIM providers](/) and save some money while you're at it.
 
 ---

@@ -11,5 +11,34 @@
         "description": "Nous avons vérifié directement la boutique d'Orange Travel (travel.orange.com) et n'avons trouvé aucun champ de code promo ni système de réduction par code au paiement ; ses réductions sont des prix barrés automatiques sur les plus gros forfaits (elle annonce actuellement jusqu'à 50 % de réduction comme offre temporaire, sans code). Nous n'avons pas trouvé AW0 annoncé ni fonctionnel sur le vrai site, nous l'avons donc marqué comme invalide."
       }
     }
+  },
+  "simlocal": {
+    "description": "Forfaits eSIM locaux dans le monde entier",
+    "codes": {
+      "ADAMANDLINDS": {
+        "discount": "10 % DE RÉDUCTION SUR TOUS LES FORFAITS",
+        "description": "Meilleur code SimLocal, confirmé en achetant un vrai forfait Royaume-Uni avec. Le seul code qui donne 10 % ; les autres codes publics donnent 5 %."
+      },
+      "CHRISTMAS2026": {
+        "discount": "20 % DE RÉDUCTION SUR LES FORFAITS ESIM ORANGE (JUSQU'AU 31 DÉC.)",
+        "description": "20 % de réduction sur tous les forfaits eSIM Orange de SimLocal jusqu'au 31 décembre 2026. Annoncé dans l'e-mail de Noël de SimLocal du 21 décembre 2026. Ne couvre que les forfaits Orange, pas tout le catalogue, ADAMANDLINDS reste donc le meilleur code pour le reste."
+      },
+      "EMMANUEL": {
+        "discount": "5 % DE RÉDUCTION SPÉCIALE SUR LES ESIM",
+        "description": "5 % de réduction spéciale sur les forfaits eSIM"
+      },
+      "LUKEPALMS": {
+        "discount": "5 % DE RÉDUCTION SUR VOTRE PREMIÈRE ESIM",
+        "description": "5 % de réduction sur votre premier achat d'eSIM"
+      },
+      "SAVANNAH": {
+        "discount": "5 % DE RÉDUCTION SUPPLÉMENTAIRE SUR VOTRE FORFAIT",
+        "description": "5 % de réduction supplémentaire sur votre forfait eSIM"
+      },
+      "TWOROAMING": {
+        "discount": "5 % DE RÉDUCTION SUR VOTRE COMMANDE",
+        "description": "5 % de réduction sur votre commande SimLocal"
+      }
+    }
   }
 }

@@ -215,3 +215,5 @@
 (2026-12-26 second run: no Search Console data. Added Ubigi as a real carrier-backed alternative on the AloSIM page and Nomad (Global-EX long-trip bundles) on the RedteaGO page (en/de/es). Both small-provider pages had no link to those buried pages. Reconfirmed FLASH30 on nomadesim.com and ESIM10 on esimcard.com.)
 
 (2026-12-27 run: no Search Console data. Added Yesim as a real rolling-balance alternative on the Airhub page (en/de/es); Airhub linked only to Airalo. Localized de/es Airhub links to Airalo, SimLocal, Holafly, Saily.)
+
+(2026-12-27 second run: no Search Console data. No cross-link added; this run added the French SimLocal page (/fr/simlocal/, with CHRISTMAS2026 and the Heathrow photo) and a new English guide, /esim-with-phone-number/, linked from the what-is-eSIM article and linking to eight provider pages including buried ones.)
