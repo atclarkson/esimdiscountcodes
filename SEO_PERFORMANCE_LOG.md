@@ -219,3 +219,5 @@
 (2026-12-27 second run: no Search Console data. No cross-link added; this run added the French SimLocal page (/fr/simlocal/, with CHRISTMAS2026 and the Heathrow photo) and a new English guide, /esim-with-phone-number/, linked from the what-is-eSIM article and linking to eight provider pages including buried ones.)
 
 (2026-12-27 third run: no Search Console data. No cross-link added; this run added the French Holafly page (/fr/holafly/) with hreflang trio to the other languages. French now covers bnesim, orange, simlocal, holafly.)
+
+(2026-12-28 run: no Search Console data. No cross-link added; this run added the French Yesim page (/fr/yesim/, hreflang trio to en/de/es). It links to French Holafly, BNEsim and Orange, giving the buried Yesim page its first inbound links from the French pages. French now covers bnesim, orange, simlocal, holafly, yesim.)

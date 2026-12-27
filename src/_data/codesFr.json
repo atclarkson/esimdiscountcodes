@@ -61,5 +61,26 @@
         "description": "Obtenez 5 % de réduction sur votre prochaine commande"
       }
     }
+  },
+  "yesim": {
+    "description": "Solutions eSIM mondiales",
+    "codes": {
+      "TEE20": {
+        "discount": "20 % DE RÉDUCTION SUR VOTRE PREMIER ACHAT D'ESIM",
+        "description": "20 % de réduction sur votre premier achat d'eSIM"
+      },
+      "WELCOMETOYESIM": {
+        "discount": "15 % DE RÉDUCTION SUR VOTRE PREMIER ACHAT D'ESIM",
+        "description": "15 % de réduction sur votre premier achat d'eSIM via le programme de fidélité Yesim"
+      },
+      "TRAVELFREE": {
+        "discount": "3 € DE RÉDUCTION SUR VOTRE COMMANDE",
+        "description": "3 € de réduction sur votre commande"
+      },
+      "BONUS3": {
+        "discount": "3 € DE BONUS",
+        "description": "3 € de bonus sur votre compte"
+      }
+    }
   }
 }

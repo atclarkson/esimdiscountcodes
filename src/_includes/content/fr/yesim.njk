@@ -1,0 +1,162 @@
+<!-- Yesim Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  <div class="content-callout">
+    <h2>Meilleur code promo Yesim &bull; {{ buildMonthYear }}</h2>
+    <p>
+      Utilisez <strong>{{ provider.primaryCode }}</strong> pour <strong>{{ primary.discount | lower }}</strong>. C'est un code public, pas le nôtre. Nous sommes désormais affiliés à Yesim, mais Yesim ne nous a pas encore donné de code de réduction personnel ; nous l'afficherons ici dès que ce sera le cas.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <!-- Headline -->
+  <h2>Ce qui distingue vraiment Yesim</h2>
+  <p>
+    La plupart des applications eSIM de ce site vous vendent un volume de données fixe, et la relation s'arrête là jusqu'au prochain achat. Les forfaits « Pay &amp; Fly » de Yesim fonctionnent plutôt comme un solde prépayé : vous achetez des données en dollars plutôt qu'en gigaoctets, à partir de 1,10 $/Go, et ce que vous n'utilisez pas est reporté au lieu d'expirer à la fin du voyage. Si vous voyagez souvent et rechargez le même solde de voyage en voyage plutôt que d'acheter un nouveau bloc à chaque fois, c'est un modèle vraiment différent des forfaits à Go ou à durée fixes que vendent <a href="/airhub/">Airhub</a> (en anglais) et la plupart des autres fournisseurs ici.
+  </p>
+  <p>
+    Yesim annonce aussi un changement automatique de réseau (qu'ils appellent « SwitchLess Networks ») sur plus de 800 réseaux partenaires, de sorte que l'eSIM passe sur l'opérateur local au meilleur signal au lieu de vous enfermer sur un seul réseau partenaire comme beaucoup d'eSIM mono-opérateur. Nous n'avons pas mesuré ce changement de réseau sur le terrain : considérez-le comme une affirmation de Yesim, pas comme un fait vérifié par nos soins.
+  </p>
+
+  <!-- Codes -->
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      {% for code in provider.codes %}
+      {% if not code.isInvalid %}
+      <li><strong>{{ code.code }}</strong> : {{ code.discount | lower }}</li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+    <p class="content-hint">Si un code ne s'applique pas au paiement, rechargez le panier ou essayez dans une fenêtre de navigation privée, puis recommencez.</p>
+  </div>
+
+  <!-- Real operational note -->
+  <h2>La politique de remboursement est meilleure que chez la plupart des applications eSIM</h2>
+  <p>
+    Yesim annonce une garantie de remboursement de 30 jours sur les forfaits non utilisés, via sa propre politique, et pas seulement pour les eSIM qui ne s'activent pas. La plupart des fournisseurs de ce site, y compris les concurrents moins chers de Yesim, ne remboursent que les forfaits qui ne se sont jamais connectés et considèrent tout forfait activé comme définitif. C'est utile à savoir si vous achetez avant le départ sans être sûr de vraiment utiliser le forfait.
+  </p>
+  <p>
+    La contrepartie, c'est le prix. Yesim se situe dans notre catégorie « Cher » : les forfaits à la journée vont d'environ 1,56 $ à 31 $ selon la destination, nettement au-dessus de ce que facturent <a href="/fr/holafly/">Holafly</a> ou <a href="/airhub/">Airhub</a> (en anglais) pour une couverture comparable. Vous payez la souplesse du remboursement et le modèle de solde Pay &amp; Fly, pas le tarif le plus bas au Go.
+  </p>
+
+  <!-- How to -->
+  <h2>Appliquer un code Yesim en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>{{ provider.primaryCode }}</strong></li>
+      <li>Choisissez sur Yesim un forfait pays, régional ou un solde Pay &amp; Fly pour votre destination</li>
+      <li>Collez le code dans le champ promo au paiement et vérifiez la baisse de prix avant de payer</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <!-- Decision help -->
+  <h2>Yesim est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bon choix si</h3>
+      <ul>
+        <li>Vous voyagez souvent et voulez un solde de données reporté plutôt qu'un forfait qui expire entre deux voyages</li>
+        <li>Vous voulez pouvoir vous faire rembourser si vous achetez à l'avance et n'utilisez finalement pas le forfait</li>
+        <li>Vous préférez payer en dollars les données consommées plutôt que suivre un volume fixe en Go</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>Autres options</h3>
+      <ul>
+        <li>Vous voulez le tarif le plus bas pour un seul voyage : regardez d'abord <a href="/airhub/">Airhub</a> (en anglais) ou <a href="/fr/holafly/">Holafly</a></li>
+        <li>Vous voulez des données illimitées sans suivi de consommation : voyez <a href="/fr/holafly/">Holafly</a></li>
+        <li>Vous voulez acheter des données pour un pays maintenant et les utiliser plus tard, sans date limite : voyez <a href="/fr/bnesim/">BNEsim</a>, dont les packs sans expiration coûtent plus cher que les versions de 30 jours, ou lisez notre <a href="/compare/bnesim-vs-yesim/">comparaison BNEsim vs Yesim</a> (en anglais)</li>
+        <li>Vous voyagez uniquement en Europe et voulez des appels et SMS inclus en standard : voyez <a href="/fr/orange/">Orange Travel</a></li>
+        <li>Vous voulez une eSIM adossée à un opérateur, avec un forfait mensuel récurrent pour des voyages répétés : voyez <a href="/ubigi/">Ubigi</a> (en anglais), une marque de Transatel (groupe NTT), ou lisez notre <a href="/compare/ubigi-vs-yesim/">comparaison Ubigi vs Yesim</a> (en anglais)</li>
+        <li>Vous préférez un forfait fixe par pays pour un seul voyage plutôt qu'un solde permanent : voyez <a href="/nomad/">Nomad</a> (en anglais), ou lisez notre <a href="/compare/nomad-vs-yesim/">comparaison Nomad vs Yesim</a> (en anglais)</li>
+        <li>Vous préférez payer au gigaoctet un forfait fixe avec un plafond clair, sans solde permanent : voyez <a href="/airalo/">Airalo</a> (en anglais), ou lisez notre <a href="/compare/airalo-vs-yesim/">comparaison Airalo vs Yesim</a> (en anglais)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Savings examples -->
+  <h2>À quoi ressemble la réduction</h2>
+  <div class="content-box">
+    <ul>
+      <li>États-Unis 1 jour à 8,40 $ &rarr; 20 % de réduction économisent 1,68 $</li>
+      <li>Japon 7 jours à 19,80 $ &rarr; 20 % de réduction économisent 3,96 $</li>
+      <li>Émirats arabes unis 1 jour à 7,70 $ &rarr; 20 % de réduction économisent 1,54 $</li>
+    </ul>
+    <p class="content-note">{{ provider.primaryCode }} ne s'applique qu'à votre premier achat Yesim. Ensuite, <strong>WELCOMETOYESIM</strong> (15 % de réduction) et <strong>TRAVELFREE</strong> (3 &euro; de réduction fixes) sont les codes à essayer pour les commandes suivantes.</p>
+  </div>
+
+  <p>
+    Pour la compatibilité des appareils, consultez notre guide des <a href="/compatible-devices/">appareils compatibles eSIM</a> (en anglais).
+  </p>
+
+  <!-- CTA -->
+  <div class="content-cta">
+    <h2>Utilisez le code au paiement</h2>
+    <p>Copiez <code>{{ provider.primaryCode }}</code> puis collez-le dans le champ promo</p>
+    <p>{{ primary.discount | lower }} sur votre première eSIM Yesim.</p>
+  </div>
+
+  <!-- FAQ -->
+  <h2>FAQ code promo Yesim</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code en ce moment</h3>
+      <p><strong>{{ provider.primaryCode }}</strong> : {{ primary.discount | lower }}, pour les nouveaux clients. Les clients existants devraient plutôt essayer <strong>WELCOMETOYESIM</strong> ou <strong>TRAVELFREE</strong>.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Qu'est-ce qu'un forfait Pay &amp; Fly</h3>
+      <p>C'est l'option à solde de Yesim : vous rechargez un montant en dollars plutôt que d'acheter un volume fixe en Go, à partir de 1,10 $/Go, et le solde non utilisé est reporté sur votre prochain voyage au lieu d'expirer.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Puis-je être remboursé si je n'utilise pas le forfait</h3>
+      <p>Yesim annonce une garantie de remboursement de 30 jours sur les forfaits non utilisés, ce qui va plus loin que la plupart des fournisseurs de ce site, qui ne remboursent que les forfaits jamais connectés. Les remboursements passent par la politique de Yesim, pas par nous.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Yesim est-il l'option la moins chère</h3>
+      <p>Non. Yesim se situe dans notre catégorie de prix « Cher ». Si le prix au Go est votre critère principal, regardez Airhub ou Holafly avant d'acheter.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Yesim inclut-il un numéro de téléphone</h3>
+      <p>Non. C'est une offre de données uniquement, comme la plupart des eSIM de ce site. Les appels passent par des applications comme WhatsApp ou Viber via la connexion de données.</p>
+    </div>
+  </div>
+
+  <!-- JSON-LD aligned with on-page copy -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Quel est le meilleur code promo Yesim en ce moment ?",
+        "acceptedAnswer":{"@type":"Answer","text":"{{ provider.primaryCode }} donne {{ primary.discount | lower }} aux nouveaux clients. Les clients existants devraient plutôt essayer WELCOMETOYESIM ou TRAVELFREE."}
+      },
+      {
+        "@type":"Question",
+        "name":"Qu'est-ce qu'un forfait Yesim Pay & Fly ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Une option à solde, à partir de 1,10 $/Go, où vous rechargez un montant en dollars au lieu d'acheter un volume fixe de données, et où le solde non utilisé est reporté sur un prochain voyage au lieu d'expirer."}
+      },
+      {
+        "@type":"Question",
+        "name":"Puis-je être remboursé si je n'utilise pas un forfait Yesim ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Yesim annonce une garantie de remboursement de 30 jours sur les forfaits non utilisés, ce qui va plus loin que les concurrents qui ne remboursent que les forfaits jamais connectés."}
+      },
+      {
+        "@type":"Question",
+        "name":"Yesim est-il l'eSIM la moins chère ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Non, Yesim se situe dans la catégorie de prix Cher sur ce site. Airhub et Holafly sont moins chers pour les voyageurs qui regardent le prix au Go."}
+      },
+      {
+        "@type":"Question",
+        "name":"Yesim inclut-il un numéro de téléphone ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Non, Yesim est une offre de données uniquement. Les appels passent par des applications comme WhatsApp ou Viber via la connexion de données."}
+      }
+    ]
+  }
+  </script>
+</div>
