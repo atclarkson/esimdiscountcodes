@@ -86,8 +86,8 @@
         "description": "Probado al pagar el 28/10/2026: 20% de descuento en un plan Global-EX de 10 GB (180 días), de EUR 34,82 a EUR 27,86. Según la caja de Nomad, solo es válido en planes Global, así que no cabe esperar que se aplique a planes de un solo país."
       },
       "FLASH30": {
-        "discount": "30% DE DESCUENTO EN TODOS LOS PLANES (HASTA EL 27 DIC)",
-        "description": "Indicado en el correo promocional de Nomad del 23/12/2026: 30% de descuento en todos los planes eSIM de Nomad, incluso los ya rebajados, con el código FLASH30 hasta el 27 de diciembre de 2026 a las 23:59 PT. Confirmado por el correo de Nomad, no probado por nosotros al pagar. Es por tiempo limitado: después usa TRAVELESIMEXPERT (planes Global) o REG3."
+        "discount": "30% DE DESCUENTO EN TODOS LOS PLANES (TERMINÓ EL 27 DIC)",
+        "description": "Indicado en el correo promocional de Nomad del 23/12/2026: 30% de descuento en todos los planes eSIM de Nomad, incluso los ya rebajados, con el código FLASH30 hasta el 27 de diciembre de 2026 a las 23:59 PT. Confirmado por el correo de Nomad, no probado por nosotros al pagar. El correo de Nomad indicaba que terminó el 27 de diciembre; el banner de su página de inicio seguía visible el 29 de diciembre, pero lo listamos como terminado. Usa TRAVELESIMEXPERT (planes Global) o REG3."
       },
       "NOMCYBER20": {
         "discount": "20% DE DESCUENTO",

@@ -159,8 +159,8 @@
         "description": "Testé au paiement le 28 octobre 2026 : 20 % de réduction sur un forfait Global-EX 10 Go (180 jours), de 34,82 EUR à 27,86 EUR. Le paiement de Nomad indique qu'il n'est valable que sur les forfaits Global, ne comptez donc pas dessus pour un forfait d'un seul pays."
       },
       "FLASH30": {
-        "discount": "30 % DE RÉDUCTION SUR TOUS LES FORFAITS (JUSQU'AU 27 DÉC.)",
-        "description": "Indiqué dans l'e-mail promotionnel de Nomad du 23 décembre 2026 : 30 % de réduction sur chaque forfait eSIM Nomad, y compris ceux déjà en promotion, avec le code FLASH30 jusqu'au 27 décembre 2026 à 23 h 59 (heure du Pacifique). Confirmé par l'e-mail de Nomad, non testé par nous au paiement. Offre limitée dans le temps : après le 27 décembre, utilisez TRAVELESIMEXPERT (forfaits Global) ou REG3."
+        "discount": "30 % DE RÉDUCTION SUR TOUS LES FORFAITS (TERMINÉ LE 27 DÉC.)",
+        "description": "Indiqué dans l'e-mail promotionnel de Nomad du 23 décembre 2026 : 30 % de réduction sur chaque forfait eSIM Nomad, y compris ceux déjà en promotion, avec le code FLASH30 jusqu'au 27 décembre 2026 à 23 h 59 (heure du Pacifique). Confirmé par l'e-mail de Nomad, non testé par nous au paiement. L'e-mail de Nomad indiquait une fin le 27 décembre ; la bannière de sa page d'accueil était encore visible le 29 décembre, mais nous le listons comme terminé. Utilisez TRAVELESIMEXPERT (forfaits Global) ou REG3."
       },
       "REG3": {
         "discount": "3 $ DE RÉDUCTION SUR TOUTE ESIM",

@@ -1,0 +1,151 @@
+<!-- Nomad Content (French) -->
+<div class="content-section">
+
+  {% set best1 = provider.codes | findCode("TRAVELESIMEXPERT") %}
+  <div class="content-callout">
+    <h2>Meilleur code promo Nomad &bull; {{ buildMonthYear }}</h2>
+    <p>
+      Utilisez <strong>TRAVELESIMEXPERT</strong> pour <strong>20 % de réduction sur les forfaits Global de Nomad</strong>. Nous l'avons testé au paiement le 28 octobre 2026 : un forfait Global-EX de 10 Go (180 jours) est passé de 34,82 EUR à 27,86 EUR. C'est un code trouvé, pas le nôtre (le programme d'affiliation de Nomad ne nous en donne pas de personnel, contrairement à d'autres fournisseurs de ce site), et le paiement de Nomad indique qu'il n'est valable que sur les forfaits Global : ne comptez pas dessus pour un forfait d'un seul pays. Pour tout autre forfait, <strong>REG3</strong> retire 3 $ US sur n'importe quelle eSIM. <strong>FLASH30</strong> (30 % sur tous les forfaits) était une vente flash qui, selon l'e-mail de Nomad, s'est terminée le 27 décembre 2026. Sa bannière était encore visible sur la page d'accueil de Nomad le 29 décembre, mais nous ne l'avons pas essayé au paiement et nous ne comptons pas dessus : nous le listons comme terminé.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (best1.lastTested or buildTime) | fmtISO }}">{{ (best1.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <h2>Ce qui distingue vraiment Nomad</h2>
+  <p>
+    Les forfaits classiques de Nomad fonctionnent comme ceux de la plupart des applications eSIM de ce site : vous choisissez un pays, une région ou un forfait mondial, vous payez, vous scannez, c'est parti. La vraie différence, c'est une seconde gamme appelée <strong>Global-EX</strong> : des forfaits plus gros (10 à 50 Go) valables jusqu'à un an au lieu des 7 à 30 jours habituels, avec un prix au Go qui baisse avec le volume, environ 2,58 $/Go sur les plus gros forfaits contre environ 5,15 $/Go sur le forfait Global standard. C'est pensé pour quelqu'un qui vit réellement avec un sac à dos pendant des mois, pas pour deux semaines de vacances, et <a href="/fr/holafly/">Holafly</a> n'a rien de comparable.
+  </p>
+  <p>
+    Nomad couvre <strong>plus de 200 destinations</strong>.
+  </p>
+
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      {% for code in provider.codes %}
+      {% if not code.isInvalid %}
+      <li><strong>{{ code.code }}</strong> : {{ code.discount | lower }}</li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+    <p class="content-note">Vérifié au paiement chez Nomad le 28 octobre 2026 : WOLF a été refusé comme non valable, et BEYOND20, FALL30, NOMTRAVEL20 et NOMCYBER20 sont tous revenus expirés. Ils ne sont donc plus listés ici.</p>
+    <p class="content-hint">Si un code ne s'applique pas, rechargez le panier ou essayez dans une fenêtre de navigation privée, puis recommencez.</p>
+  </div>
+
+  <h2>Le support est une vraie conversation en direct 24h/24</h2>
+  <p>
+    Le site de Nomad annonce un support 24h/24 par chat en direct et par e-mail. Deux autres points à connaître avant d'acheter : les eSIM de Nomad prennent en charge le partage de connexion (ce n'est pas garanti chez tous les fournisseurs de ce site), et un forfait peut partager ses données entre plusieurs appareils au lieu d'être verrouillé sur un seul téléphone.
+  </p>
+  <p>
+    Les nouveaux clients reçoivent aussi une eSIM d'essai gratuite de 1 Go avant de prendre un forfait payant, et il existe un programme de parrainage qui retire 5 $ pour vous et pour la personne parrainée, jusqu'à 5 amis. Ni l'un ni l'autre ne demande de code promo, seulement un compte.
+  </p>
+
+  <h2>Appliquer un code Nomad en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>TRAVELESIMEXPERT</strong> (forfaits Global, 20 % de réduction) ou <strong>REG3</strong> (3 $ US de réduction sur toute eSIM)</li>
+      <li>Choisissez sur Nomad un forfait pays, régional, mondial ou Global-EX</li>
+      <li>Collez le code dans le champ promo au paiement et vérifiez la baisse de prix avant de payer</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>Nomad est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bon choix si</h3>
+      <ul>
+        <li>Vous voyagez ou vivez à l'étranger pendant des mois, pas des semaines, et voulez une eSIM qui n'expire pas au bout de 30 jours</li>
+        <li>Vous voulez partager la connexion de votre téléphone avec un ordinateur portable sans vérifier d'abord si le forfait l'autorise</li>
+        <li>Vous préférez parler à un humain par chat plutôt qu'attendre une réponse par e-mail</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>Autres options</h3>
+      <ul>
+        <li>Vous voulez des données sans y penser pour un court séjour dans un seul pays : voyez les forfaits illimités de <a href="/fr/holafly/">Holafly</a></li>
+        <li>Vous voulez rester sur un solde unique rechargé de voyage en voyage plutôt qu'acheter des forfaits fixes : voyez <a href="/fr/yesim/">Yesim</a>, dont les données « Pay &amp; Fly » s'achètent en dollars et sont reportées si elles ne sont pas utilisées, ou lisez notre <a href="/compare/nomad-vs-yesim/">comparaison Nomad vs Yesim</a> (en anglais)</li>
+        <li>Vous voyagez uniquement en Europe et voulez des appels et SMS inclus en standard : voyez <a href="/fr/orange/">Orange Travel</a></li>
+        <li>Vous voulez des données qui n'expirent jamais, pas même après un an : voyez <a href="/fr/bnesim/">BNEsim</a>, dont les packs sans expiration coûtent plus cher que les versions de 30 jours, ou lisez notre <a href="/compare/bnesim-vs-nomad/">comparaison BNEsim vs Nomad</a> (en anglais)</li>
+        <li>Vous retournez toujours dans le même pays et voulez un forfait mensuel récurrent plutôt que de racheter à chaque voyage : voyez <a href="/ubigi/">Ubigi</a> (en anglais), ou lisez notre <a href="/compare/nomad-vs-ubigi/">comparaison Nomad vs Ubigi</a> (en anglais)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>À quoi ressemble la réduction</h2>
+  <div class="content-box">
+    <ul>
+      <li>Global-EX 10 Go, 180 jours, 34,82 EUR &rarr; TRAVELESIMEXPERT : 27,86 EUR (économie de 6,96 EUR)</li>
+      <li>Même forfait avec REG3 : 32,14 EUR (économie de 2,68 EUR)</li>
+    </ul>
+    <p class="content-note">Ce sont deux résultats réels obtenus au paiement le 28 octobre 2026. REG3 est un montant fixe de 3 $ US, il compte donc surtout sur les petits forfaits, et TRAVELESIMEXPERT ne s'applique qu'aux forfaits Global. Un forfait d'un seul pays ne peut utiliser que REG3.</p>
+  </div>
+
+  <p>
+    Pour la compatibilité des appareils, consultez notre guide des <a href="/compatible-devices/">appareils compatibles eSIM</a> (en anglais). Vous hésitez entre le prix au Go de Nomad et un forfait illimité à prix fixe ? Notre <a href="/compare/holafly-vs-airalo/">comparaison Holafly vs Airalo</a> (en anglais) montre ce compromis entre deux autres fournisseurs du site.
+  </p>
+
+  <div class="content-cta">
+    <h2>Utilisez le code au paiement</h2>
+    <p>Copiez <code>TRAVELESIMEXPERT</code> (forfaits Global) ou <code>REG3</code> (tous les forfaits) puis collez-le dans le champ promo</p>
+    <p>20 % de réduction sur les forfaits Global de Nomad, Global-EX compris, ou 3 $ US de réduction sur toute eSIM.</p>
+  </div>
+
+  <h2>FAQ code promo Nomad</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code en ce moment</h3>
+      <p><strong>TRAVELESIMEXPERT</strong> : 20 % de réduction, mais uniquement sur les forfaits Global, testé au paiement le 28 octobre 2026. Pour tout autre forfait, <strong>REG3</strong> donne 3 $ US de réduction. FLASH30 (30 %) s'est terminé le 27 décembre selon l'e-mail de Nomad. WOLF, BEYOND20, FALL30, NOMTRAVEL20 et NOMCYBER20 ont échoué au paiement le 28 octobre (invalides ou expirés) et ne sont plus listés.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Qu'est-ce que Global-EX</h3>
+      <p>La gamme longue durée de Nomad : des forfaits de 10 à 50 Go valables jusqu'à un an, dont le prix au Go est inférieur à celui du forfait Global standard, d'autant plus que le forfait est long et gros.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Nomad autorise-t-il le partage de connexion</h3>
+      <p>Oui, les eSIM de Nomad prennent en charge le partage de connexion, et les données d'un forfait peuvent être partagées entre plusieurs appareils au lieu d'être liées à un seul téléphone.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Le support est-il vraiment disponible 24h/24</h3>
+      <p>Oui, par chat en direct et par e-mail, à toute heure selon le site de Nomad.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Y a-t-il un essai gratuit</h3>
+      <p>Les nouveaux clients peuvent réclamer une eSIM d'essai gratuite de 1 Go avant de payer un forfait complet, sans code promo.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Quel est le meilleur code promo Nomad en ce moment ?",
+        "acceptedAnswer":{"@type":"Answer","text":"TRAVELESIMEXPERT : 20 % de réduction, mais uniquement sur les forfaits Global, testé au paiement le 28 octobre 2026. Pour tout autre forfait, REG3 donne 3 $ US de réduction. FLASH30 (30 %) s'est terminé le 27 décembre selon l'e-mail de Nomad. WOLF, BEYOND20, FALL30, NOMTRAVEL20 et NOMCYBER20 ont échoué au paiement le même jour et ne sont plus listés."}
+      },
+      {
+        "@type":"Question",
+        "name":"Qu'est-ce que Nomad Global-EX ?",
+        "acceptedAnswer":{"@type":"Answer","text":"La gamme longue durée de Nomad : des forfaits de 10 à 50 Go valables jusqu'à un an, dont le prix au Go est inférieur à celui du forfait Global standard, d'autant plus que le forfait est long et gros."}
+      },
+      {
+        "@type":"Question",
+        "name":"Nomad autorise-t-il le partage de connexion ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Oui. Les eSIM de Nomad prennent en charge le partage de connexion, et les données d'un forfait peuvent être partagées entre plusieurs appareils."}
+      },
+      {
+        "@type":"Question",
+        "name":"Le support de Nomad est-il vraiment disponible 24h/24 ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Oui, par chat en direct et par e-mail, à toute heure selon le site de Nomad."}
+      },
+      {
+        "@type":"Question",
+        "name":"Nomad propose-t-il un essai gratuit ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Les nouveaux clients peuvent réclamer une eSIM d'essai gratuite de 1 Go avant de payer un forfait complet, sans code promo."}
+      }
+    ]
+  }
+  </script>
+</div>
