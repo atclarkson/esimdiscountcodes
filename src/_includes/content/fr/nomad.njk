@@ -23,7 +23,7 @@
     <ul>
       {% for code in provider.codes %}
       {% if not code.isInvalid %}
-      <li><strong>{{ code.code }}</strong> : {{ code.discount | lower }}</li>
+      <li><strong>{{ code.code }}</strong> : {{ (frOverride.codes[code.code].discount if (frOverride and frOverride.codes and frOverride.codes[code.code]) else code.discount) | lower }}</li>
       {% endif %}
       {% endfor %}
     </ul>
