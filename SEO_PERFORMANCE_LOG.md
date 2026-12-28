@@ -221,3 +221,13 @@
 (2026-12-27 third run: no Search Console data. No cross-link added; this run added the French Holafly page (/fr/holafly/) with hreflang trio to the other languages. French now covers bnesim, orange, simlocal, holafly.)
 
 (2026-12-28 run: no Search Console data. No cross-link added; this run added the French Yesim page (/fr/yesim/, hreflang trio to en/de/es). It links to French Holafly, BNEsim and Orange, giving the buried Yesim page its first inbound links from the French pages. French now covers bnesim, orange, simlocal, holafly, yesim.)
+
+## 2026-12-28 Search Console export (last 28 days, Web)
+
+First real data since the 2026-10-15 baseline. 15 clicks, 3,083 impressions, CTR 0.49%, average position about 38 (daily average 33-44; the 15 Oct baseline was 66.3, so rankings are better but almost nothing is clicking). Impressions in the last 7 days (813) are up 20% on the first 7 (678). Devices: mobile 9 clicks / 1,270 impr / pos 30; desktop 6 / 1,778 / pos 45. Countries: US 558 impr (pos 39), France 259 (pos 61), Australia 138, Italy 46 (pos 8.9, 2 clicks).
+
+Top pages by impressions: /orange/ 405 impr, pos 13.7, 4 clicks (the only page above position 20 with volume); /airalo/ 287 (pos 53); / 272 (pos 51); /fr/orange/ 193 (pos 70); /nomad/ 140 (pos 57); /holafly/ 134 (pos 57); /saily/ 124 (pos 55); /de/ 75; /simoptions/ 59 (pos 39, a Coming Soon page); /compare/airalo-vs-saily/ 56 (pos 19); /de/orange/ 43 (pos 5, 0 clicks); /compare/airalo-vs-nomad/ 35 (pos 10); /instabridge/ 29 (pos 13).
+
+Demand by brand (impressions): Airalo 455, Orange 336, Holafly 246, Saily 244, Nomad 124, SimOptions 80, AloSIM 60, Yesim 25, Ubigi 21. "<brand> discount code / promo code / gutschein" queries sit at positions 50-85, that is where the volume is and where we are buried. Queries about brands we do not have: turksim rabattcode 55, breeze esim discount code 55, esimflag promo code 15 (+3), flexiroam discount code 12, etel discount code 11, esimo 14 (we have a Coming Soon page), worldsim 7, travelsim 4, amigo 12. Generic "esim promo code" 20, "esim vergleich/comparison" 14. Strong positions: newtoairalo15 pos 4.5, hellosaily pos 5.3, "orange esim coupon code" pos 2.3, "orange voucher code" pos 16 (22 impr), "saily vs alosim" pos 26 (23 impr, 1 click), "alosim vs airalo" pos 36.
+
+Findings acted on this run: the /orange/ title and meta description advertised the invalid code AW0 ("Orange Discount Code: AW0 for 5% OFF") on our best-ranking page, and every provider title took the first code in the list instead of the best valid one (Instabridge said 10% when SP20 is 20%). All four provider templates (en/de/es/fr) now use the best valid code, and fall back to the honest "Discount Code & Promo Code, checked <month>" title when no code is valid.
