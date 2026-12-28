@@ -189,11 +189,13 @@
     "codes": {
       "NEWTOAIRALO15": {
         "discount": "15% DE DESCUENTO EN LA PRIMERA eSIM",
-        "description": "15% de descuento en eSIMs para nuevos clientes de Airalo en airalo.com. Confirmado como el código oficial para nuevos clientes del programa de afiliados de Airalo en su actualización de noviembre de 2026, válido del 1 de julio al 31 de diciembre de 2026."
+        "description": "15% de descuento en eSIMs para nuevos clientes de Airalo en airalo.com. Confirmado como el código oficial para nuevos clientes del programa de afiliados de Airalo en su actualización de noviembre de 2026, válido del 1 de julio al 31 de diciembre de 2026.",
+        "terms": "Clientes nuevos, primera compra."
       },
       "AIRALOESIM10": {
-        "discount": "10% DE DESCUENTO EN COMPRAS DE 10 $ O MAS",
-        "description": "10% de descuento para clientes existentes en compras de 10 $ o más. El equipo de afiliados de Airalo indicó en diciembre de 2026 que este código dejará de funcionar a finales de 2026."
+        "discount": "10% DE DESCUENTO EN COMPRAS DE 10 $ O MÁS",
+        "description": "10% de descuento para clientes existentes en compras de 10 $ o más. El equipo de afiliados de Airalo indicó en diciembre de 2026 que este código dejará de funcionar a finales de 2026.",
+        "terms": "Clientes existentes, pedidos de 10 $ o más."
       },
       "JOHANN4201": {
         "discount": "15% DE DESCUENTO O 3 € DE DESCUENTO",
@@ -213,7 +215,8 @@
       },
       "NEWTOAIRALO50": {
         "discount": "50% DE DESCUENTO EN LA PRIMERA COMPRA (SOLO 21-28 DIC)",
-        "description": "50% de descuento en la primera compra de un cliente nuevo en Airalo, con un máximo de 10 USD, válido solo del 21 al 28 de diciembre de 2026. Anunciado por el equipo de afiliados de Airalo el 17 de diciembre de 2026 como un aumento temporal de la oferta habitual del 15% para nuevos clientes."
+        "description": "50% de descuento en la primera compra de un cliente nuevo en Airalo, con un máximo de 10 USD, válido solo del 21 al 28 de diciembre de 2026. Anunciado por el equipo de afiliados de Airalo el 17 de diciembre de 2026 como un aumento temporal de la oferta habitual del 15% para nuevos clientes.",
+        "terms": "Solo clientes nuevos, primera compra, descuento máximo de 10 $."
       }
     }
   },
@@ -242,7 +245,8 @@
       },
       "SNOWY": {
         "discount": "15% DE DESCUENTO EN TODOS LOS PLANES DE DATOS (OFERTA NAVIDEÑA)",
-        "description": "15% de descuento en todos los planes de datos excepto los mensuales, válido hasta el 4 de enero de 2027. Se puede canjear una sola vez y no se puede combinar con otra oferta. Anunciado por el equipo de afiliados de Ubigi el 11 de diciembre de 2026."
+        "description": "15% de descuento en todos los planes de datos excepto los mensuales, válido hasta el 4 de enero de 2027. Se puede canjear una sola vez y no se puede combinar con otra oferta. Anunciado por el equipo de afiliados de Ubigi el 11 de diciembre de 2026.",
+        "terms": "Todos los planes de datos salvo los mensuales. Un solo uso, no combinable."
       }
     }
   },
@@ -273,7 +277,8 @@
       },
       "CHRISTMAS2026": {
         "discount": "20% DE DESCUENTO EN PLANES ORANGE ESIM (HASTA EL 31 DIC.)",
-        "description": "Código navideño público de SimLocal, 20% de descuento en todos los planes eSIM de Orange hasta el 31 de diciembre de 2026. Solo cubre los planes de Orange, no todo el catálogo, así que ADAMANDLINDS sigue siendo el mejor código para el resto."
+        "description": "Código navideño público de SimLocal, 20% de descuento en todos los planes eSIM de Orange hasta el 31 de diciembre de 2026. Solo cubre los planes de Orange, no todo el catálogo, así que ADAMANDLINDS sigue siendo el mejor código para el resto.",
+        "terms": "Solo planes eSIM de Orange. Termina el 31 de diciembre de 2026."
       },
       "EMMANUEL": {
         "discount": "5% DE DESCUENTO ESPECIAL EN eSIM",

@@ -1,0 +1,176 @@
+{#- Shared translated homepage (de/es/fr). Mirrors src/index.njk; all copy lives in
+    _data/homeStrings.json and _data/homeTopicI18n.json, keyed by locale. -#}
+{% set S = homeStrings[locale] %}
+{% set TP = homeTopicI18n[locale] %}
+{% set ovAll = {de: codesDe, es: codesEs, fr: codesFr}[locale] %}
+{% set buildMonthYear = buildTime | fmtDate("LLLL yyyy") %}
+{% set totalCodes = 0 %}
+{% set totalProviders = 0 %}
+{% for key, provider in codes %}
+  {% if provider.codes and provider.codes.length > 0 %}
+    {% set totalProviders = totalProviders + 1 %}
+    {% for code in provider.codes %}{% if not code.isInvalid %}{% set totalCodes = totalCodes + 1 %}{% endif %}{% endfor %}
+  {% endif %}
+{% endfor %}
+
+<div class="home-page">
+
+    <section class="hero hero--home">
+        <h1>{{ S.h1 | replace("{m}", buildMonthYear) }}</h1>
+        <p class="hero-subtitle">{{ S.sub | replace("{u}", homeTopic.updated | fmtDate(S.updFmt)) | replace("{n}", totalProviders - 5) }}</p>
+
+        <div class="hero-actions">
+            <a class="btn-hero btn-hero--primary" href="#providers">{{ S.browse }}</a>
+            <a class="btn-hero" href="{{ S.compareUrl }}">{{ S.compare }}</a>
+        </div>
+
+        <div class="hero-search">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <label for="providerSearch" class="sr-only">{{ S.searchLabel }}</label>
+            <input type="text" id="providerSearch" placeholder="{{ S.searchPh }}" autocomplete="off">
+        </div>
+
+        <p class="hero-stats">{{ S.stats | replace("{c}", totalCodes) | replace("{p}", totalProviders) }}</p>
+    </section>
+
+    {% if homeDeals.length > 0 %}
+    <section class="home-deals" aria-labelledby="deals-h">
+        <h2 id="deals-h">{{ S.dealsH }}</h2>
+        <p class="home-section-lede">{{ S.dealsLede }}</p>
+        <table class="deal-table">
+            <thead><tr><th>{{ S.thProvider }}</th><th>{{ S.thOffer }}</th><th>{{ S.thTerms }}</th><th>{{ S.thEnds }}</th><th>{{ S.thCode }}</th></tr></thead>
+            <tbody>
+            {% for d in homeDeals %}
+            {% set dalt = collections.i18nMap | i18nAlternates("provider:" + d.key) %}
+            {% set dov = ovAll[d.key].codes[d.code] if (ovAll[d.key] and ovAll[d.key].codes) else null %}
+            <tr>
+                <td data-label="{{ S.thProvider }}"><a href="{{ dalt[locale] or dalt.en or ('/' + d.key + '/') }}">{{ d.name }}</a></td>
+                <td data-label="{{ S.thOffer }}">{{ ((dov.discount if dov) or d.discount) | niceCaseLoc(locale) }}</td>
+                <td data-label="{{ S.thTerms }}">{{ (dov.terms if dov and dov.terms) or d.terms }}</td>
+                <td data-label="{{ S.thEnds }}" class="deal-expiry">{% if d.daysLeft == 0 %}{{ S.today }}{% elif d.daysLeft == 1 %}{{ S.tomorrow }}{% else %}{{ d.expiryDate | fmtDate(S.endFmt) }}{% endif %}</td>
+                <td data-label="{{ S.thCode }}"><button type="button" class="copy-code-btn deal-copy" data-code="{{ d.code }}" aria-label="{{ S.copyLabel }} {{ d.code }}">{{ d.code }}</button></td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </section>
+    {% endif %}
+
+    <section class="home-topic" aria-labelledby="topic-h">
+        {% if homeTopic.image %}<figure class="topic-photo">
+            <img src="{{ homeTopic.image.src }}" width="{{ homeTopic.image.width }}" height="{{ homeTopic.image.height }}" alt="{{ TP.imageAlt }}">
+        </figure>{% endif %}
+        <p class="topic-kicker">{{ TP.kicker }}</p>
+        <h2 id="topic-h">{{ TP.heading }}</h2>
+        <p class="home-section-lede">{{ TP.intro }}</p>
+        <dl class="topic-picks">
+            {% for pick in homeTopic.picks %}
+            {% set pp = codes[pick.key] %}
+            {% set pTop = pp.codes | bestValidCode %}
+            {% set palt = collections.i18nMap | i18nAlternates("provider:" + pick.key) %}
+            {% set pov = ovAll[pick.key].codes[pTop.code] if (pTop and ovAll[pick.key] and ovAll[pick.key].codes) else null %}
+            {% set tpick = TP.picks[loop.index0] %}
+            <div class="topic-pick">
+                <dt>{{ tpick.label }}</dt>
+                <dd>
+                    <a class="topic-pick-name" href="{{ palt[locale] or palt.en or ('/' + pick.key + '/') }}">{{ pp.name }}</a>
+                    {{ tpick.reason }}
+                    {% if pTop %}<span class="topic-pick-code">{{ S.codeWord }} {{ pTop.code }}: {{ ((pov.discount if pov) or pTop.discount) | niceCaseLoc(locale) }}.</span>{% endif %}
+                </dd>
+            </div>
+            {% endfor %}
+        </dl>
+        <ul class="topic-tips">
+            {% for tip in TP.tips %}<li>{{ tip }}</li>{% endfor %}
+        </ul>
+        <p class="topic-links">{{ S.stillUndecided }}
+            {% for slug in homeTopic.compare %}{% for c in comparisons %}{% if c.slug == slug %}{% set calt = collections.i18nMap | i18nAlternates("compare:" + slug) %}<a href="{{ calt[locale] or ('/compare/' + slug + '/') }}">{{ codes[c.providerA].name }} vs {{ codes[c.providerB].name }}</a>{% if not loop.last %} &middot; {% endif %}{% endif %}{% endfor %}{% endfor %}
+        </p>
+    </section>
+
+    {% set ourProviders = [] %}
+    {% for key, provider in codes %}
+        {% set ourCode = provider.codes | findCode("ADAMANDLINDS") %}
+        {% if ourCode and ourCode.code == "ADAMANDLINDS" and not ourCode.isInvalid %}
+            {% set oov = ovAll[key].codes.ADAMANDLINDS if (ovAll[key] and ovAll[key].codes and ovAll[key].codes.ADAMANDLINDS) else null %}
+            {% set oalt = collections.i18nMap | i18nAlternates("provider:" + key) %}
+            {% set ourProviders = ourProviders.concat([{url: (oalt[locale] or oalt.en or ('/' + key + '/')), name: provider.name, discount: ((oov.discount if oov) or ourCode.discount)}]) %}
+        {% endif %}
+    {% endfor %}
+    {% if ourProviders.length > 0 %}
+    <section class="home-owncode" aria-labelledby="own-h">
+        <h2 id="own-h">{{ S.ownH }}</h2>
+        <p class="home-section-lede">{{ S.ownP }}
+            {% for p in ourProviders %}<a href="{{ p.url }}">{{ p.name }}</a> ({{ p.discount | niceCaseLoc(locale) }}){% if not loop.last %}, {% endif %}{% endfor %}.
+        </p>
+    </section>
+    {% endif %}
+
+    <section class="home-providers" id="providers" aria-labelledby="prov-h">
+        <h2 id="prov-h">{{ S.provH }}</h2>
+        <p class="home-section-lede">{{ S.provLede }}</p>
+        <table class="provider-table">
+            <thead><tr><th>{{ S.thProvider }}</th><th>{{ S.thBest }}</th><th>{{ S.thRating }}</th><th>{{ S.thTypes }}</th><th></th></tr></thead>
+            <tbody>
+            {% for key, provider in codes %}
+            {% if provider.codes.length > 0 or (key | hasContentFile) %}
+            {% set topCode = provider.codes | bestValidCode %}
+            {% set alt = collections.i18nMap | i18nAlternates("provider:" + key) %}
+            {% set purl = alt[locale] or alt.en or ('/' + key + '/') %}
+            {% set pov2 = ovAll[key] %}
+            {% set tov = pov2.codes[topCode.code] if (topCode and pov2 and pov2.codes and pov2.codes[topCode.code]) else null %}
+            {% set desc = (pov2.description if pov2) or provider.description %}
+            <tr class="provider-row" data-search="{{ (provider.name + ' ' + desc) | lower }}">
+                <td data-label="{{ S.thProvider }}" class="pt-name">
+                    {% if provider.logo %}<img src="{{ provider.logo }}" alt="" class="pt-logo" loading="lazy" height="28">{% endif %}
+                    <a href="{{ purl }}">{{ provider.name }}</a>
+                </td>
+                <td data-label="{{ S.thBest }}">
+                    {% if topCode %}
+                    <button type="button" class="copy-code-btn deal-copy" data-code="{{ topCode.code }}" aria-label="{{ S.copyLabel }} {{ topCode.code }}">{{ topCode.code }}</button>
+                    <span class="pt-discount">{{ ((tov.discount if tov) or topCode.discount) | niceCaseLoc(locale) }}{% if topCode.code == "ADAMANDLINDS" %} ({{ S.ourCode }}){% endif %}</span>
+                    {% else %}
+                    <span class="pt-none">{{ S.noCode }}</span>
+                    {% endif %}
+                </td>
+                <td data-label="{{ S.thRating }}">{% if provider.rating %}{{ provider.rating }}{% else %}{{ S.na }}{% endif %}</td>
+                <td data-label="{{ S.thTypes }}" class="pt-types">{% set types = [] %}{% if provider.globalRegionalPackage %}{% set types = types.concat([S.tGlobal]) %}{% endif %}{% if provider.unlimitedData %}{% set types = types.concat([S.tUnl]) %}{% endif %}{% if provider.smsIncluded %}{% set types = types.concat([S.tSms]) %}{% endif %}{{ types | join(", ") if types.length else S.tDefault }}</td>
+                <td class="pt-more"><a href="{{ purl }}">{{ S.more | safe }}</a></td>
+            </tr>
+            {% endif %}
+            {% endfor %}
+            </tbody>
+        </table>
+        <p class="providers-empty">{{ S.empty }}</p>
+        <p class="providers-soon">{{ S.soon }}
+            {% for key, provider in codes %}{% if provider.codes.length == 0 and not (key | hasContentFile) %}{% set salt = collections.i18nMap | i18nAlternates("provider:" + key) %}<a href="{{ salt[locale] or salt.en or ('/' + key + '/') }}">{{ provider.name }}</a>{% if not loop.last %}, {% endif %}{% endif %}{% endfor %}.
+        </p>
+    </section>
+
+    <section class="home-guides">
+        <h2>{{ S.guidesH }}</h2>
+        <div class="guide-links">
+            {% for g in S.guides %}<a class="guide-link" href="{{ g.url }}">{{ g.title }} &rarr;</a>{% endfor %}
+        </div>
+    </section>
+
+    <section class="home-faq" id="faq">
+        <h2>{{ S.faqH }}</h2>
+        <div class="content-faq">
+        {% for f in S.faq %}<div class="content-faq-item"><h3>{{ f[0] }}</h3><p>{{ f[1] | safe }}</p></div>
+        {% endfor %}
+        </div>
+    </section>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "{{ locale }}",
+      "mainEntity": [
+        {% for f in S.faq %}{"@type":"Question","name":{{ f[0] | dump | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f[1] | striptags | dump | safe }}}}{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+    </script>
+
+</div>

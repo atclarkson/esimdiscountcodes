@@ -21,7 +21,8 @@
       },
       "CHRISTMAS2026": {
         "discount": "20 % DE RÉDUCTION SUR LES FORFAITS ESIM ORANGE (JUSQU'AU 31 DÉC.)",
-        "description": "20 % de réduction sur tous les forfaits eSIM Orange de SimLocal jusqu'au 31 décembre 2026. Annoncé dans l'e-mail de Noël de SimLocal du 21 décembre 2026. Ne couvre que les forfaits Orange, pas tout le catalogue, ADAMANDLINDS reste donc le meilleur code pour le reste."
+        "description": "20 % de réduction sur tous les forfaits eSIM Orange de SimLocal jusqu'au 31 décembre 2026. Annoncé dans l'e-mail de Noël de SimLocal du 21 décembre 2026. Ne couvre que les forfaits Orange, pas tout le catalogue, ADAMANDLINDS reste donc le meilleur code pour le reste.",
+        "terms": "Forfaits eSIM Orange uniquement. Se termine le 31 décembre 2026."
       },
       "EMMANUEL": {
         "discount": "5 % DE RÉDUCTION SPÉCIALE SUR LES ESIM",
@@ -80,6 +81,173 @@
       "BONUS3": {
         "discount": "3 € DE BONUS",
         "description": "3 € de bonus sur votre compte"
+      }
+    }
+  },
+  "airalo": {
+    "description": "Le plus grand marché d'eSIM au monde",
+    "codes": {
+      "NEWTOAIRALO15": {
+        "discount": "15 % DE RÉDUCTION SUR VOTRE PREMIER ACHAT D'ESIM",
+        "description": "15 % de réduction sur les eSIM pour les nouveaux clients Airalo sur airalo.com. Confirmé comme code officiel nouveaux clients du programme d'affiliation d'Airalo dans sa mise à jour de novembre 2026, valable du 1er juillet au 31 décembre 2026.",
+        "terms": "Nouveaux clients, premier achat."
+      },
+      "NEWTOAIRALO50": {
+        "discount": "50 % DE RÉDUCTION SUR LE PREMIER ACHAT (21-28 DÉC. SEULEMENT)",
+        "description": "50 % de réduction sur le premier achat Airalo d'un nouveau client, plafonnés à 10 $ US, valable du 21 au 28 décembre 2026 uniquement. Annoncé par l'équipe d'affiliation d'Airalo le 17 décembre 2026 comme un coup de pouce temporaire à l'offre habituelle de 15 % pour les nouveaux clients.",
+        "terms": "Nouveaux clients uniquement, premier achat, 10 $ de réduction maximum."
+      },
+      "AIRALOESIM10": {
+        "discount": "10 % DE RÉDUCTION SUR LES ESIM À PARTIR DE 10 $",
+        "description": "10 % de réduction pour les clients existants sur les achats de 10 $ ou plus. L'équipe d'affiliation d'Airalo a indiqué en décembre 2026 que ce code cesse de fonctionner fin 2026.",
+        "terms": "Clients existants, commandes de 10 $ ou plus."
+      },
+      "JOHANN4201": {
+        "discount": "15 % DE RÉDUCTION OU 3 € DE RÉDUCTION SUR LES FORFAITS ESIM",
+        "description": "15 % ou 3 € de réduction sur les forfaits eSIM"
+      },
+      "BRIAN0890": {
+        "discount": "3 $ DE RÉDUCTION SUR VOTRE PREMIER ACHAT",
+        "description": "3 $ de réduction sur votre premier achat d'eSIM Airalo"
+      },
+      "ADAMLINDS3": {
+        "discount": "3 $ DE RÉDUCTION SUR VOTRE PREMIER ACHAT",
+        "description": "Notre code de parrainage personnel Airmoney pour Airalo, annoncé sur notre site de voyage (adamandlinds.com) et non négocié comme offre d'affiliation de marque, car le système de parrainage d'Airalo n'accepte pas les codes personnalisés comme Holafly ou Ubigi."
+      }
+    }
+  },
+  "saily": {
+    "description": "eSIM de NordVPN pour voyager",
+    "codes": {
+      "HELLOSAILY": {
+        "discount": "15 % DE RÉDUCTION SUR TOUS LES FORFAITS",
+        "description": "Meilleur code de réduction Saily : 15 % de réduction"
+      }
+    }
+  },
+  "ubigi": {
+    "description": "Forfaits eSIM adossés à un opérateur",
+    "codes": {
+      "ADAMANDLINDS": {
+        "discount": "10 % DE RÉDUCTION SUR TOUS LES FORFAITS",
+        "description": "Meilleur code de réduction Ubigi : 10 % de réduction"
+      },
+      "SNOWY": {
+        "discount": "15 % DE RÉDUCTION SUR TOUS LES FORFAITS DE DONNÉES (OFFRE DE FIN D'ANNÉE)",
+        "description": "15 % de réduction sur tous les forfaits de données sauf les forfaits mensuels, valable jusqu'au 4 janvier 2027. Utilisable une seule fois et non cumulable avec une autre offre. Annoncé par l'équipe d'affiliation d'Ubigi le 11 décembre 2026.",
+        "terms": "Tous les forfaits de données sauf les forfaits mensuels. Un seul usage, non cumulable."
+      },
+      "ENCHANTEE": {
+        "discount": "10 % DE RÉDUCTION SUR TOUT LE SITE",
+        "description": "10 % de réduction sur tout le site Ubigi eSIM"
+      },
+      "DANNYANDDIGGY": {
+        "discount": "10 % DE RÉDUCTION SUR TOUT LE SITE",
+        "description": "10 % de réduction sur tout le site Ubigi eSIM"
+      },
+      "ESIMSR10": {
+        "discount": "10 % DE RÉDUCTION SUR LE PREMIER ACHAT UNIQUEMENT",
+        "description": "10 % de réduction sur le premier achat uniquement"
+      }
+    }
+  },
+  "nomad": {
+    "description": "eSIM pour nomades numériques",
+    "codes": {
+      "TRAVELESIMEXPERT": {
+        "discount": "20 % DE RÉDUCTION SUR LES FORFAITS GLOBAL",
+        "description": "Testé au paiement le 28 octobre 2026 : 20 % de réduction sur un forfait Global-EX 10 Go (180 jours), de 34,82 EUR à 27,86 EUR. Le paiement de Nomad indique qu'il n'est valable que sur les forfaits Global, ne comptez donc pas dessus pour un forfait d'un seul pays."
+      },
+      "FLASH30": {
+        "discount": "30 % DE RÉDUCTION SUR TOUS LES FORFAITS (JUSQU'AU 27 DÉC.)",
+        "description": "Indiqué dans l'e-mail promotionnel de Nomad du 23 décembre 2026 : 30 % de réduction sur chaque forfait eSIM Nomad, y compris ceux déjà en promotion, avec le code FLASH30 jusqu'au 27 décembre 2026 à 23 h 59 (heure du Pacifique). Confirmé par l'e-mail de Nomad, non testé par nous au paiement. Offre limitée dans le temps : après le 27 décembre, utilisez TRAVELESIMEXPERT (forfaits Global) ou REG3."
+      },
+      "REG3": {
+        "discount": "3 $ DE RÉDUCTION SUR TOUTE ESIM",
+        "description": "Testé au paiement le 28 octobre 2026 : une réduction de bienvenue de 3 $ US sur toute eSIM Nomad (2,68 EUR de moins sur un forfait Global-EX à 34,82 EUR). Un montant fixe, surtout utile sur les petits forfaits."
+      },
+      "GIFT22": {
+        "discount": "22 % DE RÉDUCTION",
+        "description": "Annoncé directement sur la page d'accueil de Nomad le 13 décembre 2026 : « Get 22% OFF your next Nomad eSIM with code GIFT22 ». Non testé par nous au paiement : nous ne savons pas quels forfaits il couvre ni s'il s'agit d'une promotion limitée dans le temps. À considérer comme non confirmé tant qu'il n'a pas été essayé."
+      }
+    }
+  },
+  "redteago": {
+    "description": "Forfaits eSIM abordables",
+    "codes": {
+      "RTGF946FR": {
+        "discount": "5 % DE RÉDUCTION SUR TOUS LES FORFAITS",
+        "description": "Code de réduction RedteaGO : 5 % de réduction. Non annoncé sur le site de RedteaGO ; vérifié comme le meilleur code public trouvé."
+      }
+    }
+  },
+  "alosim": {
+    "description": "Forfaits eSIM avec numéro de téléphone",
+    "codes": {
+      "ALOSAVE": {
+        "discount": "15 % DE RÉDUCTION SUR TOUS LES FORFAITS",
+        "description": "Meilleur code de réduction AloSIM : 15 % de réduction. Testé personnellement au paiement sur un forfait Mexique 2 Go : de 11,50 $ à 9,78 $, soit une économie réelle de 1,72 $ (15 %)."
+      }
+    }
+  },
+  "airhub": {
+    "description": "Forfaits de données de voyage mondiaux",
+    "codes": {
+      "ESIMOFFER5": {
+        "discount": "5 % DE RÉDUCTION",
+        "description": "Code public valable pour tous les pays. Confirmé au paiement d'Airhub, 5 % de réduction appliqués avant le paiement. C'est actuellement le seul code Airhub que nous recommandons."
+      },
+      "AIRHUBAPP05": {
+        "discount": "5 % DE RÉDUCTION (APPLI UNIQUEMENT)",
+        "description": "Annoncé directement sur la page d'accueil d'Airhub comme une exclusivité appli : 5 % de réduction au paiement via l'application mobile Airhub. Non testé par nous, car il ne s'applique pas au paiement web classique ; ESIMOFFER5 reste le code que nous recommandons dans le navigateur."
+      }
+    }
+  },
+  "upesim": {
+    "description": "Forfaits eSIM à petit prix",
+    "codes": {
+      "REDDIT10": {
+        "discount": "10 % DE RÉDUCTION SUR TOUS LES FORFAITS",
+        "description": "Réduction UPeSIM Reddit : 10 % de réduction"
+      },
+      "ESIMDB10": {
+        "discount": "10 % DE RÉDUCTION",
+        "description": "Code promo nouveaux utilisateurs : 10 % de réduction"
+      },
+      "T-DEALZ-10": {
+        "discount": "10 % DE RÉDUCTION",
+        "description": "Code promo : 10 % de réduction"
+      }
+    }
+  },
+  "instabridge": {
+    "description": "Forfaits eSIM mondiaux",
+    "codes": {
+      "SP20": {
+        "discount": "20 % DE RÉDUCTION",
+        "description": "Coupon Instabridge : 20 % de réduction sur tous les forfaits"
+      },
+      "TRAVELESIMEXPERT": {
+        "discount": "20 % DE RÉDUCTION",
+        "description": "Coupon nouveaux utilisateurs Instabridge : 20 % de réduction sur tous les forfaits"
+      }
+    }
+  },
+  "bytesim": {
+    "description": "Forfaits eSIM de voyage économiques",
+    "codes": {
+      "TPDBYTE": {
+        "discount": "~5 % DE RÉDUCTION (ANNONCÉ COMME 10 %)",
+        "description": "Annoncé ailleurs comme 10 % de réduction sur les forfaits eSIM de voyage. Testé au paiement sur une commande de 2,90 $ : seulement 0,15 $ de moins, soit environ 5 %, à peu près ce que la promotion d'été du site de ByteSIM applique déjà automatiquement sans code."
+      }
+    }
+  },
+  "esimcardus": {
+    "description": "eSIM de voyage mondiales",
+    "codes": {
+      "ESIM10": {
+        "discount": "10 % DE RÉDUCTION SUR LES ESIM",
+        "description": "Code de réduction public annoncé sur le site d'eSIM Card"
       }
     }
   }

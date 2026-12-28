@@ -4,11 +4,13 @@
     "codes": {
       "NEWTOAIRALO15": {
         "discount": "15% RABATT AUF DIE ERSTE eSIM",
-        "description": "15% Rabatt auf eSIMs für neue Airalo-Kunden auf airalo.com. Bestätigt als offizieller Neukundencode des Airalo-Partnerprogramms im Partner-Update vom November 2026, gültig vom 1. Juli bis 31. Dezember 2026."
+        "description": "15% Rabatt auf eSIMs für neue Airalo-Kunden auf airalo.com. Bestätigt als offizieller Neukundencode des Airalo-Partnerprogramms im Partner-Update vom November 2026, gültig vom 1. Juli bis 31. Dezember 2026.",
+        "terms": "Neukunden, erster Kauf."
       },
       "AIRALOESIM10": {
         "discount": "10% RABATT AB 10 $ BESTELLWERT",
-        "description": "10% Rabatt für Bestandskunden auf Einkäufe ab $10. Das Airalo-Partnerteam hat im Dezember 2026 mitgeteilt, dass dieser Code Ende 2026 abläuft."
+        "description": "10% Rabatt für Bestandskunden auf Einkäufe ab $10. Das Airalo-Partnerteam hat im Dezember 2026 mitgeteilt, dass dieser Code Ende 2026 abläuft.",
+        "terms": "Bestandskunden, Bestellungen ab 10 $."
       },
       "JOHANN4201": {
         "discount": "15% RABATT ODER 3 € RABATT",
@@ -24,7 +26,12 @@
       },
       "NEWTOAIRALO50": {
         "discount": "50% RABATT AUF DEN ERSTEN KAUF (NUR 21.-28. DEZ)",
-        "description": "50% Rabatt auf den ersten Airalo-Kauf eines Neukunden, begrenzt auf 10 USD, nur gültig vom 21. bis 28. Dezember 2026. Vom Airalo-Partnerteam am 17. Dezember 2026 als befristete Aufstockung des üblichen 15%-Neukundenangebots angekündigt."
+        "description": "50% Rabatt auf den ersten Airalo-Kauf eines Neukunden, begrenzt auf 10 USD, nur gültig vom 21. bis 28. Dezember 2026. Vom Airalo-Partnerteam am 17. Dezember 2026 als befristete Aufstockung des üblichen 15%-Neukundenangebots angekündigt.",
+        "terms": "Nur Neukunden, erster Kauf, max. 10 $ Rabatt."
+      },
+      "ADAMLINDS3": {
+        "discount": "3 $ RABATT AUF DEINEN ERSTEN KAUF",
+        "description": "Unser persönlicher Airmoney-Empfehlungscode für Airalo, auf unserer Reiseseite (adamandlinds.com) beworben und nicht als Affiliate-Deal der Marke ausgehandelt, da das Empfehlungssystem von Airalo keine frei benannten Codes wie Holafly oder Ubigi unterstützt."
       }
     }
   },
@@ -173,7 +180,8 @@
       },
       "CHRISTMAS2026": {
         "discount": "20% RABATT AUF ORANGE-eSIM-TARIFE (BIS 31. DEZ.)",
-        "description": "Öffentlicher SimLocal-Weihnachtscode, 20% Rabatt auf alle Orange-eSIM-Tarife bis 31. Dezember 2026. Gilt nur für die Orange-Tarife, nicht für das ganze Angebot, deshalb bleibt ADAMANDLINDS der bessere Code für alles andere."
+        "description": "Öffentlicher SimLocal-Weihnachtscode, 20% Rabatt auf alle Orange-eSIM-Tarife bis 31. Dezember 2026. Gilt nur für die Orange-Tarife, nicht für das ganze Angebot, deshalb bleibt ADAMANDLINDS der bessere Code für alles andere.",
+        "terms": "Nur Orange-eSIM-Tarife. Endet am 31. Dezember 2026."
       },
       "EMMANUEL": {
         "discount": "5% RABATT AUF eSIM",
@@ -218,7 +226,8 @@
       },
       "SNOWY": {
         "discount": "15% RABATT AUF ALLE DATENTARIFE (FERIENANGEBOT)",
-        "description": "15% Rabatt auf alle Datentarife außer Monatstarifen, gültig bis 4. Januar 2027. Nur einmal einlösbar und nicht mit anderen Angeboten kombinierbar. Vom Ubigi-Partnerteam am 11. Dezember 2026 angekündigt."
+        "description": "15% Rabatt auf alle Datentarife außer Monatstarifen, gültig bis 4. Januar 2027. Nur einmal einlösbar und nicht mit anderen Angeboten kombinierbar. Vom Ubigi-Partnerteam am 11. Dezember 2026 angekündigt.",
+        "terms": "Alle Datentarife außer Monatstarifen. Einmal einlösbar, nicht kombinierbar."
       }
     }
   },

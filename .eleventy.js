@@ -157,6 +157,29 @@ module.exports = function (eleventyConfig) {
       .replace(/\b(jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec)\b/g, (m) => m.charAt(0).toUpperCase() + m.slice(1));
   });
 
+  // Locale-aware version of niceCase for translated discount strings.
+  // German capitalises nouns, so lowercasing everything (as niceCase does)
+  // would print "20% rabatt". For "de" we lowercase, then re-capitalise a
+  // small noun list (and each part of hyphenated compounds).
+  const DE_NOUNS = new Set(["rabatt","kauf","tarife","tarif","bestellung","bestellwert","sortiment","datentarife","ferienangebot","monatstarife","bonus","app","global","orange","sonderrabatt","dez","jan","feb","mär","apr","mai","jun","jul","aug","sep","okt","nov"]);
+  eleventyConfig.addFilter("niceCaseLoc", function (str, loc) {
+    if (typeof str !== "string") return str;
+    if (loc !== "de") {
+      let t = str.toLowerCase();
+      t = t.charAt(0).toUpperCase() + t.slice(1);
+      return t.replace(/esims?\b/g, (m) => "eSIM" + (m.endsWith("s") ? "s" : "")).replace(/\borange\b/g, "Orange");
+    }
+    let t = str.toLowerCase().split(/(\s+)/).map((w) =>
+      w.split("-").map((part) => {
+        const bare = part.replace(/[^a-zäöüß]/g, "");
+        if (/^esims?$/.test(bare)) return part.replace(/esim/, "eSIM");
+        if (DE_NOUNS.has(bare)) return part.replace(bare, bare.charAt(0).toUpperCase() + bare.slice(1));
+        return part;
+      }).join("-")
+    ).join("");
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  });
+
   eleventyConfig.addFilter("hasOwnCode", function (codes) {
     if (!Array.isArray(codes)) return false;
     return codes.some((c) => c.code === "ADAMANDLINDS" && !c.isInvalid);
