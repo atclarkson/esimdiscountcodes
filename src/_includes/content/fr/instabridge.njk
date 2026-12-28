@@ -1,0 +1,165 @@
+<!-- Instabridge Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  <div class="content-callout">
+    <h2>Meilleur code promo Instabridge &bull; {{ buildMonthYear }}</h2>
+    <p>
+      Utilisez <strong>{{ provider.primaryCode }}</strong> pour <strong>20 % de réduction sur n'importe quel forfait eSIM Instabridge</strong>. C'est un code public, pas le nôtre (Instabridge n'a pas de programme d'affiliation qui nous permettrait d'avoir un code personnel, contrairement à d'autres fournisseurs de ce site), mais nous l'avons testé nous-mêmes au paiement et il fonctionne. Un point important : il ne marche que sur la <strong>boutique web</strong> d'Instabridge, pas dans l'application mobile.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <h2>Ce qui distingue vraiment Instabridge</h2>
+  <p>
+    Instabridge n'a pas commencé comme une entreprise eSIM. C'est d'abord une application de partage de WiFi : son propre site annonce l'accès à plus de <strong>20 millions de points WiFi gratuits dans le monde</strong>, une base de mots de passe alimentée par la communauté qui existait bien avant son offre eSIM. Les forfaits eSIM sont venus s'y greffer, comme solution de secours quand le WiFi gratuit manque ou n'est pas assez rapide. C'est un point de départ très différent de celui d'<a href="/airalo/">Airalo</a> ou de <a href="/redteago/">RedteaGO</a> (en anglais), qui n'ont toujours vendu que des données.
+  </p>
+  <p>
+    Concrètement, le WiFi gratuit et l'eSIM payante ne sont pas deux produits séparés : ce sont deux façons de résoudre le même problème dans une seule application. Que cela vaille quelque chose pour vous dépend de la qualité de la couverture WiFi gratuite là où vous allez. Une base alimentée par les utilisateurs vaut ce que valent ses contributeurs : elle est plus solide dans les grandes villes très fréquentées que dans les zones rurales ou les destinations récentes.
+  </p>
+
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      <li><strong>SP20</strong> : 20 % de réduction sur tous les forfaits, testé et confirmé au paiement sur la boutique web</li>
+      <li><strong>TRAVELESIMEXPERT</strong> : 20 % de réduction, également testé et confirmé, même si la description d'Instabridge le présente comme un coupon pour nouveaux utilisateurs</li>
+      <li><strong>DPF10</strong> : ne fonctionne plus. Nous l'avons testé au paiement, il a été refusé, et nous l'avons retiré de la première place.</li>
+    </ul>
+    <p class="content-hint">Les deux codes valides donnent les mêmes 20 %, l'un ou l'autre convient. Saisissez le code sur la boutique web d'Instabridge, pas dans l'application (voir ci-dessous pourquoi).</p>
+  </div>
+
+  <h2>WiFi gratuit d'abord, eSIM en renfort, et pas l'inverse</h2>
+  <p>
+    Si vous comparez Instabridge à une application eSIM classique uniquement sur le prix, vous passez à côté de l'idée de départ. L'application est gratuite à installer et à utiliser pour trouver des points WiFi, sans aucun achat, et l'eSIM ne s'achète que lorsque le WiFi gratuit ne suffit plus. Le prix de l'eSIM ressemble donc plus à une recharge d'appoint qu'à un achat principal : regardez d'abord la carte des points WiFi de votre destination, puis n'achetez des données que pour combler les trous.
+  </p>
+  <p>
+    Cela signifie aussi que les forfaits eSIM d'Instabridge sont uniquement des données, sans appels ni SMS, et qu'un forfait n'est ni reporté ni rechargé automatiquement une fois épuisé. Achetez en fonction de ce que vous comptez vraiment utiliser en plus du WiFi gratuit, pas en prenant le plus gros forfait par réflexe.
+  </p>
+
+  <h2>Les codes promo ne marchent que sur la boutique web, pas dans l'application</h2>
+  <p>
+    C'est ce qui piège beaucoup de monde : il est impossible de saisir un code promo dans l'application mobile Instabridge. Nous l'avons confirmé directement auprès du chat d'assistance d'Instabridge, qui nous a répondu clairement qu'un code promo pour une eSIM de voyage doit être saisi sur <strong>store.instabridge.com/mobile-data</strong> au moment du paiement, et que les codes promo « ne peuvent pas être saisis directement dans l'application ».
+  </p>
+  <p>
+    L'application propose bien une option « Redeem eSIM Coupon Code » (dans Menu/Plus), mais c'est un autre système, prévu pour un autre type de code, et pas un équivalent des codes promo de cette page. Si vous cherchez dans l'application où taper SP20 ou TRAVELESIMEXPERT sans le trouver, c'est pour cette raison : passez par la boutique web.
+  </p>
+
+  <h2>Appliquer un code Instabridge en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>SP20</strong></li>
+      <li>Allez sur <a href="https://store.instabridge.com/mobile-data" target="_blank" rel="noopener">store.instabridge.com/mobile-data</a> (pas dans l'application) et choisissez un forfait pays, régional ou mondial pour votre destination</li>
+      <li>Collez le code dans le champ promo au paiement et vérifiez la baisse de 20 % avant de payer</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>Instabridge est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bon choix si</h3>
+      <ul>
+        <li>Vous allez dans un endroit bien couvert en points WiFi (grandes villes, régions touristiques) et voulez surtout un plan de secours en WiFi gratuit</li>
+        <li>Vous voulez une seule application pour trouver du WiFi et recharger des données, plutôt que d'en jongler avec deux</li>
+        <li>Vos besoins en données sont assez faibles pour que l'eSIM ne soit qu'un appoint, pas votre connexion principale</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>Pensez à une alternative si</h3>
+      <ul>
+        <li>Vous voulez le prix au Go le plus bas pour un voyage gourmand en données : <a href="/airhub/">Airhub</a> (en anglais) est moins cher au gigaoctet sur la plupart des destinations</li>
+        <li>Vous allez en zone rurale ou hors des sentiers battus, où une base de points WiFi partagés a peu de chances d'être fournie : une eSIM au Go comme <a href="/redteago/">RedteaGO</a> (en anglais) ne dépend pas du passage préalable d'autres voyageurs</li>
+        <li>Vous voyagez plusieurs mois dans plusieurs pays : <a href="/nomad/">Nomad</a> (en anglais) vend des forfaits Global-EX (10 Go à 50 Go, valables jusqu'à un an), mieux adaptés aux longs voyages</li>
+        <li>Vous préférez un solde que vous rechargez de voyage en voyage : voyez <a href="/fr/yesim/">Yesim</a> et ses forfaits Pay &amp; Fly</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Combien coûtent vraiment les forfaits Instabridge</h2>
+  <div class="content-box">
+    <ul>
+      <li>États-Unis 1 Go à 2 $ &rarr; 20 % de réduction font économiser 0,40 $</li>
+      <li>Europe (régional) 1 Go à 2,80 $ &rarr; 20 % de réduction font économiser 0,56 $</li>
+      <li>Monde 1 Go à 8 $ &rarr; 20 % de réduction font économiser 1,60 $</li>
+    </ul>
+    <p class="content-note">Les prix d'Instabridge aux États-Unis et en régional sont proches de ceux de RedteaGO, mais Airhub reste moins cher au gigaoctet si le prix est votre seul critère et que le WiFi vous est indifférent.</p>
+  </div>
+
+  <p>
+    Pour la compatibilité des appareils, consultez notre guide des <a href="/compatible-devices/">appareils compatibles eSIM</a> (en anglais).
+  </p>
+
+  <div class="content-cta">
+    <h2>Utilisez le code au paiement</h2>
+    <p>Copiez <code>SP20</code> puis collez-le dans le champ promo de la boutique web</p>
+    <p>20 % de réduction sur n'importe quel forfait eSIM Instabridge, en plus des 20 millions de points WiFi gratuits de l'application.</p>
+  </div>
+
+  <h2>FAQ code promo Instabridge</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code en ce moment</h3>
+      <p><strong>SP20</strong> ou <strong>TRAVELESIMEXPERT</strong> : tous deux 20 % de réduction, tous deux testés par nos soins et confirmés au paiement sur la boutique web. DPF10, listé auparavant, ne fonctionne plus et a été retiré.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Pourquoi je ne trouve pas de champ de code promo dans l'application Instabridge</h3>
+      <p>Parce qu'il n'y en a pas. L'assistance d'Instabridge a confirmé que les codes promo ne marchent qu'au paiement sur la boutique web (store.instabridge.com/mobile-data), pas dans l'application. L'application a une option distincte « Redeem eSIM Coupon Code », mais ce n'est pas un substitut.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Le WiFi est-il vraiment gratuit</h3>
+      <p>Oui. Le produit de base d'Instabridge est une base de plus de 20 millions de mots de passe de points WiFi fournis par la communauté, gratuite dans l'application, sans achat. L'eSIM est un produit payant distinct, pour quand le WiFi gratuit manque ou est trop lent.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Instabridge inclut-il les appels ou les SMS</h3>
+      <p>Non. Les forfaits eSIM Instabridge sont uniquement des données.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Puis-je me faire rembourser une eSIM Instabridge</h3>
+      <p>Nous n'avons pas confirmé de politique de remboursement claire pour les eSIM, n'y comptez donc pas. Lisez les conditions d'Instabridge avant d'acheter si c'est important pour votre voyage.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Combien de pays Instabridge couvre-t-il</h3>
+      <p>Instabridge annonce une couverture eSIM dans plus de 190 pays, en plus de sa base de points WiFi gratuits, plus solide dans les villes très fréquentées.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Quel est le meilleur code promo Instabridge en ce moment ?",
+        "acceptedAnswer":{"@type":"Answer","text":"SP20 ou TRAVELESIMEXPERT, tous deux 20 % de réduction, testés par nos soins et confirmés au paiement sur la boutique web. DPF10, listé auparavant, ne fonctionne plus et a été retiré."}
+      },
+      {
+        "@type":"Question",
+        "name":"Pourquoi je ne trouve pas de champ de code promo dans l'application Instabridge ?",
+        "acceptedAnswer":{"@type":"Answer","text":"L'assistance d'Instabridge a confirmé que les codes promo ne marchent qu'au paiement sur sa boutique web (store.instabridge.com/mobile-data), pas dans l'application. L'application a une option distincte « Redeem eSIM Coupon Code » qui n'est pas un substitut."}
+      },
+      {
+        "@type":"Question",
+        "name":"Le WiFi d'Instabridge est-il vraiment gratuit ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Oui. Le produit de base d'Instabridge est une base de plus de 20 millions de mots de passe de points WiFi fournis par la communauté, gratuite sans achat. Ses forfaits eSIM sont un produit payant distinct."}
+      },
+      {
+        "@type":"Question",
+        "name":"Instabridge inclut-il les appels ou les SMS ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Non, les forfaits eSIM Instabridge sont uniquement des données."}
+      },
+      {
+        "@type":"Question",
+        "name":"Puis-je me faire rembourser une eSIM Instabridge ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Instabridge n'a pas de politique de remboursement clairement confirmée pour les eSIM ; lisez ses conditions avant d'acheter."}
+      },
+      {
+        "@type":"Question",
+        "name":"Combien de pays Instabridge couvre-t-il ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Instabridge annonce une couverture eSIM dans plus de 190 pays, en plus d'une base de points WiFi gratuits plus solide dans les villes très fréquentées."}
+      }
+    ]
+  }
+  </script>
+</div>

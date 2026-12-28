@@ -221,15 +221,19 @@
     }
   },
   "instabridge": {
-    "description": "Forfaits eSIM mondiaux",
+    "description": "Solutions eSIM et WiFi mondiales",
     "codes": {
       "SP20": {
         "discount": "20 % DE RÉDUCTION",
-        "description": "Coupon Instabridge : 20 % de réduction sur tous les forfaits"
+        "description": "Code promo Instabridge, 20 % de réduction sur tous les forfaits, testé et confirmé au paiement de la boutique web"
       },
       "TRAVELESIMEXPERT": {
         "discount": "20 % DE RÉDUCTION",
-        "description": "Coupon nouveaux utilisateurs Instabridge : 20 % de réduction sur tous les forfaits"
+        "description": "Coupon Instabridge pour nouveaux utilisateurs, 20 % de réduction sur tous les forfaits, également testé et confirmé"
+      },
+      "DPF10": {
+        "discount": "10 % DE RÉDUCTION SUR TOUS LES FORFAITS",
+        "description": "Réduction Instabridge de 10 %, ne fonctionne plus au paiement"
       }
     }
   },
