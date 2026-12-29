@@ -234,3 +234,5 @@ Findings acted on this run: the /orange/ title and meta description advertised t
 (2026-12-28 second run: no Search Console data. No cross-link added in en/de/es; this run added the French Instabridge page (/fr/instabridge/, hreflang trio). It links to French Yesim as a real rolling-balance alternative, giving the buried Yesim page another inbound link.)
 
 (2026-12-29 run: no Search Console data. No en/de/es cross-link added; this run added the French Nomad page (/fr/nomad/, hreflang trio). It links to French Holafly, Yesim, Orange and BNEsim, giving buried Yesim another inbound link. French now covers bnesim, orange, simlocal, holafly, yesim, instabridge, nomad. Also marked FLASH30 and NEWTOAIRALO50 as ended in codes.json and fixed the Nomad copy in all four languages.)
+
+(2026-12-29 second run: no Search Console data. No en/de/es cross-link added; this run added the French Ubigi page (/fr/ubigi/, hreflang trio, own photo reused). The French Nomad page now links to French Ubigi, giving buried Ubigi its first French inbound link. French now covers bnesim, orange, simlocal, holafly, yesim, instabridge, nomad, ubigi.)
