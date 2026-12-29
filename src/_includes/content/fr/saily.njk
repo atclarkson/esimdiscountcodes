@@ -1,0 +1,167 @@
+<!-- Saily Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  <div class="content-callout">
+    <h2>Meilleur code promo Saily &bull; {{ buildMonthYear }}</h2>
+    <p>
+      Utilisez <strong>{{ provider.primaryCode }}</strong> pour <strong>15 % de réduction sur n'importe quel forfait Saily</strong>. Ce n'est pas notre propre code (Saily n'a pas de programme partenaire qui nous donne un code à nous, contrairement à Holafly ou Ubigi), mais c'est le meilleur code public que nous ayons vérifié et qui fonctionne encore. Il s'applique aussi à toute la boutique, pas seulement aux nouveaux clients.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <h2>Ce qui distingue vraiment Saily</h2>
+  <p>
+    Saily est la branche eSIM de NordVPN, conçue par la même entreprise (Nord Security) et pas seulement « en partenariat » avec elle. Cela se voit dans le produit : chaque forfait Saily inclut par défaut un bloqueur de publicités, une protection contre les sites de malware et de phishing et un outil de localisation virtuelle, au lieu de se limiter à la connectivité. Si cela vous est égal et que vous voulez simplement le Go le moins cher, ce n'est pas une raison de préférer Saily à <a href="/airalo/">Airalo</a> (page en anglais). Si en revanche vous paieriez de toute façon pour un VPN, ici il est déjà compris.
+  </p>
+  <p>
+    Saily vend aussi une seule eSIM universelle plutôt qu'un profil distinct par région, comme le font la plupart de ses concurrents. Une fois installée, elle continue de fonctionner quand vous entrez dans un autre pays pris en charge. Rien à réinstaller ni à changer à chaque frontière.
+  </p>
+
+  <img class="content-photo"
+       src="https://media.adamandlinds.com/photos/large/54adb95c-7ef0-4635-b159-2186e91c68b5.jpg"
+       alt="Quatre adultes avec des écouteurs autour d'une table couverte d'ordinateurs portables et de boissons glacées, dans une aire de restauration animée d'un centre commercial en Thaïlande, souriant à l'objectif"
+       width="1280" height="960">
+  <p class="content-photo-caption">Travail depuis une aire de restauration d'un centre commercial à Chiang Mai, exactement le genre de Wi-Fi public bondé où une eSIM axée sur la sécurité prend tout son sens.</p>
+
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      {% for code in provider.codes %}
+      {% if not code.isInvalid %}
+      <li><strong>{{ code.code }}</strong> : {{ (frOverride.codes[code.code].discount if (frOverride and frOverride.codes and frOverride.codes[code.code]) else code.discount) | lower }}</li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+    <p class="content-hint">Si un code ne s'applique pas, rechargez le panier ou essayez dans une fenêtre de navigation privée, puis recommencez.</p>
+  </div>
+
+  <h2>Les petites lignes d'usage raisonnable que Saily n'affiche pas en page d'accueil</h2>
+  <p>
+    La politique d'usage raisonnable de Saily limite les forfaits « illimités » à la pleine vitesse pour les premiers <strong>5 Go sur une fenêtre glissante de 24 heures dans la plupart des destinations (3 Go dans certaines)</strong>, puis la vitesse tombe à 1 Mbit/s jusqu'à la réinitialisation à minuit heure locale. C'est un volume tout à fait correct pour un usage normal du téléphone (cartes, messages, appels vidéo, un peu de streaming), mais mieux vaut le savoir avant de croire que « illimité » veut dire sans aucune limite, surtout si plusieurs personnes partagent le point d'accès d'un seul forfait.
+  </p>
+  <p>
+    Il existe aussi une formule par abonnement que la plupart des concurrents n'ont pas : <strong>Saily Ultra</strong>, à 59,99 $/mois, comprend 30 Go à haut débit dans plus de 121 destinations (puis illimité à 1 Mbit/s), une suite d'abonnements NordVPN/NordPass/NordLayer/Incogni, 8 % de cashback en crédit Saily, ainsi qu'un accès salon d'aéroport et un accès coupe-file sécurité par mois, reportables jusqu'à trois mois s'ils ne sont pas utilisés. C'est une vraie offre pour quelqu'un qui voyage en permanence et paierait de toute façon la suite VPN. Pour un voyageur occasionnel qui n'a besoin de données que pour un voyage, c'est un mauvais calcul.
+  </p>
+  <p>
+    Une réserve qu'il vaut mieux dire franchement : Saily fait partie des fournisseurs d'eSIM dont les sites et applications ont été bloqués en Turquie par l'autorité des télécoms (BTK) à partir de la mi-2025, avec Airalo, Holafly et plusieurs autres. Une eSIM achetée et installée <em>avant</em> l'atterrissage continue de fonctionner une fois sur place : le blocage touche l'achat ou la recharge pendant que vous êtes physiquement en Turquie, pas les eSIM déjà actives sur votre téléphone. À prévoir si la Turquie figure sur votre itinéraire.
+  </p>
+  <p>
+    Pour la compatibilité des appareils et les bases de l'eSIM qui valent au-delà de Saily, consultez notre guide <a href="/compatible-devices/">appareils compatibles eSIM</a> (en anglais). Vous hésitez entre Saily et les forfaits annuels de Nomad ? Voyez <a href="/compare/nomad-vs-saily/">Nomad vs Saily</a> (en anglais).
+  </p>
+
+  <h2>Appliquer un code Saily en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>HELLOSAILY</strong></li>
+      <li>Dans l'application Saily ou sur saily.com, choisissez un forfait pays, régional ou mondial</li>
+      <li>Collez le code dans le champ promo au paiement et vérifiez la baisse de 15 %</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>Saily est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bien adapté</h3>
+      <ul>
+        <li>Vous paieriez de toute façon à part un VPN ou un bloqueur de pub en voyage</li>
+        <li>Voyage dans plusieurs pays, sans envie de changer d'eSIM à chaque frontière</li>
+        <li>Grand voyageur qui utiliserait vraiment les accès salon de la formule Ultra</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>Voir les alternatives</h3>
+      <ul>
+        <li>Vous voulez juste le Go le moins cher et les options de sécurité vous laissent indifférent</li>
+        <li>Séjour physique en Turquie (achetez et installez avant le départ)</li>
+        <li>Vous voulez de l'illimité sans aucun plafond quotidien (lisez les petites lignes de chaque fournisseur qui le promet)</li>
+        <li>Vous voyagez souvent et préférez recharger un solde glissant plutôt que d'acheter un nouveau forfait à chaque voyage : regardez <a href="/fr/yesim/">Yesim</a>, dont les données « Pay &amp; Fly » s'achètent en dollars et se reportent quand elles ne sont pas utilisées</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Ce que la réduction représente concrètement</h2>
+  <div class="content-box">
+    <ul>
+      <li>États-Unis 1 Go à 3,99 $ &rarr; 15 % de réduction font économiser environ 0,60 $</li>
+      <li>Europe (régional) 1 Go à 4,99 $ &rarr; 15 % de réduction font économiser environ 0,75 $</li>
+      <li>Monde 1 Go à 8,99 $ &rarr; 15 % de réduction font économiser environ 1,35 $</li>
+    </ul>
+    <p class="content-note">HELLOSAILY s'applique à toute la boutique : la réduction est proportionnelle, que vous achetiez un petit forfait ou que vous rechargiez des données lors d'un voyage plus long.</p>
+  </div>
+
+  <div class="content-cta">
+    <h2>Appliquez le code au paiement</h2>
+    <p>Copiez <code>HELLOSAILY</code> et collez-le dans le champ promo</p>
+    <p>15 % de réduction sur tous les forfaits eSIM Saily.</p>
+  </div>
+
+  <h2>Code promo Saily : questions fréquentes</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code actuellement</h3>
+      <p><strong>HELLOSAILY</strong> : 15 % de réduction sur tous les forfaits Saily, dans toute la boutique.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Les données illimitées de Saily sont-elles vraiment illimitées</h3>
+      <p>Pour un usage normal, oui. La politique d'usage raisonnable de Saily autorise la pleine vitesse jusqu'à 5 Go sur une fenêtre glissante de 24 heures dans la plupart des destinations (3 Go dans certaines), puis la vitesse passe à 1 Mbit/s jusqu'à la réinitialisation à minuit heure locale.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Qu'est-ce que Saily Ultra</h3>
+      <p>Une formule par abonnement à 59,99 $/mois : 30 Go à haut débit dans plus de 121 destinations (puis illimité à 1 Mbit/s), la suite NordVPN/NordPass/NordLayer/Incogni, 8 % de cashback en crédit Saily et, chaque mois, un accès salon plus un accès coupe-file sécurité, reportables jusqu'à trois mois.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Saily fonctionne-t-il en Turquie</h3>
+      <p>Le site et l'application de Saily font partie des services bloqués par l'autorité turque des télécoms à partir de la mi-2025. Achetez et installez l'eSIM avant l'atterrissage : elle continue de fonctionner une fois active, mais vous ne pouvez rien acheter ni recharger tant que vous êtes physiquement en Turquie.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Quelle est la politique de remboursement de Saily</h3>
+      <p>Remboursement intégral si l'eSIM n'a jamais été installée ni activée, dans les 30 jours suivant l'achat. Vous y avez aussi droit si vous avez utilisé moins de 1 % de vos données ou en cas de vrai problème de qualité de service. Saily gère un centre de remboursement automatique qui traite les cas éligibles sans ticket d'assistance.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Puis-je utiliser le point d'accès avec Saily</h3>
+      <p>Oui, le partage de connexion est pris en charge sur les forfaits de données Saily ; activez le point d'accès mobile dans les réglages de votre téléphone comme avec une SIM physique.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Quel est le meilleur code promo Saily actuellement ?",
+        "acceptedAnswer":{"@type":"Answer","text":"HELLOSAILY donne 15 % de réduction sur tous les forfaits Saily, dans toute la boutique."}
+      },
+      {
+        "@type":"Question",
+        "name":"Les données illimitées de Saily sont-elles vraiment illimitées ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Pour un usage normal, oui. La politique d'usage raisonnable de Saily autorise la pleine vitesse jusqu'à 5 Go sur une fenêtre glissante de 24 heures dans la plupart des destinations (3 Go dans certaines), puis la vitesse passe à 1 Mbit/s jusqu'à la réinitialisation à minuit heure locale."}
+      },
+      {
+        "@type":"Question",
+        "name":"Qu'est-ce que Saily Ultra ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Une formule par abonnement à 59,99 $ par mois : 30 Go à haut débit dans plus de 121 destinations, puis illimité à 1 Mbit/s, la suite NordVPN/NordPass/NordLayer/Incogni, 8 % de cashback en crédit Saily et, chaque mois, un accès salon plus un accès coupe-file sécurité, reportables jusqu'à trois mois."}
+      },
+      {
+        "@type":"Question",
+        "name":"Saily fonctionne-t-il en Turquie ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Le site et l'application de Saily font partie des services bloqués par l'autorité turque des télécoms à partir de la mi-2025. Une eSIM achetée et installée avant l'atterrissage continue de fonctionner, mais on ne peut ni l'acheter ni la recharger en étant physiquement en Turquie."}
+      },
+      {
+        "@type":"Question",
+        "name":"Quelle est la politique de remboursement de Saily ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Remboursement intégral si l'eSIM n'a jamais été installée ni activée, dans les 30 jours suivant l'achat, ou si moins de 1 % des données a été utilisé ou en cas de vrai problème de qualité de service. Saily gère pour cela un centre de remboursement automatique."}
+      },
+      {
+        "@type":"Question",
+        "name":"Puis-je utiliser le point d'accès avec Saily ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Oui. Le partage de connexion est pris en charge sur les forfaits de données Saily, en activant le point d'accès mobile dans les réglages du téléphone."}
+      }
+    ]
+  }
+  </script>
+</div>
