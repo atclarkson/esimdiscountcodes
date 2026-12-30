@@ -1,0 +1,157 @@
+<!-- Airalo Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  <div class="content-callout">
+    <h2>Meilleur code promo Airalo &bull; {{ buildMonthYear }}</h2>
+    <p>
+      Utilisez <strong>{{ provider.primaryCode }}</strong> pour <strong>15 % de réduction sur votre première eSIM Airalo</strong>. Ce n'est pas notre propre code, mais c'est le code officiel nouveaux clients que le programme d'affiliation d'Airalo donne à ses partenaires (confirmé dans la mise à jour d'Airalo de novembre 2026, valable du 1er juillet au 31 décembre 2026), et c'est le meilleur code public que nous ayons vérifié et qui fonctionne encore. Vous avez déjà acheté chez Airalo ? <strong>AIRALOESIM10</strong> donne aux clients existants 10 % de réduction sur les achats de 10 $ ou plus (Airalo indique qu'il s'arrête avec 2026). Airalo a aussi lancé une promotion d'une semaine, <strong>NEWTOAIRALO50</strong> (50 % de réduction sur un premier achat, plafonnée à 10 $), du 21 au 28 décembre 2026. Elle est terminée, inutile de la chercher. Notez que le code à 15 % et AIRALOESIM10 ne sont valables que jusqu'au 31 décembre 2026 selon Airalo : vérifiez la baisse de prix au paiement en 2027.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <h2>Ce qui distingue vraiment Airalo</h2>
+  <p>
+    Airalo vend des données au gigaoctet, pas en illimité. C'est le pari inverse de <a href="/fr/holafly/">Holafly</a> : au lieu de payer plus au départ pour ne plus surveiller de compteur, vous payez moins et vous devez suivre votre consommation. Pour un utilisateur léger en séjour court (cartes, messages, un peu de navigation), ce n'est pas un problème et c'est en général le choix le moins cher. Pour une famille qui fait tourner la navigation, les appels vidéo et la tablette d'un enfant en même temps, le suivi des Go devient une vraie charge mentale en plus de tout le reste.
+  </p>
+  <p>
+    Airalo vend aussi des <strong>eSIM régionales illimitées</strong> (Europe, Asie, Amérique du Nord, Amérique latine, Caraïbes, Moyen-Orient et Afrique du Nord, Afrique et Australie), donc tout n'est pas plafonné en Go. Le piège, détaillé dans la politique d'usage raisonnable d'Airalo : les forfaits illimités restent à pleine vitesse pour les 3 premiers Go de la journée, puis tombent à 1 Mbit/s jusqu'à minuit, où le quota se réinitialise. C'est un chiffre à connaître avant de croire que « illimité » veut dire sans bridage. C'est quand même nettement mieux qu'un plafond strict, mais ce n'est pas sans limite.
+  </p>
+
+  <img class="content-photo"
+       src="https://media.adamandlinds.com/photos/large/d37ce5f2-e763-4165-a860-783353e14dc8.jpg"
+       alt="Un homme prend un selfie décoiffé par le vent sur un trottoir de Copenhague pendant qu'une femme passe derrière lui devant un magasin 7-Eleven"
+       width="1280" height="960">
+  <p class="content-photo-caption">Photo prise lors d'un court séjour urbain à Copenhague, exactement le genre de visite légère dans un seul pays où un forfait plafonné en Go comme celui d'Airalo a plus de sens que de payer pour de l'illimité.</p>
+
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      {% for code in provider.codes %}
+      {% if not code.isInvalid %}
+      <li><strong>{{ code.code }}</strong> : {{ (frOverride.codes[code.code].discount if (frOverride and frOverride.codes and frOverride.codes[code.code]) else code.discount) | lower }}</li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+    <p class="content-hint">Si un code ne s'applique pas, rechargez le panier ou essayez dans une fenêtre de navigation privée, puis recommencez.</p>
+  </div>
+
+  <h2>Pourquoi il y a autant de codes « 3 $ de réduction » pour Airalo</h2>
+  <p>
+    Airalo a un programme de parrainage appelé Airmoney : quand quelqu'un s'inscrit avec votre code et fait un premier achat, il obtient 3 $ de réduction et vous recevez 3 $ de crédit Airmoney pour votre prochaine eSIM. C'est pourquoi internet regorge de codes personnels « 3 $ de réduction » plutôt que d'une seule promotion officielle. Des codes comme BRIAN0890 sont exactement cela : le code de parrainage d'une vraie personne, pas une offre négociée avec un éditeur. ADAMLINDS3 relève du même mécanisme, simplement le nôtre : notre code de parrainage Airmoney personnel, le même que sur notre site de voyage. C'est un système différent de celui de Holafly ou d'Ubigi, qui donnent un code d'affiliation au nom du partenaire, d'où l'absence de « code Airalo à nous » au sens strict, seulement ce code de parrainage à côté des autres codes publics ci-dessus.
+  </p>
+
+  <h2>Appliquer un code Airalo en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>NEWTOAIRALO15</strong> (premier achat) ou <strong>AIRALOESIM10</strong> (client existant, commande de 10 $ ou plus)</li>
+      <li>Choisissez un forfait local, régional ou mondial dans l'application Airalo ou sur airalo.com</li>
+      <li>Collez le code dans le champ promo au paiement et vérifiez la baisse de prix avant de payer</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>Airalo est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bien adapté</h3>
+      <ul>
+        <li>Usage léger des données : cartes, messages, un peu de navigation</li>
+        <li>Séjours courts dans un seul pays, où vous pouvez estimer vos besoins en Go</li>
+        <li>Vous ne craignez pas de vérifier un compteur de données en voyage</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>Voir les alternatives</h3>
+      <ul>
+        <li>Famille ou groupe où plusieurs personnes puisent dans le même forfait</li>
+        <li>Streaming ou appels vidéo intensifs, sans envie de surveiller un compteur</li>
+        <li>Vous paieriez plus pour ne plus penser aux données : voyez <a href="/fr/holafly/">Holafly</a></li>
+        <li>Vous voulez acheter des données maintenant et les utiliser plus tard sans date limite : voyez <a href="/fr/bnesim/">BNEsim</a>, dont les packs sans expiration coûtent plus cher que les versions de 30 jours, ou lisez notre <a href="/compare/bnesim-vs-nomad/">comparatif BNEsim vs Nomad</a> (en anglais)</li>
+        <li>Vous voyagez uniquement en Europe et voulez appels et SMS inclus en standard : voyez <a href="/fr/orange/">Orange Travel</a></li>
+        <li>Vous voulez une eSIM adossée à un opérateur, avec un abonnement mensuel pour les voyages répétés : voyez <a href="/fr/ubigi/">Ubigi</a>, ou lisez notre <a href="/compare/airalo-vs-ubigi/">comparatif Airalo vs Ubigi</a> (en anglais)</li>
+        <li>Vous voulez comparer les forfaits par pays d'Airalo avec une autre marque du même type : voyez <a href="/fr/nomad/">Nomad</a>, ou lisez notre <a href="/compare/airalo-vs-nomad/">comparatif Airalo vs Nomad</a> (en anglais)</li>
+        <li>Vous voyagez souvent et préférez recharger un solde glissant en dollars plutôt que d'acheter des forfaits fixes par pays : voyez <a href="/fr/yesim/">Yesim</a>, dont les données « Pay &amp; Fly » se reportent quand elles ne sont pas utilisées (voir notre <a href="/compare/airalo-vs-yesim/">comparatif Airalo vs Yesim</a>, en anglais)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Ce que la réduction représente concrètement</h2>
+  <div class="content-box">
+    <ul>
+      <li>États-Unis 1 Go à 4,50 $ &rarr; 15 % de réduction font économiser environ 0,68 $</li>
+      <li>Europe (régional) 1 Go à 5,27 $ &rarr; 15 % de réduction font économiser environ 0,79 $</li>
+      <li>Monde 1 Go à 9,49 $ &rarr; 15 % de réduction font économiser environ 1,42 $</li>
+    </ul>
+    <p class="content-note">Avec la tarification au Go d'Airalo, la réduction est modeste sur un petit forfait et pèse davantage sur les gros volumes de données ou les achats répétés.</p>
+  </div>
+
+  <p>
+    Pour savoir quels téléphones gèrent l'eSIM, consultez notre guide <a href="/compatible-devices/">appareils compatibles eSIM</a> (en anglais). Il vaut pour tous les fournisseurs. Nous avons aussi écrit, sur notre site de voyage, un <a href="https://www.adamandlinds.com/blog/best-prepaid-sim-cards-tourists/" target="_blank" rel="noopener">comparatif testé sur le terrain de Holafly, Airalo et Airhub</a> (en anglais), qui détaille dans quels cas chacun nous a vraiment convenu. Vous hésitez entre paiement au Go et illimité ? Voyez notre <a href="/compare/holafly-vs-airalo/">comparatif Holafly vs Airalo</a> (en anglais).
+  </p>
+
+  <div class="content-cta">
+    <h2>Appliquez le code au paiement</h2>
+    <p>Copiez <code>NEWTOAIRALO15</code> et collez-le dans le champ promo</p>
+    <p>15 % de réduction sur votre premier achat d'eSIM Airalo.</p>
+  </div>
+
+  <h2>Code promo Airalo : questions fréquentes</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code actuellement</h3>
+      <p><strong>NEWTOAIRALO15</strong> : 15 % de réduction sur votre première eSIM Airalo. Déjà client ? Utilisez <strong>AIRALOESIM10</strong> pour 10 % de réduction sur les commandes de plus de 10 $. Les deux sont annoncés comme valables jusqu'au 31 décembre 2026.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Airalo propose-t-il des forfaits illimités</h3>
+      <p>Oui, par région (Europe, Asie, Amérique du Nord, Amérique latine, Caraïbes, Moyen-Orient et Afrique du Nord, Afrique, Australie). Pleine vitesse pour les 3 premiers Go de chaque jour, puis 1 Mbit/s jusqu'à la réinitialisation du quota à minuit.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Puis-je utiliser le point d'accès avec Airalo</h3>
+      <p>Oui, le partage de connexion est pris en charge sur les forfaits Airalo en général, et sans restriction sur les eSIM régionales illimitées (avec le même bridage quotidien que pour un usage normal).</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Pourquoi tout le monde a un code Airalo différent</h3>
+      <p>Le programme de parrainage d'Airalo (Airmoney) donne à chaque utilisateur son propre code de 3 $ de réduction à partager, au lieu d'une réduction d'affiliation centrale. Voilà pourquoi on voit beaucoup de codes différents plutôt qu'un seul code officiel, y compris le nôtre, ADAMLINDS3.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Les eSIM Airalo expirent-elles</h3>
+      <p>L'eSIM elle-même n'expire pas avant l'activation, vous pouvez donc l'acheter avant le voyage. Une fois activée, la durée de validité du forfait (en général de 7 à 30 jours selon le forfait) commence à décompter.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Quel est le meilleur code promo Airalo actuellement ?",
+        "acceptedAnswer":{"@type":"Answer","text":"NEWTOAIRALO15 donne 15 % de réduction sur votre premier achat d'eSIM Airalo. Les clients existants peuvent utiliser AIRALOESIM10 pour 10 % de réduction sur les commandes de plus de 10 $. Airalo annonce les deux comme valables jusqu'au 31 décembre 2026."}
+      },
+      {
+        "@type":"Question",
+        "name":"Airalo propose-t-il des forfaits illimités ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Oui, par région : Europe, Asie, Amérique du Nord, Amérique latine, Caraïbes, Moyen-Orient et Afrique du Nord, Afrique et Australie. Ils restent à pleine vitesse pour les 3 premiers Go de chaque jour, puis tombent à 1 Mbit/s jusqu'à la réinitialisation du quota à minuit."}
+      },
+      {
+        "@type":"Question",
+        "name":"Puis-je utiliser le point d'accès avec Airalo ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Oui. Le partage de connexion fonctionne sur les forfaits Airalo en général et sans restriction sur les eSIM régionales illimitées, avec le même bridage quotidien que pour un usage normal."}
+      },
+      {
+        "@type":"Question",
+        "name":"Pourquoi chacun semble avoir un code de réduction Airalo différent ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Le programme de parrainage Airmoney d'Airalo donne à chaque utilisateur son propre code de 3 $ de réduction à partager, au lieu d'une réduction d'affiliation centrale. C'est pourquoi de nombreux codes circulent plutôt qu'un seul code officiel, y compris le code du site, ADAMLINDS3."}
+      },
+      {
+        "@type":"Question",
+        "name":"Les eSIM Airalo expirent-elles ?",
+        "acceptedAnswer":{"@type":"Answer","text":"L'eSIM elle-même n'expire pas avant l'activation, elle peut donc être achetée avant un voyage. Une fois activée, la durée de validité du forfait, en général de 7 à 30 jours selon le forfait, commence à décompter."}
+      }
+    ]
+  }
+  </script>
+</div>
