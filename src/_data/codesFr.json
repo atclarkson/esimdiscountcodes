@@ -169,6 +169,10 @@
       "GIFT22": {
         "discount": "22 % DE RÉDUCTION",
         "description": "Annoncé directement sur la page d'accueil de Nomad le 13 décembre 2026 : « Get 22% OFF your next Nomad eSIM with code GIFT22 ». Non testé par nous au paiement : nous ne savons pas quels forfaits il couvre ni s'il s'agit d'une promotion limitée dans le temps. À considérer comme non confirmé tant qu'il n'a pas été essayé."
+      },
+      "HAPPY22": {
+        "discount": "22 % DE RÉDUCTION SUR VOTRE PROCHAINE ESIM (JUSQU'AU 7 JANV.)",
+        "description": "Indiqué dans l'e-mail de Nouvel An de Nomad du 31 décembre 2026 : 22 % de réduction sur votre prochaine eSIM Nomad avec le code HAPPY22, valable jusqu'au 7 janvier 2027 à 23 h 59 (heure du Pacifique). Non valable sur les forfaits déjà en promotion et non cumulable avec d'autres offres. Confirmé par l'e-mail de Nomad, non testé par nous au paiement. Contrairement à TRAVELESIMEXPERT, l'e-mail ne le limite pas aux forfaits Global."
       }
     }
   },

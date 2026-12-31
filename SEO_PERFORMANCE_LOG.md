@@ -244,3 +244,5 @@ Findings acted on this run: the /orange/ title and meta description advertised t
 (2026-12-31 run: no Search Console data. No cross-link added; this run added the Saily 4-28 January 2027 20% campaign note (from the Saily partner email) to en/de/es/fr.)
 
 (2026-12-31 second run: no Search Console data. Added the French AloSIM page (/fr/alosim/, hreflang trio plus x-default, ALOSAVE from codesFr, existing checkout screenshot reused). French Airalo now links to it as a real alternative (free phone number) and French SimLocal points to /fr/alosim/ instead of the English page. French now covers bnesim, orange, simlocal, holafly, yesim, instabridge, nomad, ubigi, saily, airalo, alosim. alosim.com did not show ALOSAVE on its homepage, so lastTested was left untouched.)
+
+(2026-12-31 third run: no Search Console data. No cross-link added; this run added Nomad's HAPPY22 (22%, until 7 Jan 2027, from Nomad's own email) in en/de/es/fr.)

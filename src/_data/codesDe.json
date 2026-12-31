@@ -134,6 +134,10 @@
       "REG3": {
         "discount": "3 $ RABATT AUF JEDE ESIM",
         "description": "An der Kasse am 28.10.2026 getestet: Willkommensrabatt von 3 USD auf jede Nomad eSIM (EUR 2,68 Rabatt auf einen Global-EX-Tarif für EUR 34,82). Ein fester Betrag, deshalb lohnt er sich vor allem bei kleinen Tarifen."
+      },
+      "HAPPY22": {
+        "discount": "22% RABATT AUF DIE NÄCHSTE ESIM (BIS 7. JAN)",
+        "description": "In Nomads eigener Neujahrs-E-Mail vom 31.12.2026 genannt: 22% Rabatt auf deine nächste Nomad eSIM mit dem Code HAPPY22, gültig bis 7. Januar 2027, 23:59 Uhr PT. Gilt nicht für bereits reduzierte Tarife und lässt sich nicht mit anderen Aktionen kombinieren. Aus Nomads E-Mail bestätigt, von uns nicht an der Kasse getestet. Anders als TRAVELESIMEXPERT nennt die E-Mail keine Beschränkung auf Global-Tarife."
       }
     }
   },
