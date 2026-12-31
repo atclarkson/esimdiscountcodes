@@ -1,0 +1,153 @@
+<!-- AloSIM Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  <div class="content-callout">
+    <h2>Meilleur code promo AloSIM &bull; {{ buildMonthYear }}</h2>
+    <p>
+      Utilisez <strong>{{ provider.primaryCode }}</strong> pour <strong>15 % de réduction sur n'importe quel forfait AloSIM</strong>. C'est un code public, pas un des nôtres (AloSIM n'a pas de programme partenaire qui nous donne un code à nous, contrairement à d'autres fournisseurs de ce site), mais nous avons acheté un vrai forfait avec pour vérifier qu'il s'applique bien.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <h2>Ce qui distingue vraiment AloSIM</h2>
+  <p>
+    La plupart des applications eSIM vous vendent des données et rien d'autre. AloSIM ajoute un numéro de téléphone international gratuit grâce à un partenariat avec Hushed, l'application de seconde ligne. Ce n'est pas un remplacement de votre numéro habituel (vous le configurez séparément dans l'application AloSIM après l'achat d'un forfait), mais c'est une vraie différence : si vous avez besoin d'un numéro pour recevoir un SMS de vérification ou le donner à un hôtel à l'étranger sans communiquer le vôtre, la plupart des concurrents de ce site n'offrent rien de comparable.
+  </p>
+  <p>
+    AloSIM vend aussi bien des forfaits à volume fixe que des forfaits illimités, au lieu de choisir un seul modèle comme <a href="/fr/airalo/">Airalo</a> (au Go uniquement) ou <a href="/fr/holafly/">Holafly</a> (illimité uniquement). Vous avez donc le choix directement chez eux, sans comparer plusieurs fournisseurs. L'entreprise est portée par AffinityClick Inc., une équipe basée à Ottawa, au Canada, qui a lancé AloSIM en 2022.
+  </p>
+
+  <h2>Nous avons acheté un forfait Mexique pour confirmer le code</h2>
+  <p>
+    Pour être sûrs qu'ALOSAVE fonctionne vraiment et pas seulement qu'il est bien annoncé, nous avons passé une vraie commande : un forfait Mexique 2 Go (15 jours) affiché à 11,50 $. ALOSAVE a retiré 1,72 $, soit exactement 15 %, pour un total de 9,78 $.
+  </p>
+  <img class="content-photo"
+       src="/assets/alosim/ALOSAVE.png"
+       alt="Écran de paiement AloSIM montrant un forfait eSIM Mexique 2 Go avec le code promo ALOSAVE appliqué : 1,72 $ d'économie (15 %), total de 11,50 $ à 9,78 $"
+       width="1320" height="830">
+  <p class="content-photo-caption">Notre propre commande : ALOSAVE applique une vraie réduction de 15 % au paiement, pas seulement un chiffre annoncé.</p>
+
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      <li><strong>ALOSAVE</strong> : 15 % de réduction sur tous les forfaits</li>
+    </ul>
+    <p class="content-hint">Si un code ne s'applique pas, actualisez le panier ou essayez une fenêtre privée, puis réessayez.</p>
+  </div>
+
+  <h2>Le remboursement est généreux, avec un piège</h2>
+  <p>
+    AloSIM annonce un remboursement sans question si votre eSIM ne se connecte pas ou si votre appareil s'avère incompatible, ce qui est plus rassurant que la position publique de la plupart des applications eSIM. Le piège, c'est le moment : cette garantie vise les eSIM qui ne s'activent pas, pas celles que vous avez activées puis peu utilisées. Achetez à l'avance si vous voulez (un forfait AloSIM non utilisé n'expire pas), mais ne l'activez qu'une fois arrivé et sûr d'en avoir besoin, sinon vous perdez la fenêtre de remboursement en même temps que les données.
+  </p>
+
+  <h2>Appliquer un code AloSIM en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>ALOSAVE</strong></li>
+      <li>Choisissez un forfait pays, régional ou illimité pour votre destination sur AloSIM</li>
+      <li>Collez le code dans le champ promo au paiement et vérifiez la baisse de 15 % avant de payer</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>AloSIM est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bon choix si</h3>
+      <ul>
+        <li>Vous voulez pouvoir acheter un forfait à volume fixe ou illimité chez le même fournisseur</li>
+        <li>Vous voulez un numéro international temporaire pour des codes de vérification ou des appels de réservation, sans donner le vôtre</li>
+        <li>Vous préférez acheter à l'avance et n'activer qu'à l'arrivée, pour garder l'option de remboursement</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>Regardez les alternatives si</h3>
+      <ul>
+        <li>Vous voulez simplement le Go le moins cher : voyez d'abord <a href="/redteago/">RedteaGO</a> ou <a href="/airhub/">Airhub</a> (en anglais)</li>
+        <li>Vous voulez une eSIM d'un grand groupe télécom plutôt que d'une start-up, et acceptez de payer plus : voyez <a href="/fr/ubigi/">Ubigi</a>, une marque de Transatel (groupe NTT), avec toutefois des limites de résiliation sur les forfaits récurrents</li>
+        <li>Vous voulez un fournisseur au grand programme public de codes pour comparer : voyez <a href="/fr/airalo/">Airalo</a></li>
+        <li>Vous voyagez longtemps dans plusieurs pays et préférez un solde qui se recharge : voyez <a href="/fr/yesim/">Yesim</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>À quoi ressemble la réduction</h2>
+  <div class="content-box">
+    <ul>
+      <li>Forfait d'entrée États-Unis à 3,50 $ &rarr; 15 % de réduction économisent 0,53 $</li>
+      <li>Mexique 2 Go à 11,50 $ (ce que nous avons acheté) &rarr; 15 % de réduction économisent 1,72 $</li>
+      <li>Forfait d'entrée Europe régionale à 5 $ &rarr; 15 % de réduction économisent 0,75 $</li>
+    </ul>
+    <p class="content-note">AloSIM affiche des prix par pays et par région proches de ceux d'Airalo, c'est donc le code de 15 % qui fait vraiment la différence de prix entre les deux.</p>
+  </div>
+
+  <p>
+    Pour la compatibilité des appareils, consultez notre guide <a href="/compatible-devices/">appareils compatibles eSIM</a> (en anglais). Vous comparez AloSIM à une alternative au Go ? Voyez <a href="/compare/airalo-vs-saily/">Airalo vs Saily</a> (en anglais) pour voir comment ce modèle de prix se joue entre deux autres fournisseurs.
+  </p>
+
+  <div class="content-cta">
+    <h2>Utilisez le code au paiement</h2>
+    <p>Copiez <code>ALOSAVE</code> puis collez-le dans le champ promo</p>
+    <p>15 % de réduction sur n'importe quel forfait AloSIM, à volume fixe ou illimité.</p>
+  </div>
+
+  <h2>Code promo AloSIM : questions fréquentes</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code en ce moment</h3>
+      <p><strong>ALOSAVE</strong> : 15 % de réduction sur tous les forfaits AloSIM, à volume fixe ou illimités.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>AloSIM inclut-il un numéro de téléphone</h3>
+      <p>Cela peut être le cas. AloSIM s'associe à Hushed pour offrir un numéro international gratuit, configuré séparément dans l'application AloSIM après l'achat. C'est une seconde ligne pour appels ou SMS, pas un remplacement de votre numéro actuel.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Puis-je être remboursé si l'eSIM ne fonctionne pas</h3>
+      <p>Oui, AloSIM annonce un remboursement pour les eSIM qui ne se connectent pas ou qui sont incompatibles avec votre appareil. Cette garantie s'applique avant tout usage réel des données : n'activez donc un forfait que lorsque vous êtes prêt à l'utiliser.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Un forfait AloSIM non utilisé expire-t-il</h3>
+      <p>Non. Vous pouvez acheter avant un voyage et l'eSIM reste inutilisée jusqu'à son installation et son activation, acheter tôt ne coûte donc aucune donnée.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Volume fixe ou illimité, que choisir</h3>
+      <p>Si vous pouvez estimer votre consommation, un forfait à volume fixe est en général moins cher. Si vous préférez ne pas surveiller un compteur, les forfaits illimités d'AloSIM couvrent ce besoin sans changer de fournisseur.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Quel est le meilleur code promo AloSIM en ce moment ?",
+        "acceptedAnswer":{"@type":"Answer","text":"ALOSAVE donne 15 % de réduction sur tous les forfaits AloSIM, à volume fixe ou illimités."}
+      },
+      {
+        "@type":"Question",
+        "name":"AloSIM inclut-il un numéro de téléphone ?",
+        "acceptedAnswer":{"@type":"Answer","text":"AloSIM s'associe à Hushed pour offrir un numéro international gratuit, configuré séparément dans l'application AloSIM après l'achat. C'est une seconde ligne, pas un remplacement de votre numéro actuel."}
+      },
+      {
+        "@type":"Question",
+        "name":"Peut-on être remboursé si une eSIM AloSIM ne fonctionne pas ?",
+        "acceptedAnswer":{"@type":"Answer","text":"AloSIM annonce un remboursement pour les eSIM qui ne se connectent pas ou sont incompatibles avec l'appareil, applicable avant tout usage réel du forfait."}
+      },
+      {
+        "@type":"Question",
+        "name":"Un forfait AloSIM non utilisé expire-t-il ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Non. Une eSIM AloSIM peut être achetée avant un voyage et reste sans date d'expiration jusqu'à son installation et son activation."}
+      },
+      {
+        "@type":"Question",
+        "name":"Faut-il choisir un forfait AloSIM à volume fixe ou illimité ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Un forfait à volume fixe est en général moins cher si la consommation peut être estimée à l'avance. Un forfait illimité évite de surveiller un compteur sans changer de fournisseur."}
+      }
+    ]
+  }
+  </script>
+</div>
