@@ -248,3 +248,5 @@ Findings acted on this run: the /orange/ title and meta description advertised t
 (2026-12-31 third run: no Search Console data. No cross-link added; this run added Nomad's HAPPY22 (22%, until 7 Jan 2027, from Nomad's own email) in en/de/es/fr.)
 
 (2027-01-01 run: no Search Console data. Added the French ByteSIM page (/fr/bytesim/, hreflang trio plus x-default, own purchase and speed-test photos reused, TPDBYTE from codesFr). French AloSIM and SimLocal now link to it as a real local-number alternative; French SimLocal's Holafly and Saily links now point to /fr/holafly/ and /fr/saily/. French now covers bnesim, orange, simlocal, holafly, yesim, instabridge, nomad, ubigi, saily, airalo, alosim, bytesim.)
+
+(2027-01-02 run: no Search Console data. Added the French UPeSIM page (/fr/upesim/, hreflang trio plus x-default, codes from codesFr). French ByteSIM now links to it as a real no-ID data alternative, and it links to French ByteSIM, AloSIM, Yesim and Ubigi, giving buried Yesim and Ubigi more French inbound links. French now covers bnesim, orange, simlocal, holafly, yesim, instabridge, nomad, ubigi, saily, airalo, alosim, bytesim, upesim.)

@@ -1,0 +1,119 @@
+<!-- UPeSIM Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  <div class="content-callout">
+    <h2>Meilleur code promo UPeSIM &bull; {{ buildMonthYear }}</h2>
+    <p>
+      Utilisez <strong>{{ provider.primaryCode }}</strong> pour <strong>10 % de réduction sur n'importe quel forfait UPeSIM</strong>. C'est un code public et non l'un des nôtres, mais c'est le meilleur que nous ayons vérifié. Deux autres codes à 10 % fonctionnent aussi si celui-ci cesse de s'appliquer.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <h2>Ce qui distingue vraiment UPeSIM</h2>
+  <p>
+    UPeSIM est un MVNO français basé à Paris, actif depuis 2018, et non un revendeur posé sur la plateforme eSIM de quelqu'un d'autre, comme beaucoup d'applications eSIM de voyage récentes. Il couvre plus de 200 pays et territoires grâce à des partenariats avec des opérateurs locaux (son site n'affiche plus le chiffre plus modeste que citent certains vieux comparatifs : si vous avez vu « 130+ » ailleurs, il est périmé).
+  </p>
+  <p>
+    Les forfaits sont strictement prépayés, sans engagement : vous achetez un bloc de jours fixe, vous l'utilisez, et il expire sans se renouveler ni vous débiter à nouveau. Cela a deux faces. Pas de prélèvement récurrent surprise comme celui que peut entraîner <a href="/fr/ubigi/">Ubigi</a> si vous oubliez de résilier, mais UPeSIM ne prolongera pas non plus discrètement votre forfait si vous êtes encore en voyage à l'échéance : c'est à vous de le remarquer et de recharger.
+  </p>
+
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      <li><strong>REDDIT10</strong> : 10 % de réduction sur tous les forfaits</li>
+      <li><strong>ESIMDB10</strong> : 10 % de réduction (nouveaux clients)</li>
+      <li><strong>T-DEALZ-10</strong> : 10 % de réduction</li>
+    </ul>
+    <p class="content-hint">Les trois appliquent aujourd'hui le même taux de 10 %. Si l'un ne passe pas au paiement, essayez le suivant.</p>
+  </div>
+
+  <h2>Votre forfait ne commence à courir qu'une fois sur place</h2>
+  <p>
+    Les forfaits UPeSIM ne démarrent que lorsque votre téléphone se connecte vraiment au réseau de la destination, pas à l'installation de l'eSIM ni au scan du QR code. Vous pouvez donc la configurer avant le départ, chez vous, sans vous presser à l'aéroport : elle reste inactive jusqu'à votre atterrissage. Revers de la médaille : selon la FAQ d'UPeSIM, un profil installé mais jamais activé devient périmé au bout de 60 jours et apparaît comme expiré dans l'application. N'installez donc pas une eSIM pour un voyage encore à plusieurs mois en comptant qu'elle fonctionne.
+  </p>
+  <p>
+    C'est uniquement de la data. Les appels et SMS passent par votre opérateur habituel, aux tarifs d'itinérance qu'il facture, pas par UPeSIM. WhatsApp ou Telegram via la connexion data est le moyen pratique de rester joignable sans seconde facture.
+  </p>
+
+  <h2>Appliquer un code UPeSIM en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>{{ provider.primaryCode }}</strong></li>
+      <li>Choisissez sur UPeSIM un forfait pays, régional ou monde pour votre destination</li>
+      <li>Collez le code dans le champ promo au paiement et vérifiez la baisse de 10 % avant de payer</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>UPeSIM est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bon choix</h3>
+      <ul>
+        <li>Vous voulez installer l'eSIM bien avant le voyage sans qu'elle consomme des jours</li>
+        <li>Vous préférez qu'un forfait expire plutôt que de risquer un renouvellement automatique</li>
+        <li>Une assistance 24h/24 avec réponse rapide compte plus pour vous que le chat en direct</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>À comparer avec d'autres</h3>
+      <ul>
+        <li>Vous voulez un remboursement garanti si l'eSIM ne fonctionne pas : voyez <a href="/fr/alosim/">AloSIM</a>, qui en annonce un</li>
+        <li>Vous partez dans plus de 60 jours et ne voulez pas penser à installer l'eSIM plus tard</li>
+        <li>Vous voulez un vrai numéro local en plus de la data : voyez <a href="/fr/bytesim/">ByteSIM</a>, que nous avons achetée nous-mêmes</li>
+        <li>Vous voulez un solde unique à recharger d'un voyage à l'autre : voyez <a href="/fr/yesim/">Yesim</a>, dont la data « Pay &amp; Fly » s'achète en dollars et se reporte si elle n'est pas utilisée</li>
+        <li>Vous cherchez surtout le prix au Go le plus bas : regardez d'abord <a href="/redteago/">RedteaGO</a> ou <a href="/airhub/">Airhub</a> (pages en anglais)</li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    Besoin d'un vrai numéro de téléphone et pas seulement de data ? Voyez comment la data prépayée sans pièce d'identité d'UPeSIM se compare au <a href="/compare/bytesim-vs-upesim/">numéro local inclus de ByteSIM</a> (en anglais). Pour la compatibilité des appareils, consultez notre guide des <a href="/compatible-devices/">appareils compatibles eSIM</a>.
+  </p>
+
+  <div class="content-cta">
+    <h2>Utilisez le code au paiement</h2>
+    <p>Copiez <code>{{ provider.primaryCode }}</code> puis collez-le dans le champ promo</p>
+    <p>10 % de réduction sur tout forfait UPeSIM, plus de 200 destinations.</p>
+  </div>
+
+  <h2>FAQ code promo UPeSIM</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code en ce moment</h3>
+      <p><strong>REDDIT10</strong> : 10 % de réduction sur tous les forfaits UPeSIM. ESIMDB10 et T-DEALZ-10 donnent aussi 10 % si celui-ci cesse de fonctionner.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Le forfait démarre-t-il à l'installation de l'eSIM</h3>
+      <p>Non. Il démarre quand votre téléphone se connecte au réseau de la destination : installer avant le départ ne vous fait perdre aucun jour de validité.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Une eSIM installée peut-elle expirer avant d'avoir servi</h3>
+      <p>Oui. D'après la FAQ d'UPeSIM, un profil installé mais jamais activé devient périmé après 60 jours et s'affiche comme expiré. Installez-la plus près du départ si le voyage est à plus de deux mois.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>UPeSIM inclut-il appels et SMS</h3>
+      <p>Non, c'est uniquement de la data. Appels et SMS passent par l'itinérance de votre opérateur habituel. WhatsApp ou Telegram via la data fait l'affaire.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Peut-on se faire rembourser</h3>
+      <p>UPeSIM n'annonce pas publiquement de garantie de remboursement, contrairement à certains concurrents : considérez l'achat comme définitif.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {"@type":"Question","name":"Quel est le meilleur code promo UPeSIM en ce moment ?","acceptedAnswer":{"@type":"Answer","text":"REDDIT10 donne 10 % de réduction sur tous les forfaits UPeSIM. ESIMDB10 et T-DEALZ-10 donnent aussi 10 % en secours."}},
+      {"@type":"Question","name":"Un forfait UPeSIM démarre-t-il à l'installation de l'eSIM ?","acceptedAnswer":{"@type":"Answer","text":"Non. Le forfait démarre quand le téléphone se connecte au réseau de la destination, donc installer l'eSIM avant le voyage ne consomme pas de jours de validité."}},
+      {"@type":"Question","name":"Une eSIM UPeSIM installée peut-elle expirer avant d'être activée ?","acceptedAnswer":{"@type":"Answer","text":"Oui. D'après la FAQ d'UPeSIM, un profil installé mais jamais activé devient périmé après 60 jours et s'affiche comme expiré dans l'application."}},
+      {"@type":"Question","name":"UPeSIM inclut-il appels et SMS ?","acceptedAnswer":{"@type":"Answer","text":"Non, UPeSIM est uniquement de la data. Appels et SMS sont facturés en itinérance par l'opérateur habituel du voyageur."}},
+      {"@type":"Question","name":"UPeSIM propose-t-il des remboursements ?","acceptedAnswer":{"@type":"Answer","text":"UPeSIM n'annonce pas publiquement de garantie de remboursement : un achat doit être considéré comme définitif."}}
+    ]
+  }
+  </script>
+</div>
