@@ -1,0 +1,162 @@
+<!-- ByteSIM Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  <div class="content-callout">
+    <h2>Meilleur code promo ByteSIM &bull; {{ buildMonthYear }}</h2>
+    <p>
+      <strong>{{ provider.primaryCode }}</strong> est annoncé ailleurs comme 10 % de réduction, mais nous l'avons testé nous-mêmes et il n'a retiré qu'<strong>environ 5 %</strong> sur une vraie commande, à peu près autant que la promotion d'été que ByteSIM applique déjà automatiquement sans code. Nous le disons clairement, parce que nous n'aimons pas non plus les promesses trompeuses.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+  </div>
+
+  <h2>Ce qui distingue vraiment ByteSIM</h2>
+  <p>
+    La plupart des applications eSIM de ce site vendent des données et rien d'autre. ByteSIM vend de vrais numéros de téléphone locaux dans certains pays, dont les États-Unis, le Canada, le Royaume-Uni, la France, l'Espagne, l'Australie, le Vietnam, la Corée du Sud et la Thaïlande, avec des forfaits qui ajoutent appels, SMS, partage de connexion et une adresse IP locale aux données. C'est un produit vraiment différent d'une eSIM de données seules, et c'est la raison pour laquelle nous en avons acheté une nous-mêmes.
+  </p>
+  <p>
+    Le site de ByteSIM précise que la plupart de ses forfaits eSIM de voyage ne demandent aucune vérification d'identité, mais que les forfaits avec numéro local en exigent une, selon la réglementation télécom locale. La nuance compte : ce n'est pas « donnez votre passeport pour n'importe quelle eSIM », cela ne concerne que l'obtention d'un vrai numéro.
+  </p>
+
+  <h2>Ce qu'implique l'achat d'un numéro espagnol</h2>
+  <p>
+    Nous avons acheté le forfait espagnol « Mega Plan avec appels illimités et itinérance UE » de ByteSIM (référence spain-eSIM-LBES60GB-27) : 100 Go de données en Espagne, 15 Go d'itinérance UE, appels illimités en Espagne et 500 minutes d'appels en itinérance UE, pour 27 jours. Affiché à 13,90 $, il est revenu à <strong>13,20 $</strong> après la promotion d'été automatique de ByteSIM, sans code. Nous l'avons choisi plutôt qu'un forfait de données seules parce qu'il inclut un vrai <strong>numéro espagnol en +34</strong>.
+  </p>
+
+  <img class="content-photo"
+       src="/assets/bytesim/bytesim_purchase_reciept.png"
+       alt="Récapitulatif de commande ByteSIM pour le forfait eSIM Espagne Mega Plan avec appels illimités en Espagne et itinérance UE, passé de 13,90 $ à 13,20 $ grâce à la promotion d'été automatique"
+       width="660" height="559">
+  <p class="content-photo-caption">Notre confirmation de commande. Affiché à 13,90 $, le forfait est passé à 13,20 $ grâce à la promotion d'été automatique, sans saisir de code.</p>
+
+  <p>
+    Obtenir ce numéro a demandé une vérification d'identité : envoyer une photo du passeport et un selfie, pratique courante pour obtenir un vrai numéro dans de nombreux pays et non une lubie de ByteSIM. Après la vérification, l'eSIM ne s'est pas activée tout de suite, ce qui nous a inquiétés un moment. Nous avons utilisé le bouton « Get Help » dans WhatsApp, et une vraie personne nous a répondu en quelques minutes. Elle nous a expliqué que le forfait ne commence à être facturé que lorsque l'on appuie sur activer, et qu'il faut attendre 2 à 10 minutes après la vérification avant de le faire. Ce n'était toujours pas actif après ce délai. Ce qui a réglé le problème : l'assistance de ByteSIM est revenue vers nous d'elle-même, sans relance, environ deux heures plus tard pour demander si cela fonctionnait. Cela fonctionnait. Ce suivi proactif, assuré par une vraie personne et non par une boucle de robot, vaut mieux que ce que nous avons connu chez la plupart des applications eSIM.
+  </p>
+
+  <img class="content-photo"
+       src="/assets/help2.PNG"
+       alt="Conversation WhatsApp avec l'assistance ByteSIM : un agent explique que le forfait n'est facturé qu'après activation et revient près de deux heures plus tard pour vérifier si l'eSIM était en ligne"
+       width="1179" height="2556">
+  <p class="content-photo-caption">L'assistance ByteSIM qui revient vers nous d'elle-même, sans relance, environ deux heures après notre premier message.</p>
+
+  <div class="content-box content-box--tan">
+    <h3>Codes actifs</h3>
+    <ul>
+      <li><strong>TPDBYTE</strong> : environ 5 % de réduction (annoncé à 10 %, l'économie réelle testée était à peu près la moitié)</li>
+    </ul>
+    <p class="content-hint">ByteSIM mène aussi une promotion d'été sur tout le site, qui applique automatiquement 5 % sur les forfaits locaux et régionaux au paiement, sans code. Sur la commande que nous avons testée, la réduction réelle de TPDBYTE se situait dans la même fourchette que cette promotion automatique.</p>
+  </div>
+
+  <h2>Test de débit sur le forfait Espagne</h2>
+  <img class="content-photo"
+       src="/assets/bytesim/bytesim_ookla_spain_alicante.PNG"
+       alt="Résultats Ookla Speedtest sur l'eSIM Espagne de ByteSIM : 127 Mbit/s en réception et 14,1 Mbit/s en envoi, connecté au réseau Yoigo près de Valence sur un iPhone 15 Pro"
+       width="1179" height="2556">
+  <p class="content-photo-caption">127 Mbit/s en réception, 14,1 en envoi sur Ookla, sur le réseau Yoigo (groupe MásMóvil) près de Valence.</p>
+  <div class="content-box">
+    <ul>
+      <li>Ookla Speedtest : 127 Mbit/s en réception / 14,1 Mbit/s en envoi, sur le réseau Yoigo</li>
+      <li>Fast.com, même téléphone et même endroit, quelques minutes plus tard : 5,4 Mbit/s en réception</li>
+    </ul>
+    <p class="content-note">Oui, ces deux débits sont très différents pour le même téléphone au même endroit. C'est normal : chaque outil interroge des serveurs différents et mesure à sa façon. Prenez un test isolé pour un instantané, pas pour une garantie, et comptez sur des écarts selon le lieu, l'heure et la charge du réseau, quel que soit le fournisseur.</p>
+  </div>
+
+  <h2>Appliquer un code ByteSIM en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>TPDBYTE</strong></li>
+      <li>Choisissez un forfait pour votre destination sur ByteSIM</li>
+      <li>Collez le code dans le champ coupon au paiement, mais vérifiez la baisse de prix réelle avant de supposer qu'elle correspond au pourcentage annoncé</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>ByteSIM est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bon choix si</h3>
+      <ul>
+        <li>Vous avez besoin d'un vrai numéro local, pas seulement de données, dans l'un des pays pris en charge par ByteSIM</li>
+        <li>Vous voulez un forfait qui regroupe données, appels locaux et minutes d'itinérance</li>
+        <li>Vous préférez avoir un humain sur WhatsApp si l'activation se passe mal</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>Regardez les alternatives si</h3>
+      <ul>
+        <li>Vous voulez juste des données, sans numéro et sans vérification d'identité : voyez <a href="/fr/alosim/">AloSIM</a>, qui inclut un numéro virtuel Hushed gratuit</li>
+        <li>Vous comptez précisément sur les 10 % annoncés : l'économie réelle que nous avons constatée était plus proche de 5 %</li>
+        <li>Votre destination n'est pas l'un des pays à numéro local de ByteSIM : un forfait de données seules de <a href="/fr/nomad/">Nomad</a> ou <a href="/fr/yesim/">Yesim</a> couvre beaucoup plus de pays</li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    Vous hésitez entre un vrai numéro local et un numéro virtuel gratuit ? Voyez notre <a href="/compare/bytesim-vs-alosim/">comparatif ByteSIM et AloSIM</a> (en anglais). Vous allez au Royaume-Uni ? Voyez comment le numéro vérifié de ByteSIM se compare au <a href="/compare/simlocal-vs-bytesim/">numéro britannique gratuit inclus chez SimLocal</a> (en anglais), ou consultez directement <a href="/fr/simlocal/">SimLocal</a>. Vous n'avez pas besoin de numéro ? Voyez le <a href="/compare/bytesim-vs-upesim/">comparatif avec les données prépayées sans pièce d'identité d'UPeSIM</a> (en anglais). Pour la compatibilité des appareils, consultez notre guide <a href="/compatible-devices/">appareils compatibles eSIM</a> (en anglais).
+  </p>
+
+  <div class="content-cta">
+    <h2>Utilisez le code au paiement</h2>
+    <p>Copiez <code>TPDBYTE</code> puis collez-le dans le champ coupon</p>
+    <p>Environ 5 % de réduction, pas les 10 % annoncés ailleurs.</p>
+  </div>
+
+  <h2>Code promo ByteSIM : questions fréquentes</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code en ce moment</h3>
+      <p><strong>TPDBYTE</strong>. Il est annoncé à 10 %, mais testé sur une vraie commande il n'a fait économiser qu'environ 5 %, comme la promotion d'été automatique de ByteSIM.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>ByteSIM donne-t-il un vrai numéro de téléphone</h3>
+      <p>Oui, dans certains pays, dont les États-Unis, le Canada, le Royaume-Uni, la France, l'Espagne, l'Australie, le Vietnam, la Corée du Sud et la Thaïlande. Les forfaits avec numéro regroupent appels, SMS, partage de connexion et adresse IP locale en plus des données.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Faut-il vérifier son identité pour utiliser ByteSIM</h3>
+      <p>Seulement pour les forfaits avec numéro local, selon la réglementation télécom locale. La plupart des eSIM de données seules de ByteSIM n'en demandent pas. Un forfait avec numéro exige une photo du passeport et un selfie.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Que faire si l'activation ne marche pas tout de suite</h3>
+      <p>Lors de notre test, l'eSIM ne s'est pas activée juste après la vérification d'identité. L'assistance WhatsApp de ByteSIM nous a mis en relation avec une vraie personne en quelques minutes, qui nous a expliqué que cela peut prendre 2 à 10 minutes après la vérification et que la facturation ne démarre qu'à l'appui sur activer. Ce n'était toujours pas actif après ce délai, et c'est l'assistance qui est revenue vers nous d'elle-même, environ deux heures plus tard, qui a réglé le problème.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Quand un forfait ByteSIM commence-t-il à être facturé</h3>
+      <p>Seulement après l'appui sur activer, selon l'assistance de ByteSIM. Vous pouvez terminer la vérification d'identité et laisser l'eSIM installée sans que le forfait ne compte avant que vous ne l'activiez.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Quel est le meilleur code promo ByteSIM en ce moment ?",
+        "acceptedAnswer":{"@type":"Answer","text":"TPDBYTE. Il est annoncé à 10 %, mais testé sur une vraie commande il n'a fait économiser qu'environ 5 %, comme la promotion d'été automatique de ByteSIM."}
+      },
+      {
+        "@type":"Question",
+        "name":"ByteSIM donne-t-il un vrai numéro de téléphone ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Oui, dans certains pays, dont les États-Unis, le Canada, le Royaume-Uni, la France, l'Espagne, l'Australie, le Vietnam, la Corée du Sud et la Thaïlande. Les forfaits avec numéro regroupent appels, SMS, partage de connexion et adresse IP locale en plus des données."}
+      },
+      {
+        "@type":"Question",
+        "name":"Faut-il vérifier son identité pour utiliser ByteSIM ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Seulement pour les forfaits avec numéro local, selon la réglementation télécom locale. La plupart des eSIM de données seules de ByteSIM n'en demandent pas ; un forfait avec numéro exige une photo du passeport et un selfie."}
+      },
+      {
+        "@type":"Question",
+        "name":"Que se passe-t-il si une eSIM ByteSIM ne s'active pas tout de suite ?",
+        "acceptedAnswer":{"@type":"Answer","text":"L'assistance WhatsApp de ByteSIM met en relation avec une vraie personne en quelques minutes, qui explique que l'activation peut prendre 2 à 10 minutes après la vérification d'identité. Lors de notre test, ce n'était toujours pas actif après ce délai, et l'assistance a réglé le problème en revenant vers nous d'elle-même environ deux heures plus tard."}
+      },
+      {
+        "@type":"Question",
+        "name":"Quand un forfait ByteSIM commence-t-il à être facturé ?",
+        "acceptedAnswer":{"@type":"Answer","text":"Seulement après l'appui sur activer, selon l'assistance de ByteSIM. La vérification d'identité peut être terminée et l'eSIM laissée installée sans que la facturation ne démarre avant son activation."}
+      }
+    ]
+  }
+  </script>
+</div>
