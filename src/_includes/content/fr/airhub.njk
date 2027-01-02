@@ -1,0 +1,138 @@
+<!-- Airhub Content (French) -->
+<div class="content-section">
+
+  {% set primary = provider.codes | findCode(provider.primaryCode) %}
+  {% set bestCode = provider.codes | bestValidCode %}
+  <div class="content-callout">
+    <h2>Meilleur code promo Airhub &bull; {{ buildMonthYear }}</h2>
+    {% if primary.isInvalid %}
+    <p>
+      Notre propre code, <strong>{{ provider.primaryCode }}</strong>, n'applique pas de réduction au paiement d'Airhub en ce moment. Nous l'avons testé directement, puis signalé à Airhub ; nous pensons à un souci temporaire de leur côté et nous le gardons affiché comme notre code en attendant une correction. D'ici là, <strong>{{ bestCode.code }}</strong> est le seul code Airhub que nous avons vu fonctionner, pour <strong>{{ bestCode.discount | lower }}</strong>.
+      <span class="callout-meta">Vérifié le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+    {% else %}
+    <p>
+      Utilisez <strong>{{ provider.primaryCode }}</strong> pour <strong>{{ primary.discount | lower }}</strong>. C'est notre propre code, nous l'affichons donc en premier.
+      <span class="callout-meta">Confirmé actif le <time datetime="{{ (primary.lastTested or buildTime) | fmtISO }}">{{ (primary.lastTested or buildTime) | fmtDate("d LLLL yyyy") }}</time>.</span>
+    </p>
+    {% endif %}
+  </div>
+
+  <h2>Ce qui distingue vraiment Airhub</h2>
+  <p>
+    La plupart des applications eSIM à petit prix ne vendent que de la data. Les forfaits Airhub incluent des SMS et, dans beaucoup de destinations, un numéro local en plus de la data, ce qui est rare à ce niveau de prix : <a href="/fr/holafly/">Holafly</a> et <a href="/fr/saily/">Saily</a> n'incluent pas de SMS sur leurs forfaits standard et ne donnent pas de numéro local. Airhub n'inclut toujours pas les appels vocaux : ce n'est donc pas un vrai remplaçant de numéro de téléphone, mais si vous devez recevoir un SMS de vérification ou donner un numéro qui n'est pas le vôtre à l'étranger, c'est couvert sans option payante.
+  </p>
+  <p>
+    L'autre vraie différence, c'est le découpage de la data. Airhub vend des blocs de plusieurs gigaoctets (3 Go, 4 Go) plutôt que les unités d'un jour ou d'un seul Go de la plupart des concurrents, et dans les destinations bon marché cela donne des prix au Go vraiment bas : la Thaïlande à 0,85 $ pour 1 Go et le Japon à 1,55 $ pour 1 Go sont moins chers que ce que facturent <a href="/fr/airalo/">Airalo</a> ou Saily pour le même volume dans les mêmes pays. Si vous voulez de la data sans aucun plafond plutôt qu'un plus gros seau, les forfaits illimités à prix fixe de Holafly conviennent mieux ; Airhub s'adresse à ceux qui savent à peu près combien de data ils vont consommer et veulent payer moins cher le gigaoctet.
+  </p>
+
+  <div class="content-box content-box--tan">
+    <h3>État des codes, vérifié directement au paiement</h3>
+    <ul>
+      <li><strong>ESIMOFFER5</strong> : 5 % de réduction, confirmé (le seul qui s'applique actuellement)</li>
+      <li><strong>{{ provider.primaryCode }}</strong> (notre code) : ne s'applique pas pour le moment, signalé à Airhub, problème probablement temporaire</li>
+      <li><strong>2025, SUMMER2025, MARCHFOREGYPT, NAMERICA4, JPESIM5</strong> : testés, aucun n'applique de réduction aujourd'hui</li>
+    </ul>
+    <p class="content-hint">Nous testons chaque code directement au paiement d'Airhub : utilisez donc ESIMOFFER5 ci-dessus plutôt que les autres tant que cette liste ne change pas.</p>
+  </div>
+
+  <h2>L'appli d'Airhub a aussi ses propres offres, en plus de ces codes</h2>
+  <p>
+    Le site d'Airhub annonce actuellement un essai gratuit de 200 Mo sans engagement pour les nouveaux clients, plus une remise de volume si vous achetez plusieurs eSIM dans la même commande : 15 % pour deux, 25 % pour trois. Airhub propose aussi un code exclusif à l'appli. Nous n'avons testé ni ce code ni la remise de volume, donc nous ne les listons pas comme codes vérifiés ici, mais si vous achetez des eSIM pour plusieurs voyageurs ou appareils sur le même voyage, comparez ce tarif groupé à l'application de {{ bestCode.code }} sur des commandes séparées avant de payer.
+  </p>
+
+  <h2>Appliquer un code Airhub en 3 étapes</h2>
+  <div class="content-box">
+    <ol>
+      <li>Copiez <strong>{{ bestCode.code }}</strong></li>
+      <li>Choisissez un forfait pays, régional ou mondial pour votre destination dans l'appli Airhub ou sur airhubapp.com</li>
+      <li>Saisissez le code au paiement et vérifiez que le prix baisse de {{ bestCode.discount | lower }} avant de payer</li>
+    </ol>
+    <p class="content-note">La réduction s'affiche avant la fin du paiement.</p>
+  </div>
+
+  <h2>Airhub est-il le bon choix pour votre voyage</h2>
+  <div class="decision-grid">
+    <div class="decision-card decision-card--good">
+      <h3>Bon choix</h3>
+      <ul>
+        <li>Vous voulez des SMS et un numéro local inclus avec la data, pas vendus en option</li>
+        <li>Vous partez là où Airhub est très bon marché, comme la Thaïlande ou le Japon, et vous savez à peu près combien de Go vous utiliserez</li>
+        <li>Vous achetez pour plusieurs voyageurs et voulez comparer la remise multi-eSIM d'Airhub à un simple code</li>
+      </ul>
+    </div>
+    <div class="decision-card decision-card--alt">
+      <h3>À comparer avec d'autres</h3>
+      <ul>
+        <li>Vous voulez un vrai numéro avec appels et SMS garantis dans le forfait, pas seulement des SMS : les forfaits britanniques de <a href="/fr/simlocal/">SimLocal</a> en incluent un (nous en avons acheté un et confirmé)</li>
+        <li>Vous ne voulez plus penser au plafond de data : les forfaits illimités de <a href="/fr/holafly/">Holafly</a> coûtent plus cher mais dispensent de surveiller la consommation</li>
+        <li>Vous ne savez pas combien de data vous utiliserez sur plusieurs pays : le solde en dollars de <a href="/fr/yesim/">Yesim</a> se reporte s'il n'est pas utilisé, ce qu'un bloc fixe de 3 ou 4 Go d'Airhub ne fait pas</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>À quoi ressemble la réduction</h2>
+  <div class="content-box">
+    <ul>
+      <li>Thaïlande 1 Go à 0,85 $ &rarr; 5 % de moins économisent environ 0,04 $</li>
+      <li>Japon 1 Go à 1,55 $ &rarr; 5 % de moins économisent environ 0,08 $</li>
+      <li>États-Unis 3 Go à 2,82 $ &rarr; 5 % de moins économisent environ 0,14 $</li>
+      <li>Europe régional 4 Go à 4,50 $ &rarr; 5 % de moins économisent environ 0,23 $</li>
+    </ul>
+    <p class="content-note">Les prix d'Airhub sont déjà bas avant tout code : le code compte donc moins ici que chez un fournisseur plus cher. L'économie vient surtout du prix au Go d'Airhub lui-même, pas des 5 %.</p>
+  </div>
+
+  <p>
+    Vous hésitez entre le prix au Go d'Airhub et le numéro britannique offert de SimLocal ? Lisez notre <a href="/compare/airhub-vs-simlocal/">comparaison Airhub vs SimLocal</a> (en anglais). Pour la compatibilité des appareils, consultez notre guide des <a href="/compatible-devices/">appareils compatibles eSIM</a>.
+  </p>
+
+  <div class="content-cta">
+    <h2>Utilisez le code au paiement</h2>
+    <p>Copiez <code>{{ bestCode.code }}</code> puis collez-le dans le champ promo</p>
+    <p>{{ bestCode.discount | lower }} sur tout forfait Airhub.</p>
+  </div>
+
+  <h2>FAQ code promo Airhub</h2>
+  <div class="content-faq">
+    <div class="content-faq-item">
+      <h3>Quel est le meilleur code Airhub en ce moment</h3>
+      <p><strong>ESIMOFFER5</strong> : 5 % de réduction, le seul code dont nous avons confirmé qu'il s'applique encore au paiement. Notre propre code, {{ provider.primaryCode }}, ne fonctionne pas actuellement ; nous l'avons signalé à Airhub et attendons son retour.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Pourquoi votre propre code {{ provider.primaryCode }} ne fonctionne-t-il pas</h3>
+      <p>Nous l'avons testé directement au paiement d'Airhub et il n'applique pas de réduction pour le moment. Nous l'avons signalé à Airhub et pensons à un souci temporaire de leur côté, pas à un code supprimé : nous le gardons donc affiché comme le nôtre en attendant la confirmation d'une correction.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Airhub inclut-il les appels</h3>
+      <p>Non. Les forfaits Airhub incluent la data et, pour la plupart, des SMS et un numéro local, mais pas les appels vocaux. Utilisez une appli VoIP via la data, ou voyez les forfaits britanniques de SimLocal si vous voulez un vrai numéro avec appels garantis.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Y a-t-il un essai gratuit</h3>
+      <p>Le site d'Airhub annonce un essai gratuit de 200 Mo sans engagement pour les nouveaux clients. Nous ne l'avons pas testé : voyez-le comme une offre à vérifier directement chez eux, pas comme une affirmation que nous validons ici.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Est-ce moins cher d'acheter plusieurs eSIM à la fois</h3>
+      <p>Airhub annonce une remise de volume : 15 % pour deux eSIM et 25 % pour trois dans la même commande. C'est une offre distincte des codes de cette page et nous ne l'avons pas testée : comparez le total à l'application de {{ bestCode.code }} sur des commandes séparées avant d'acheter.</p>
+    </div>
+    <div class="content-faq-item">
+      <h3>Combien de temps durent les eSIM Airhub</h3>
+      <p>Une eSIM Airhub expire un an après l'achat si elle n'est pas utilisée. Une fois activés, les forfaits durent de 5 à 30 jours selon l'offre.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "inLanguage":"fr",
+    "mainEntity":[
+      {"@type":"Question","name":"Quel est le meilleur code promo Airhub en ce moment ?","acceptedAnswer":{"@type":"Answer","text":"ESIMOFFER5 donne 5 % de réduction et c'est le seul code Airhub confirmé au paiement actuellement. Le code propre à ce site, ADAMANDLINDS, n'applique pas de réduction pour le moment et a été signalé à Airhub."}},
+      {"@type":"Question","name":"Pourquoi le code ADAMANDLINDS ne fonctionne-t-il pas sur Airhub ?","acceptedAnswer":{"@type":"Answer","text":"Un test direct au paiement d'Airhub a confirmé qu'il n'applique pas de réduction actuellement. Le problème a été signalé à Airhub et semble temporaire, le code n'étant pas supprimé."}},
+      {"@type":"Question","name":"Airhub inclut-il les appels ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les forfaits Airhub incluent la data et, pour la plupart, des SMS et un numéro local, mais pas les appels vocaux."}},
+      {"@type":"Question","name":"Airhub propose-t-il un essai gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Le site d'Airhub annonce un essai gratuit de 200 Mo sans engagement pour les nouveaux clients, mais nous ne l'avons pas testé nous-mêmes."}},
+      {"@type":"Question","name":"Est-ce moins cher d'acheter plusieurs eSIM Airhub à la fois ?","acceptedAnswer":{"@type":"Answer","text":"Airhub annonce une remise de volume de 15 % pour deux eSIM et 25 % pour trois dans la même commande, distincte des codes promo listés ici."}},
+      {"@type":"Question","name":"Combien de temps durent les eSIM Airhub ?","acceptedAnswer":{"@type":"Answer","text":"Les eSIM Airhub expirent un an après l'achat si elles ne sont pas utilisées. Les forfaits activés durent généralement de 5 à 30 jours selon l'offre."}}
+    ]
+  }
+  </script>
+</div>
